@@ -87,9 +87,9 @@
 1086|Hein ? Euh…
 1087|Hé hé, là, je fais juste une petite pause.
 1088|Pourquoi tu étudies toujours autant ?
-1089|C'est parce que grande sœur est une triste candidate aux examens.
+1089|C'est parce que je suis une pauvre candidate aux examens.
 1090|Candidate aux examens… quelle jeunesse terne.
-1091|Hé hé… || en fait, en ce moment, grande sœur est très heureuse…
+1091|Hé hé… || en fait, en ce moment, je suis très heureuse…
 1092|Malgré tout.
 1093|Parce que je suis heureuse, voilà.
 1094|Le moine de tout à l'heure était drôle, non ? || Chaque année, il gagne en puissance.
@@ -107,7 +107,7 @@
 1106|Qu'est-ce qui ne vient pas ?
 1107|Si la réponse n'arrive pas d'ici demain, je me jetterai à l'eau et je téléphonerai…
 1108|Dis, tu es déjà entré dans l'abri antiaérien au bord de l'étang Ryūjin ? || Il est à moitié effondré, n'y entre pas. || C'est très dangereux.
-1109|Grande sœur est une froussarde, alors je ne peux pas y entrer, j'ai trop peur.
+1109|Je suis une froussarde, moi, j'ai bien trop peur d'y entrer.
 1110|Hier soir, pendant que je révisais… || comment dire, je me suis carrément endormie, et mon manuel est tout froissé.
 1111|À cause de la bave.
 1112|À la rentrée, si mes notes ne sont pas mauvaises, || je réviserai à mon propre rythme.
@@ -161,11 +161,11 @@
 1160|…Des nutriments.
 1161|Ah… je n'ai vraiment envie de rien. || Si seulement je pouvais tout faire en restant couchée ici…
 1162|Ah… n'importe qui, j'aimerais que quelqu'un me redonne la pêche.
-1163|Ces temps-ci, j'ai sommeil en journée, || grande sœur est peut-être devenue un oiseau de nuit.
+1163|Ces temps-ci, j'ai sommeil en journée, || je suis peut-être devenue noctambule.
 1164|Un oiseau de nuit ?
 1165|Ça veut dire nocturne, || comme les hiboux, les chauves-souris… || les grands et petits polatouches aussi.
 1166|Mais ne me demande pas la différence entre le grand polatouche et le petit polatouche.
-1167|Dis, c'est une histoire étrange, mais… || cette histoire du directeur adjoint qui aurait caché un trésor dans les montagnes d'ici… || grande sœur n'arrive pas à ne pas y penser…
+1167|Dis, c'est une histoire étrange, mais… || cette histoire du directeur adjoint qui aurait caché un trésor dans les montagnes d'ici… || je n'arrête pas d'y penser…
 1168|Où l'a-t-il caché ? || Dans ces montagnes, il n'y a aucun endroit qui ressemble à une cachette de trésor…
 1169|J'ai étudié jusqu'à l'aube…
 1170|C'est pourquoi je voudrais rester couchée encore un peu.

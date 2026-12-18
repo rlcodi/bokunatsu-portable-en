@@ -19,5 +19,5 @@
 1864|Un dernier souhait…
 1865|Hein ? Quoi donc ?
 1866|Prends-moi dans tes bras.
-1867|Enchanté, Boku. Bon voyage, tu as dû être fatigué du long trajet.
+1867|Enchanté, Boku. Un si long voyage, tu dois être fatigué.
 1868|Tu te souviens de Tata ? || Je t'ai même changé les couches.

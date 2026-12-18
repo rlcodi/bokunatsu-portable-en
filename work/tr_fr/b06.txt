@@ -63,7 +63,7 @@
 1562|Oh, qui est-ce ? Pardon, je suis dedans.
 1563|Dis…
 1564|Quoi ?
-1565|Grande sœur… a eu un chagrin d'amour.
+1565|J'ai… eu un chagrin d'amour.
 1566|Oh !
 1567|Même les garçons…
 1568|Bravo, félicitations !
@@ -231,9 +231,9 @@
 1730|Je reviendrai sûrement après mes études.
 1731|Promis ?
 1732|Oui !
-1733|Ce soir, grande sœur est la marchande de tofu.
+1733|Ce soir, ma clarinette fait la trompette du marchand de tofu.
 1734|Dis, j'ai ramassé quelque chose de mystérieux au fond de la grotte.
-1735|Hein ? Quoi donc ? || Alors apporte-le dans la chambre de grande sœur demain à midi.
+1735|Hein ? Qu'est-ce que c'est ? || Alors apporte-le dans ma chambre demain midi.
 1736|Quand j'ai lu cette vieille lettre, || mes soucis à moi, ce n'est peut-être rien du tout ? || Ma tête tourne, tout est confus…
 1737|Mais à qui appartient-elle ?
 1738|Je ne sais pas qui, mais… comment dire… || c'est sûrement laissé par quelqu'un au cœur très chaleureux…

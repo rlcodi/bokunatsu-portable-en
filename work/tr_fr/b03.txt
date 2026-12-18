@@ -51,7 +51,7 @@
 810|Ah ! Tu as dit ce nom !
 811|C-c'est quoi ?
 812|C'est le surnom de Shirabe à l'école.
-813|Grande sœur ! Ce n'est pas bien.
+813|Moe ! Ce n'est pas gentil.
 814|Mais Shirabe n'écoute vraiment pas…
 815|Bon ! Je t'attends sur la véranda. || Bayoyon !
 816|Hihi…
@@ -175,7 +175,7 @@
 934|Pourquoi Shirabe pense ça ?
 935|Intuition féminine !
 936|Ça alors !
-937|Prendre le petit-déjeuner ensemble comme ça, avec Boku… || c'est enfin fini demain.
+937|Prendre le petit-déjeuner ensemble comme ça, avec Boku… || demain, ce sera déjà la dernière fois.
 938|Oui, c'est vrai. || Moi, j'ai hâte de voir le bébé…
 939|Quand tu rentreras, salue bien Mme Yuzuki. || Demain, papa viendra dans la matinée, || alors tout ce que tu dois faire ici avant de partir, || finis-le aujourd'hui, d'accord ?
 940|Oui !
@@ -204,7 +204,7 @@
 963|Tout ce qui est simple, c'est le mieux.
 964|Alors, c'est comme si moi…
 965|Mais les garçons, c'est simple !
-966|Boku, aujourd'hui on va tous || au cimetière voir le grand frère de la maison. || Tu peux garder la maison tout seul ?
+966|Boku, aujourd'hui, on va tous || au cimetière, sur la tombe de notre fils. || Tu peux garder la maison tout seul ?
 967|Oui, tout seul, ça va.
 968|Ne fais pas de bêtises.
 969|Voyons, Shirabe.
@@ -215,11 +215,11 @@
 974|Ça alors.
 975|C'est papa qui a fait mon sac…
 976|Ah bon… || Bah, c'est un garçon, ce n'est pas grave.
-977|Je me demande si les vieux habits du grand frère lui iraient ?
+977|Je me demande si les vieux habits de notre fils lui iraient ?
 978|Hein, grand frère ?
 979|…Hihi, on essaiera un de ces jours.
 980|Pourvu que la photo de tout à l'heure soit réussie.
-981|Tu es allé dans la chambre de grande sœur aujourd'hui ? || Grande sœur a dit qu'à partir d'aujourd'hui, Boku y a de nouveau accès…
+981|Tu es allé dans la chambre de Moe aujourd'hui ? || Moe a dit qu'à partir d'aujourd'hui, Boku y a de nouveau accès…
 982|Ah… il n'y a bientôt plus de mirin, || bon, ce sera pour demain.
 983|Oh ! Ce que Moe a rapporté, ce n'est pas du mirin, c'est de l'huile de salade ! || Franchement ! || Mon plat mijoté devient une meunière !
 984|Pourvu qu'on ait de bons résultats…
@@ -233,7 +233,7 @@
 992|Les femmes, c'est vraiment de luxe.
 993|…Tu voulais dire « délicates », non ?
 994|…C'est ça.
-995|Aujourd'hui, laisse grande sœur tranquille.
+995|Aujourd'hui, laisse Moe tranquille.
 996|Bon, pour son régime, c'est peut-être bien ainsi…
 997|Tonton m'a dit que c'était un secret absolu pour Tata, || donc je ne dirai rien.
 998|Ah bon ? Merci pour cette précieuse information, Boku.
