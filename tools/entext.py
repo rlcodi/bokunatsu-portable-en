@@ -4,16 +4,29 @@ NAMES = {'ボク': 'Boku', 'おじ': 'Uncle', 'おば': 'Aunt', '詩': 'Shirabe'
          '教頭せんせ': 'Vice Principal', 'ファット': 'Fat', 'ヨシコ': 'Yoshiko', 'メガネ': 'Specs', 'アニキくん': 'Aniki',
          '少年': 'Boy', '女性': 'Woman', '父': 'Dad', 'お坊さん': 'Monk', '少女': 'Girl', '知らないおじさん': 'Stranger',
          'ボク＋詩': 'Boku & Shirabe', '?ボク': 'Boku', '?萌': 'Moe', '': ''}
+# speaker labels per language (from the speaker column of docs/translation-table-<lang>.tsv)
+NAMES_BY_LANG = {'en': NAMES, 'fr': dict(NAMES, **{
+    'おじ': 'Oncle', 'おば': 'Tante', '教頭せんせ': 'Directeur adjoint', 'メガネ': 'Binoclard', '少年': 'Garçon',
+    '女性': 'Femme', '父': 'Papa', 'お坊さん': 'Moine', '少女': 'Fille', '知らないおじさん': 'Inconnu'})}
+# story text folder in the work dir: tr/ is English, tr_<lang>/ the others (made by tools/tsv2tr.py)
+TR_DIR = {'en': 'tr'}
+LABEL_SEP = {'fr': '\u00a0: '}     # "Oncle : ..." in French, "Uncle: ..." otherwise
+NBSP = '\u00a0'    # no-break space (French ? ! : ; « »): kept inside a word for wrapping, drawn as a space
 WIDTH, MAXL = 416, 3
 # the first line of every page after a page break (0x8002) is drawn 16 px further left than the text origin (measured in-game); later lines and the first page are not
 FIRST_SHIFT = 16
 CENTER = 240 - 16      # screen centre relative to the text origin x0=16
 
 
-def load(S, EN, rev, width=WIDTH):
+def load(S, EN, rev, width=WIDTH, lang='en'):
+    names = NAMES_BY_LANG[lang]
+    sep = LABEL_SEP.get(lang, ': ')
     rows = json.load(open(S + '/script_v3.json', encoding='utf8'))
     tr = {}
-    for f in sorted(glob.glob(S + '/tr/*.txt')):
+    files = sorted(glob.glob(S + '/' + TR_DIR.get(lang, 'tr_' + lang) + '/*.txt'))
+    if not files:
+        raise SystemExit('no story text for language %r in %s' % (lang, S))
+    for f in files:
         for ln in open(f, encoding='utf8'):
             ln = ln.rstrip('\n')
             if not ln.strip():
@@ -23,6 +36,7 @@ def load(S, EN, rev, width=WIDTH):
     problems = []
 
     def code(ch):
+        if ch == NBSP: ch = ' '
         if ch in EN: return EN[ch]
         if ch in rev: return rev[ch]
         raise KeyError(ch)
@@ -67,11 +81,11 @@ def load(S, EN, rev, width=WIDTH):
                 for o in en:
                     out += [code(ch) for ch in o] + [0x8001]
             else:
-                label = NAMES[r['spk']]
+                label = names[r['spk']]
                 pages = []
                 par = r['params']
                 for pi, pg in enumerate(en):
-                    lines = wrap((label + ': ' if label and pi == 0 else '') + pg)
+                    lines = wrap((label + sep if label and pi == 0 else '') + pg)
                     chunks = [lines[k:k + MAXL] for k in range(0, len(lines), MAXL)]
                     for ci, ch in enumerate(chunks):
                         pages.append(ch)

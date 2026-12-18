@@ -1,0 +1,250 @@
+1000|Riz hayashi || Steak haché || Steak en dés
+1001|Sauté de viande et légumes || Poulet frit karaage || Tonkatsu
+1002|Nouilles chinoises froides || Porc et chou sautés à la sauce d'huître || Rouleaux de printemps et happōsai
+1003|Sanma grillé au sel || Sashimi et tempura || Sardines frites
+1004|Crevettes panées || Nikujaga || Choux farcis
+1005|Omurice || Saumon pané || Poulet sauté
+1006|Katsudon || Chinchards marinés à la nanban || Riz au curry
+1007|Menchi-katsu || Riz sauté et porc à l'aigre-douce || Steak haché
+1008|Spaghettis || Porc grillé mariné au miso || Omurice
+1009|Bar meunière || Sanma laqué kabayaki || Sardines frites
+1010|Choux farcis || Tonkatsu || Croquettes
+1011|Sashimi et tempura || Rouleaux de printemps et happōsai || Racine de lotus farcie frite
+1012|Gyōza || Oyakodon || Steak haché
+1013|Spaghettis || Nouilles froides hiyamugi || Bol de saumon et d'ikura
+1014|Curry au tonkatsu || Inarizushi || Omurice
+1015|Choux farcis || Poulet mijoté à la tomate || Poivrons farcis à la viande hachée
+1016|Porc sauté au gingembre || Riz sauté et porc à l'aigre-douce || Bar meunière
+1017|Tonkatsu || Rouleaux de printemps et happōsai || Poulet frit karaage
+1018|Crevettes panées || Tataki de chinchard || Steak haché
+1019|Jingisukan || Sushis || Steak en dés
+1020|Sashimi et tempura || Hokke ouvert et grillé || Racine de lotus farcie frite
+1021|Poulet sauté || Katsudon || Rouleaux de printemps et happōsai
+1022|Curry sec || Poulet mijoté à la tomate || Omurice
+1023|Spaghettis || Riz au curry || Gratin
+1024|Chinchards marinés à la nanban || Riz sauté et happōsai || Nikujaga
+1025|Choux farcis || Poivrons farcis à la viande hachée || Riz hayashi
+1026|Riz au curry || Porc sauté au gingembre || Croquettes
+1027|Poulet frit karaage || Bar meunière || Jingisukan
+1028|Que veux-tu boire ? || Lait de la marque Nora || Thé d'orge
+1029|En partant de la droite : farine, sucre, sel.
+1030|Il y a un panier avec des pommes de terre et de petits oignons.
+1031|Un vaisselier à vitres ondulées… les bols à riz et les bols à soupe de tout le monde sont bien rangés.
+1032|Un miroir étincelant… vérifie bien tes dents, pas de caries !
+1033|Le moine est parti. Il a dit « Danke schön », figure-toi. || Boku, merci pour ton aide, tu peux aller jouer maintenant.
+1034|Aujourd'hui, c'était vraiment très très amusant, non ? || La prochaine fois, je t'emmènerai encore plus loin…
+1035|Ouvre grand la bouche : bou !
+1036|C'est du « patchwork ».
+1037|Oui.
+1038|On les offre pour l'anniversaire de papa et maman, aujourd'hui.
+1039|Pour maman, une manique, et pour papa, un super nœud papillon !
+1040|Un super-nœud ?
+1041|Un nœud papillon, je te dis.
+1042|Il y a une jolie plante en pot.
+1043|Dans un grand vase, des branches mortes.
+1044|Une casquette de baseball blanche, à qui est-elle ?
+1045|De la coiffeuse de Tata vient une étrange odeur de poudre de riz.
+1046|Sur l'autel bouddhique, un petit bol de riz et des gâteaux sont offerts.
+1047|Kenbō !
+1048|Alors tu es venu quand même… Je suis une femme fatale.
+1049|Bon, suis-moi vite sur mes talons. || En attendant, je vais jusqu'au pont.
+1050|« Pour moi, c'était la toute première rencontre de ma vie avec un être terriblement difficile à gérer. »
+1051|On vient de finir le petit-déjeuner.
+1052|J'ai quelque chose à vous montrer… || Hé, Boku, viens un peu dehors !
+1053|Hm, quoi donc ?
+1054|Tu y es enfin arrivée.
+1055|Oui, merci.
+1056|Ah, bonjour, drôle de gamin.
+1057|Bonjour, drôle de grande sœur.
+1058|Hé hé, à ton avis, c'est quoi ?
+1059|Le loup du Japon ! Bravo, grande sœur !
+1060|Il existait bien, dans cette montagne, depuis toujours…
+1061|…Tiens, je ne sais pas pourquoi, mais… hein ?
+1062|Tu as trouvé le ruban de Shirabe.
+1063|C'est fermé à clé.
+1064|« C'était la première fois que j'entrais dans la chambre des sœurs… »
+1065|Il y a un manuel de troisième année à côté de mangas.
+1066|Hou !
+1067|C'est l'heure du petit-déjeuner.
+1068|Oui…… Tiens ? Et la gym ?
+1069|Paresseux !
+1070|« Au loin, on voyait le village de Sagi-no-Sato au pied de la montagne… »
+1071|Tu as trouvé une feuille d'examen roulée en boule. Il y est écrit « Sorano Shirabe ».
+1072|Que regarder ? || Kit de collecte d'insectes || Journal illustré
+1073|Hihi, Boku, tu es enfin entré ici…
+1074|Grande sœur Moe, || je peux venir jouer ici quand je veux ?
+1075|Oui, bien sûr. || Mais quand j'étudie, reste silencieux.
+1076|Ah, grande sœur, tu aimes étudier ?
+1077|Ha ha… J'aime seulement ce que j'aime.
+1078|Alors, qu'est-ce que tu aimes ?
+1079|Le japonais, les arts plastiques, et aussi la musique.
+1080|Et ce que tu détestes ?
+1081|…L'anglais ! || …le prof, c'est le directeur adjoint, mais je n'arrive pas à m'y faire. || C'est un prof zélé et fougueux, et à la fin du cours, tout le monde est sur les rotules.
+1082|Hmm, il se donne trop.
+1083|Moi, j'aime la vue qu'on a de la fenêtre sud de cette chambre. || Les couchers de soleil ressemblent à des fleurs pourpres des îles du Sud || qui s'ouvriraient en pop entre les nuages, c'est magnifique.
+1084|Tiens, bienvenue, Boku.
+1085|Grande sœur, tu étais encore en train d'étudier ?
+1086|Hein ? Euh…
+1087|Hé hé, là, je fais juste une petite pause.
+1088|Pourquoi tu étudies toujours autant ?
+1089|C'est parce que je suis une pauvre candidate aux examens.
+1090|Candidate aux examens… quelle jeunesse terne.
+1091|Hé hé… || en fait, en ce moment, je suis très heureuse…
+1092|Malgré tout.
+1093|Parce que je suis heureuse, voilà.
+1094|Le moine de tout à l'heure était drôle, non ? || Chaque année, il gagne en puissance.
+1095|Moi aussi, si seulement j'avais un caractère aussi gai…
+1096|Ah… il serait temps que la réponse arrive…
+1097|Quelle réponse ?
+1098|Hé hé… alors, quoi ?
+1099|Ne me dis pas… que j'ai écrit une mauvaise adresse ?
+1100|Je pourrais monter sur la balançoire, moi aussi ?
+1101|Bien sûr que non, je suis trop lourde.
+1102|Hein ? Quoi ? Qu'est-ce que tu as dit ?
+1103|Pourquoi tu ne peux pas monter sur la balançoire ?
+1104|C'est un secret.
+1105|Franchement, pourquoi elle ne vient pas du tout…
+1106|Qu'est-ce qui ne vient pas ?
+1107|Si la réponse n'arrive pas d'ici demain, je me jetterai à l'eau et je téléphonerai…
+1108|Dis, tu es déjà entré dans l'abri antiaérien au bord de l'étang Ryūjin ? || Il est à moitié effondré, n'y entre pas. || C'est très dangereux.
+1109|Je suis une froussarde, moi, j'ai bien trop peur d'y entrer.
+1110|Hier soir, pendant que je révisais… || comment dire, je me suis carrément endormie, et mon manuel est tout froissé.
+1111|À cause de la bave.
+1112|À la rentrée, si mes notes ne sont pas mauvaises, || je réviserai à mon propre rythme.
+1113|Tiens, qu'est-ce que c'est ?
+1114|Ça… anaana bobon.
+1115|C'est quoi ? || Tiens, un dictionnaire d'anglais et… une lettre toute abîmée à l'intérieur.
+1116|C'était bien un livre d'extraterrestres.
+1117|Idiot, c'est de l'anglais ! English !
+1118|Grande sœur, tu comprends l'anglais ?
+1119|Bien sûr que non, c'est le cours du prof que je déteste le plus.
+1120|Je vais lire un peu la lettre.
+1121|Oui, lis-la, lis-la.
+1122|…La lettre aussi était en anglais.
+1123|Zut…
+1124|Que faire ? Pour traduire, mon dictionnaire est resté à l'école… || Il n'y aurait pas un dictionnaire d'anglais quelque part ?
+1125|…Grande sœur, tu le fais exprès ?
+1126|Hein ? Quoi ? Quoi ! De quoi tu parles ?
+1127|Cette lettre, je la traduirai d'ici le dîner.
+1128|Tu en es capable ?
+1129|La ferme ! || En pensant que le secret de quelqu'un est enfermé là-dedans, je suis tout excitée, le cœur battant, || et mes propres malheurs me semblent soudain plus légers.
+1130|Grande sœur, moi… || j'aimerais en fait rester encore un peu dans cette maison.
+1131|Ah bon… Boku, alors tu as accumulé plein de bons souvenirs.
+1132|Oui, ce sera sûrement mon trésor.
+1133|Je vois…
+1134|Grande sœur, j'ai trouvé quelque chose de mystérieux dans une grotte.
+1135|Ah, quelque chose de mystérieux ? Tant mieux ! || Alors ce sera peut-être le trésor de toute ta vie, || garde-le précieusement.
+1136|Moi aussi, je vais me battre pour trouver mon trésor de toute une vie… absolument.
+1137|Au fait, aujourd'hui, c'est le terme prévu de la maman de Boku.
+1138|Hein ? Le terme prévu, c'est quoi ?
+1139|Hmm, le jour où le bébé doit naître !
+1140|Alors, les humains ont un programme avant même de naître.
+1141|Tu prépares déjà ton départ ?
+1142|Pas du tout… parce que je n'ai apporté qu'un tout petit sac.
+1143|…Ah bon, c'est pour ça que tu portais les mêmes vêtements tous les jours.
+1144|Il y a plein de lettres ratées.
+1145|Un cartable rouge couvert d'autocollants est posé là.
+1146|« C'était une fleur pressée adorable, encore inachevée, faite de petites fleurs jaunes. »
+1147|Grande sœur, qu'est-ce qui ne va pas ?
+1148|Tu as mal quelque part ?
+1149|Pardon, moi, en ce moment…
+1150|…Ngh
+1151|Laisse-moi seule…
+1152|Grande sœur, ça va ?
+1153|…Oui, ça va.
+1154|Tata a dit que toutes les filles sont comme ça…
+1155|Qu'est-ce qui ne va pas ?
+1156|Mes rêves, mes espoirs… || tout mon avenir, je m'en fiche complètement maintenant.
+1157|Allez, laisse-moi tranquille…
+1158|Dans ma vie antérieure, j'ai dû être une limace. || Ou bien un ver de terre… || Ah ! Ou une méduse qui flotte doucement sur les vagues… || ça me va assez bien, c'est désespérant…
+1159|Qu'est-ce qui manque à la moi d'aujourd'hui ?
+1160|…Des nutriments.
+1161|Ah… je n'ai vraiment envie de rien. || Si seulement je pouvais tout faire en restant couchée ici…
+1162|Ah… n'importe qui, j'aimerais que quelqu'un me redonne la pêche.
+1163|Ces temps-ci, j'ai sommeil en journée, || je suis peut-être devenue noctambule.
+1164|Un oiseau de nuit ?
+1165|Ça veut dire nocturne, || comme les hiboux, les chauves-souris… || les grands et petits polatouches aussi.
+1166|Mais ne me demande pas la différence entre le grand polatouche et le petit polatouche.
+1167|Dis, c'est une histoire étrange, mais… || cette histoire du directeur adjoint qui aurait caché un trésor dans les montagnes d'ici… || je n'arrête pas d'y penser…
+1168|Où l'a-t-il caché ? || Dans ces montagnes, il n'y a aucun endroit qui ressemble à une cachette de trésor…
+1169|J'ai étudié jusqu'à l'aube…
+1170|C'est pourquoi je voudrais rester couchée encore un peu.
+1171|Grande sœur, tu adores dormir, peut-être…
+1172|Oui, si j'avais le temps, je voudrais dormir quinze heures par jour…
+1173|Maman ! Shirabe est rentrée !
+1174|…!
+1175|Boku, quand tu pêches dans les étangs et rivières d'ici, || fais attention à ne pas tomber à l'eau. || Presque aucun pêcheur ne vient par ici, donc il y a un nombre incroyable de poissons. || Quand l'eau est claire et qu'on voit bien les poissons, || observe leurs mouvements pour choisir le moment de ferrer. || Là où l'on voit mal, il vaut mieux mettre un léger flotteur comme repère. || Mais ne te fais pas remarquer des poissons, toi-même.
+1176|Écoute : || ou bien tu regardes directement les poissons pour choisir le moment de ferrer, || ou bien, quand on voit mal, tu mets un léger flotteur comme repère.
+1177|Tonton et Tata, il y a combien d'années qu'ils se sont mariés aujourd'hui ?
+1178|Il y a dix-sept ans. || En fait, c'était prévu hier, || mais c'était dimanche et la mairie de l'arrondissement de Suginami était fermée.
+1179|Eh oui, déjà dix-sept ans…
+1180|Boku, c'est la première fois que tu habites dans une maison avec véranda ?
+1181|Dans cette maison, où qu'on soit, on a une brise fraîche et agréable… || donc, il y a bien un ventilateur, mais on ne s'en sert presque jamais.
+1182|Oui, les maisons d'autrefois étaient toutes comme ça. || Si le sol alentour est tout bétonné, || ça ne marcherait sans doute pas comme ça…
+1183|Le plafond est haut, c'est bien, non ?
+1184|À cette heure-là, je suis toujours déjà rentré à la maison, j'ai cessé de travailler. || Mais la clé de l'atelier reste ouverte jusque juste avant le dîner, || alors n'entre pas là-bas quand je n'y suis pas.
+1185|Aujourd'hui, tu as bien arrosé les ipomées, merci pour ton travail. || N'oublie pas de continuer à partir de demain.
+1186|Notre potager, on ne l'a fait que juste assez grand pour manger nous-mêmes. || Tout ce qui est facile, c'est le mieux.
+1187|Merci pour ton aide au potager aujourd'hui. || Notre potager est petit, || il est peut-être parfait pour que tu nous aides.
+1188|Aller à la réunion du village, quelle corvée… || Boku, tu veux y aller à ma place ?
+1189|Pas question ! Si tu dis ça et que Boku attrape ta paresse, || c'est moi qui me ferai gronder…
+1190|Ça fait combien de jours que je ne suis pas sorti de cette vallée…
+1191|Ah, quelle fatigue… || Aujourd'hui, j'ai monté la garde toute la journée dans le champ de pastèques. || Mais grâce à ça, aucun dégât aujourd'hui.
+1192|La garde d'aujourd'hui était vraiment fatigante… || Mais justement ce jour-là, pas de voleur de pastèques.
+1193|Mais bon, le guet du champ, c'est fini après aujourd'hui. || Parce que c'est trop pénible, vraiment…
+1194|Boku, tu commences à t'habituer à cette maison ?
+1195|Ah bon… || Cette maison était à l'origine une maison de paysans de la région de Kanazawa, construite au milieu de l'ère Meiji. || Celui qui vivait ici avant moi l'a rachetée et l'a transplantée ici.
+1196|Transplantée ?
+1197|C'est déménager avec tout le bâtiment. || On dirait un bernard-l'ermite.
+1198|Hmm, une très bonne brise entre aujourd'hui.
+1199|Au fait, le feu d'artifice est bientôt là… || Tiens ? C'est quel jour déjà ?
+1200|Le feu d'artifice du village du bas, la meilleure vue, c'est depuis la chambre de Boku.
+1201|Tiens ? Finalement, le feu d'artifice, c'était hier… || Au fait… lui aussi, il adorait le feu d'artifice de Sagi-no-Sato.
+1202|Ah… j'aurais voulu voir le feu d'artifice.
+1203|Kaoru, une bière !
+1204|Si tu nettoies la cuisinière, je veux bien y réfléchir.
+1205|Bon ! Par la télékinésie, la bière jusqu'ici…
+1206|Ouf… j'ai encore plus soif.
+1207|Avant l'allumage du four à la fin du mois, j'aimerais fendre encore du bois. || Je dois vite acheter une nouvelle hache et me débarrasser de la vieille rangée dans la grange…
+1208|Au fait, la hache que j'avais rangée dans la grange a disparu. || Ce n'est quand même pas un ours à collier qui l'a emportée.
+1209|Hm… le carillon à vent sonne bien… la brise est agréable…
+1210|Kenbō, toujours aussi heureux… || Cette année, la troupe de singes n'est pas venue.
+1211|Les singes viennent ici ?
+1212|Bien sûr, on est au fond de la montagne. || Les singes font le tour des vallées d'ici tous les deux ou trois ans. || Mais les dégâts aux cultures sont toujours plus graves à cause des sangliers.
+1213|Tout à l'heure, j'ai remarqué que Kenbō… il n'est pas un peu chauve ?
+1214|Kenbō, on l'a élevé depuis que nous habitions à Tokyo. || Alors il est bientôt un vieux monsieur. || Il faut être gentil avec les personnes âgées.
+1215|Boku, la pêche, ça va ces temps-ci ?
+1216|Excellent || Bof
+1217|En particulier le yamame, il faut ferrer tôt, très tôt. || Ce poisson juge en un instant que l'appât est faux et le recrache. || Alors il vaut mieux ferrer avant même qu'il prenne l'hameçon.
+1218|Mais dans les rivières d'ici, presque aucun pêcheur ne vient, || donc les poissons ne sont pas habitués aux humains, c'est très facile.
+1219|Il fait lourd ce soir…
+1220|Je devrais bientôt sortir le ventilateur.
+1221|Tiens, Nora de chez nous meugle à cette heure… || Que se passe-t-il ?
+1222|Nora, c'est le nom de la vache ?
+1223|C'est ça.
+1224|Pourquoi Nora ?
+1225|C'était une vache errante (nora-ushi), alors on l'a appelée Nora. || Mais c'est bizarre, un loup est peut-être venu ?
+1226|Nora était un jour devant notre portail, tout simplement. || Et finalement, comme on n'a pas trouvé son propriétaire, || elle est restée chez nous : notre Nora.
+1227|Je vais peut-être aller me promener jusqu'à la tente de la fille-loup.
+1228|Demain, j'irai chez le coiffeur.
+1229|Ce que j'ai entendu aujourd'hui chez le coiffeur : || nos pastèques sont plutôt bonnes, paraît-il, ça se dit au village du bas.
+1230|Surtout chez les enfants, paraît-il. || C'est pour notre consommation, elles ne se vendent nulle part, normalement.
+1231|La psychologie des filles, nous les hommes, on n'y comprend rien.
+1232|Tu parles de quoi ?
+1233|D'un père soucieux qui a une fille adolescente…
+1234|L'ado-lessence ?
+1235|L'adolescence.
+1236|Notre adolescence à nous, c'était encore l'époque où le Japon était très pauvre.
+1237|Pff……
+1238|À ton âge, Boku, || papa et maman sont encore des êtres parfaits, non ?
+1239|Je ne comprends pas bien.
+1240|Mes parents, pour moi… || en tout cas jusqu'à mes trente ans passés, || je n'avais pu trouver en eux ni défauts humains ni grandes impostures. || D'une certaine manière, des êtres presque parfaits… || Mais quand ça a été mon tour d'être parent, || voilà que ma fille de quinze ans m'a pris de front…
+1241|…Tu as perdu.
+1242|C'est peut-être ça… || Mais les parents, c'est peut-être toujours un peu comme ça, à toutes les époques.
+1243|Aujourd'hui, même la brise qui traverse la véranda est mitigée…
+1244|Kaoru, une bière… non, laisse tomber, finalement non.
+1245|Ces temps-ci, je manque de sommeil…
+1246|Il faudrait bientôt allumer le four noborigama.
+1247|Hein ? Quand ça ?
+1248|Bientôt…
+1249|Le four noborigama… en été, quelle chaleur.

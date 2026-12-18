@@ -12,6 +12,27 @@ Quick map of the big findings:
 - The vertical text menus are one widget with 14 layouts. All of them are patched to horizontal rows. `harness/forcer.py` draws each one, `harness/fitcheck.py` measures them.
 - The audit build (`BNN_AUDIT=1`) plus `harness/audit.py` finds vertical or off-screen text.
 
+## Session note 12/17/26: build coverage check, French story text (not built yet)
+
+- **Issue #2 (uncle's end-of-day pickup still Japanese):** the line is translated (id 465, `M_A19000:0008_00`, "All right! Playtime's over
+  for today. || Dinner is ready!"), so the build was not writing it. `build_patch.py` silently skipped any gz container with 200+ entries
+  (gzc_unpack.py, where tr/ was dumped from, takes up to 2000) and any container whose name slots are not 0x10 apart (Container.pack
+  rebuilt them that way, so `pack() == raw` failed). Both fixed: same 2000 limit, Container keeps each name's original offset, non-scene
+  entries are skipped one by one. The build now counts every write and stops if a translated line is written fewer times than the dump
+  saw it (`BNN_STRICT=0` to build anyway); skipped containers are listed. Confirm on the next build that id 465 is no longer reported and
+  that the pickup scene shows English.
+- **French (issue #1):** `docs/translation-table-fr.tsv` (Pierrot117) -> `tools/tsv2tr.py` -> `work/tr_fr/`; `BNN_LANG=fr` makes entext
+  read it, with French speaker labels ("Oncle : ..."). Choice options in that table are " / "-separated like the Japanese column; tsv2tr
+  turns them into "||". Spaces before ? ! : ; and inside « » become U+00A0, drawn with the space glyph but never broken.
+- **13 new glyphs** (À Ç É â ê î ï ô ù û œ « ») appended to work/glyphs.txt and chars.txt; existing glyph codes are unchanged (they pack
+  first). Rendered with `tools/render_glyphs.py` (Pillow/FreeType, fitted to the CoreText glyphs: M PLUS Rounded 1c Medium 13 px,
+  baseline 11.875 px, gamma 0.45; mean error 1.5/255 per pixel, advances within 0.005 px). Re-render them with render_glyphs.swift for
+  an exact match if they look off. À/É accents touch the top pixel row, so the outline is clipped 1 px there. Font rows 22-23 now full,
+  overflow lands in row 24 (8 slots left).
+- `tools/textcheck.py [lang]` runs entext layout on the TSV with codes rebuilt from glyphs.txt (no game files): 0 problems for en and fr.
+  Widest French choice option 260 px (id 771) vs 196 px in English; run harness/fitcheck.py on the French build.
+- Found, not changed: id 1896 is in both tr/b07.txt and tr/b08.txt with different wording (b08 loads last and wins).
+
 ## Session note 11/14/26 (later): scene warp + fixes
 
 - **Scene warp works.** Boot into the debug menu (`harness/dbgmenu.py`), page 0 item 0 = `mode_map` (CIRCLE). It shows an invisible map-select UI.
