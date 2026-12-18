@@ -7,7 +7,7 @@
 246|Oui, d'accord ! || Pas question !
 247|Je m'en doutais.
 248|Allons, ne dis pas ça, aide-moi.
-249|Si jamais l'éclosion était sur le point de commencer || pendant que je ne regarde pas, || prévenez-moi en vitesse.
+249|Si jamais l'éclosion était sur le point de commencer || pendant que je ne regarde pas, || préviens-moi en vitesse.
 250|Écoute, viens voir de temps en temps à partir de demain.
 251|Aujourd'hui, je fais le guet pour que le voleur de pastèques ne vienne pas.
 252|Ah, c'est justement par une chaleur pareille qu'on a envie de pastèque fraîche.

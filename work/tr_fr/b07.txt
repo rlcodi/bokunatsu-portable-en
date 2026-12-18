@@ -5,7 +5,7 @@
 1764|Ah… je suis vraiment du genre sombre, moi… || qu'est-ce que je fabrique dehors à cette heure ?
 1765|Maintenant que tu es grand frère, Boku, il faut que tu sois plus responsable.
 1766|Oui ! Je ferai de mon mieux.
-1767|Celle qui devrait être plus responsable, c'est peut-être grande sœur…
+1767|Celle qui devrait être plus responsable, c'est peut-être plutôt moi…
 1768|Beurk… de la fumée dans les yeux…
 1769|Ça va ? || J'ai l'impression d'avoir fait un énorme fiasco, grande sœur Moe… || Tu n'as plus la tête qui tourne ?
 1770|Papa m'a grondée, alors paraît-il que je suis au désespoir.
@@ -38,7 +38,7 @@
 1797|Ah… j'arrête les révisions… || quelle corvée.
 1798|Si une guerre éclatait, l'examen d'entrée de l'an prochain disparaîtrait net, non ?
 1799|Mais si une guerre éclatait vraiment, ce serait quand même bien embêtant.
-1800|Hé hé… en ce moment, grande sœur écrit || avec passion quelque chose de très très important.
+1800|Hé hé… en ce moment, j'écris || avec passion quelque chose de très, très important.
 1801|Demain… est-ce que le temps sera beau ?
 1802|Les feux d'artifice « senkō hanabi », c'est triste, non ?
 1803|Pourquoi ?
@@ -54,7 +54,7 @@
 1813|Mais au cap, moi… j'ai pensé à maman.
 1814|Bizarre… || le facteur n'est pas venu aujourd'hui, non ?
 1815|Je commence à me demander si j'ai bien mis le timbre…
-1816|Grande sœur a pris sa décision. Pardon, Boku, de t'avoir causé des soucis…
+1816|J'ai pris ma décision. Pardon, Boku, de t'avoir causé tous ces soucis…
 1817|Je vais saisir cette occasion… et faire un régime à fond !
 1818|Pardon, Boku, mais || avec la surprise du bain… || le brouillard dans mon cœur s'est un peu dissipé, je me sens plus légère.
 1819|Mais pour tout ce qui est étude, jeunesse… || les choses compliquées, je n'ai toujours aucune envie.
@@ -70,7 +70,7 @@
 1829|Pourquoi, je me le demande ? Ça m'intrigue un peu.
 1830|Dis, j'ai trouvé quelque chose de mystérieux au fond de la grotte.
 1831|Quoi, quoi… hmm, je suis en mode flemme, alors apporte-le demain à midi.
-1832|Grande sœur a sommeil…
+1832|J'ai sommeil, moi…
 1833|Aujourd'hui, Shirabe… paraît-il que papa l'a trouvée dans le champ de tournesols. || Garde bien le cadeau de Shirabe…
 1834|Shirabe, elle est partie dès l'aube cueillir des tournesols pour te les offrir, Boku ?
 1835|Je ne sais pas…
@@ -81,7 +81,7 @@
 1840|Ah… après-demain, déjà l'école de nouveau…
 1841|Je n'ai envie de rien… || je vais peut-être mourir comme ça, sans manger…
 1842|Je suis bête.
-1843|Grande sœur a un caractère terriblement cruel…
+1843|J'ai vraiment un caractère cruel…
 1844|Haa… je suis trop honnête.
 1845|…Que faire ?
 1869|Tu as utilisé les pétards.
@@ -121,7 +121,7 @@
 1904|Ah, c'est vrai… elle était en fin de vie, sans doute. || Ensuite, on pourra récolter plein de bonnes graines d'ipomée. || Boku… merci pour ton travail.
 1905|Dis, toi aussi tu aimes les tournesols ?
 1906|Tous les garçons aiment les tournesols ?
-1907|Notre grand frère, celui qui est mort, adorait aussi les tournesols…
+1907|Notre fils, celui qui est mort, adorait aussi les tournesols…
 1908|Pardon…
 1909|Hop !
 1910|Ciel dégagé ! || La lessive en plein été, c'est vraiment agréable !
@@ -165,7 +165,7 @@
 1948|…Ça existe vraiment, ça ?
 1949|Oui, toutes les femmes le savent.
 1950|Hier, il y avait le feu d'artifice de Sagi-no-Sato. || On devait le voir de ta chambre, || tu ne l'as pas remarqué ?
-1951|Le feu d'artifice d'hier était très beau, non ? || Le grand frère de la maison aussi adorait le feu d'artifice de Sagi-no-Sato.
+1951|Le feu d'artifice d'hier était très beau, non ? || Notre fils aussi adorait le feu d'artifice de Sagi-no-Sato.
 1952|Les feux d'artifice de mon enfance, || j'étais si petite que je ne me souviens que du motif du yukata des gens devant moi.
 1953|Une lettre importante, très importante~
 1954|Dis, c'est quelle chanson ?
@@ -193,7 +193,7 @@
 1976|Moe disait : Boku, accès autorisé ! || Hihi, qu'est-ce que ça peut être ? || Si ça t'intrigue, va voir dans la chambre.
 1977|Sauce de soja… gingembre… sucre… || …et comme poisson, qu'est-ce que je vais prendre ?
 1978|Aujourd'hui aussi, il souffle une bonne brise.
-1979|Dis, le grand frère de la maison, il est mort quand ?
+1979|Dis, ton fils, il est mort quand ?
 1980|……Il y a trois ans.
 1981|Boku, tu avais la rougeole à ce moment-là, alors tu n'as pas pu venir aux funérailles.
 1982|La rouge-hôle ?

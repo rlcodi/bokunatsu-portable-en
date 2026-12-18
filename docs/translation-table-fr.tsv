@@ -21,7 +21,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 19	b00	line	教頭せんせ	Directeur adjoint	子供がたちが集まる場所といえば秘密基地のことかい？	Les endroits où les enfants se retrouvent… tu veux dire leur cachette secrète ?	M_A03000:9107_04
 20	b00	line	教頭せんせ	Directeur adjoint	なになにそれはたいへんだな || 何か長いものでつついてみたらどうだろう || うーん、たとえば釣り竿とか…	Quoi, quoi ? Voilà un sacré problème ! || Et si tu essayais de la piquer avec quelque chose de long ? || Hmm, une canne à pêche, par exemple…	M_A03000:9107_06
 21	b00	line	教頭せんせ	Directeur adjoint	それは近くの木を切り倒して橋を作るしかないな || 斧があればいいんだけど… || たとえば物置は調べてみたかい？	Alors il ne reste qu'à abattre un arbre des environs pour faire un pont. || Si seulement on avait une hache… || As-tu fouillé la remise, par exemple ?	M_A03000:9107_08
-22	b00	line	教頭せんせ	Directeur adjoint	なんだキミも虫相撲をやっているのか || 勝つためには試合開始直前に、土俵の上で虫の背中をつつくこと || とにかく何度かしつこくつついてみるんだ || そうすると虫が興奮して技が出やすくなる || これが、先生直伝のウルトラつんつん必勝法だ	Tiens, toi aussi tu fais du sumo d'insectes ? || Pour gagner, juste avant le début du combat, pique ton insecte dans le dos sur le ring. || Insiste, pique-le plusieurs fois sans lâcher. || L'insecte s'excite et sort plus facilement ses prises. || C'est la méthode infaillible « Ultra Pique-Pique », secret transmis par ton professeur !	M_A03000:9107_10
+22	b00	line	教頭せんせ	Directeur adjoint	なんだキミも虫相撲をやっているのか || 勝つためには試合開始直前に、土俵の上で虫の背中をつつくこと || とにかく何度かしつこくつついてみるんだ || そうすると虫が興奮して技が出やすくなる || これが、先生直伝のウルトラつんつん必勝法だ	Tiens, toi aussi tu fais du sumo d'insectes ? || Pour gagner, juste avant le début du combat, pique ton insecte dans le dos sur le ring. || Insiste, pique-le plusieurs fois sans lâcher. || L'insecte s'excite et sort plus facilement ses prises. || C'est ma méthode infaillible, le « Ultra Pique-Pique » ! Un secret, hein !	M_A03000:9107_10
 23	b00	line	教頭せんせ	Directeur adjoint	キミがもしうちの中学の生徒だったら || 毎晩深夜まで勉強しろ！一学期の復習をわすれるな！ || なーんて言いたいところだけれど || まだ小学生だしな…	Si tu étais élève de notre collège, || je te dirais : « Étudie jusque tard chaque soir ! N'oublie pas de réviser le premier trimestre ! » || Voilà ce que j'aimerais dire, mais… || tu es encore à l'école primaire, après tout…	M_A03000:9107_12
 24	b00	line	教頭せんせ	Directeur adjoint	虫網は家の中では使えないけど || でも、家の外に出て虫網を装備すればいつでも使えるはずだ || 試しにやってみるがいい	Le filet à insectes ne s'utilise pas dans la maison, || mais une fois dehors, tu peux l'équiper et t'en servir à tout moment. || Essaie donc !	M_A03000:9107_14
 25	b00	line	教頭せんせ	Directeur adjoint	なになに… || うんうんそれはちょうどこの裏手の方にたくさんいるな || 山の奥深いところに入っていく秘密の抜け道があるんだ	Voyons voir… || Oui, oui, il y en a justement beaucoup par ici, derrière. || Il y a un passage secret qui s'enfonce profondément dans la montagne.	M_A03000:9107_16
@@ -30,7 +30,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 28	b00	line	教頭せんせ	Directeur adjoint	海で泳ぎたかったらぼくのなつやすみ２海の冒険篇あれをやりなさい！	Si tu veux nager dans la mer, joue donc à « Boku no Natsuyasumi 2 : Aventure en mer » !	M_A03000:9107_22
 29	b00	line	教頭せんせ	Directeur adjoint	運を良くする方法？ || それはお地蔵さまにお祈りすることだな || まさにカミダノミ！ || …こらこら、先生が言ったことだからって || なーんでも簡単に信じちゃいけないよ	Un moyen d'avoir de la chance ? || Prier la statue de Jizō ! || Se remettre aux dieux, c'est le mot ! || …Hé, hé, ce n'est pas parce que c'est ton professeur qui le dit || qu'il faut tout croire si facilement.	M_A03000:9107_24
 30	b00	line	教頭せんせ	Directeur adjoint	それは先生も同じだ	C'est pareil pour moi.	M_A03000:9107_26
-31	b00	line	教頭せんせ	Directeur adjoint	ちなみに先生はスイカ泥棒じゃないぞ	Au fait, ton professeur n'est pas le voleur de pastèques, hein !	M_A03000:9107_01
+31	b00	line	教頭せんせ	Directeur adjoint	ちなみに先生はスイカ泥棒じゃないぞ	Au fait, ce n'est pas moi, le voleur de pastèques, hein !	M_A03000:9107_01
 32	b00	line	教頭せんせ	Directeur adjoint	彼女は私に負けず劣らずがんばり屋さんなんだ || こう見えても先生とは仲がいいんだよ	Elle travaille aussi dur que moi. || Même si ça ne se voit pas, on s'entend bien, elle et moi.	M_A03000:9107_03
 33	b00	line	教頭せんせ	Directeur adjoint	そういえば高速道路の下に || 子供たちが勝手にものを持ち込んで遊んでいると || 父兄から苦情がきたことがあったな || いいかい、くれぐれもあそこに行っちゃダメだぞ	À propos, sous l'autoroute, || des enfants apportent des affaires et y jouent comme ils veulent, || des parents s'en sont plaints. || Écoute bien : n'y va surtout pas !	M_A03000:9107_05
 34	b00	line	教頭せんせ	Directeur adjoint	でも危ないから || 釣り竿でつつくのは一日一回だけにしておくんだ || わかったかい	Mais c'est dangereux, || ne la pique avec la canne à pêche qu'une fois par jour. || Compris ?	M_A03000:9107_07
@@ -248,7 +248,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 246	b01	choice			うん、いいよ！ / そんなのやだよ！ / 	Oui, d'accord ! / Pas question ! / 	M_A14000:-
 247	b01	line	アニキくん	Aniki	そうくると思った	Je m'en doutais.	M_A14000:9003_08
 248	b01	line	アニキくん	Aniki	まあまぁそんなこと言わないで協力してよ	Allons, ne dis pas ça, aide-moi.	M_A14000:9003_09
-249	b01	line	アニキくん	Aniki	もし僕がちょうど目を離している最中に || 羽化が始まりそうになったら || 大急ぎで教えて欲しいんだ	Si jamais l'éclosion était sur le point de commencer || pendant que je ne regarde pas, || prévenez-moi en vitesse.	M_A14000:9003_10
+249	b01	line	アニキくん	Aniki	もし僕がちょうど目を離している最中に || 羽化が始まりそうになったら || 大急ぎで教えて欲しいんだ	Si jamais l'éclosion était sur le point de commencer || pendant que je ne regarde pas, || préviens-moi en vitesse.	M_A14000:9003_10
 250	b01	line	アニキくん	Aniki	いいかい明日から時々、観に来てくれよ	Écoute, viens voir de temps en temps à partir de demain.	M_A14000:9003_11
 251	b01	line	おじ	Oncle	今日はこうやってスイカ泥棒が来ないように見張っているんだ	Aujourd'hui, je fais le guet pour que le voleur de pastèques ne vienne pas.	M_A14000:0614_00
 252	b01	line	おじ	Oncle	あぁ、こんな暑い日にこそ冷たいスイカを食べたいな	Ah, c'est justement par une chaleur pareille qu'on a envie de pastèque fraîche.	M_A14000:0614_01
@@ -812,7 +812,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 810	b03	line	詩	Shirabe	あ〜 その名前を言ったな！	Ah ! Tu as dit ce nom !	M_G02000:0402_05
 811	b03	line	ボク	Boku	な、なにそれ？	C-c'est quoi ?	M_G02000:0402_06
 812	b03	line	おば	Tante	詩の学校でのニックネームなの	C'est le surnom de Shirabe à l'école.	M_G02000:0402_07
-813	b03	line	おば	Tante	おねえちゃん！だめでしょ	Grande sœur ! Ce n'est pas bien.	M_G02000:0402_08
+813	b03	line	おば	Tante	おねえちゃん！だめでしょ	Moe ! Ce n'est pas gentil.	M_G02000:0402_08
 814	b03	line	萌	Moe	だって詩が、あんまり言うこと聞かないから…	Mais Shirabe n'écoute vraiment pas…	M_G02000:0402_09
 815	b03	line	詩	Shirabe	んじゃ！ 縁側で待ってるからね || バヨヨ〜ン！	Bon ! Je t'attends sur la véranda. || Bayoyon !	M_G02000:0402_10
 816	b03	line	おば	Tante	フフ…	Hihi…	M_G02000:0402_11
@@ -936,7 +936,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 934	b03	line	おば	Tante	詩ちゃんはなんでそう思ったの？	Pourquoi Shirabe pense ça ?	M_G02002:2101_04
 935	b03	line	詩	Shirabe	女の勘ね！	Intuition féminine !	M_G02002:2101_05
 936	b03	line	おば	Tante	あらま！	Ça alors !	M_G02002:2101_06
-937	b03	line	おじ	Oncle	ボクくんといっしょにこうやって朝ゴハンを食べるのも… || いよいよ明日でおしまいだね	Prendre le petit-déjeuner ensemble comme ça, avec Boku… || c'est enfin fini demain.	M_G02002:3001_00
+937	b03	line	おじ	Oncle	ボクくんといっしょにこうやって朝ゴハンを食べるのも… || いよいよ明日でおしまいだね	Prendre le petit-déjeuner ensemble comme ça, avec Boku… || demain, ce sera déjà la dernière fois.	M_G02002:3001_00
 938	b03	line	ボク	Boku	うん、そうだね || ボク、赤ちゃん見るの楽しみなんだ…	Oui, c'est vrai. || Moi, j'ai hâte de voir le bébé…	M_G02002:3001_01
 939	b03	line	おば	Tante	帰ったら、柚木さんによろしくね || 明日は、午前中におとうさんが来るらしいから || ここにいる間にやってしまわなければならないことは || 全部、今日中に終わらせちゃうんだよ	Quand tu rentreras, salue bien Mme Yuzuki. || Demain, papa viendra dans la matinée, || alors tout ce que tu dois faire ici avant de partir, || finis-le aujourd'hui, d'accord ?	M_G02002:3001_02
 940	b03	line	ボク	Boku	は〜い！	Oui !	M_G02002:3001_03
@@ -965,7 +965,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 963	b03	line	おば	Tante	なんでも、単純なのが一番よね	Tout ce qui est simple, c'est le mieux.	M_G02004:2901_04
 964	b03	line	ボク	Boku	それじゃ、まるでボクが…	Alors, c'est comme si moi…	M_G02004:2901_05
 965	b03	line	詩	Shirabe	だって男の子って、単純なんだもん！	Mais les garçons, c'est simple !	M_G02004:2901_06
-966	b03	line	おば	Tante	ボクくん、今日おばちゃんちはみんなで || ここの家のお兄ちゃんのお墓参りに行ってくるんだけど || 一人でお留守番していてくれるかな	Boku, aujourd'hui on va tous || au cimetière voir le grand frère de la maison. || Tu peux garder la maison tout seul ?	M_G02005:1501_00
+966	b03	line	おば	Tante	ボクくん、今日おばちゃんちはみんなで || ここの家のお兄ちゃんのお墓参りに行ってくるんだけど || 一人でお留守番していてくれるかな	Boku, aujourd'hui, on va tous || au cimetière, sur la tombe de notre fils. || Tu peux garder la maison tout seul ?	M_G02005:1501_00
 967	b03	line	ボク	Boku	うん、一人で大丈夫だよ	Oui, tout seul, ça va.	M_G02005:1501_01
 968	b03	line	詩	Shirabe	悪さすんじゃないのよ	Ne fais pas de bêtises.	M_G02005:1501_02
 969	b03	line	おば	Tante	まぁ、詩ったら	Voyons, Shirabe.	M_G02005:1501_03
@@ -976,11 +976,11 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 974	b03	line	おば	Tante	あらま	Ça alors.	M_G03000:0121_02
 975	b03	line	ボク	Boku	荷物、カバンに詰めたのおとうさんだから…	C'est papa qui a fait mon sac…	M_G03000:0121_03
 976	b03	line	おば	Tante	そうなんだ… || まぁ、男の子だから別にいっか	Ah bon… || Bah, c'est un garçon, ce n'est pas grave.	M_G03000:0121_04
-977	b03	line	おば	Tante	お兄ちゃんのお古着られるかなぁ？	Je me demande si les vieux habits du grand frère lui iraient ?	M_G03000:0121_05
+977	b03	line	おば	Tante	お兄ちゃんのお古着られるかなぁ？	Je me demande si les vieux habits de notre fils lui iraient ?	M_G03000:0121_05
 978	b03	line	ボク	Boku	え、お兄ちゃんって？	Hein, grand frère ?	M_G03000:0121_06
 979	b03	line	おば	Tante	…ふふ、いずれ実験してみようね	…Hihi, on essaiera un de ces jours.	M_G03000:0121_07
 980	b03	line	おば	Tante	さっきの写真、うまく撮れているといいね	Pourvu que la photo de tout à l'heure soit réussie.	M_G03000:0423_00
-981	b03	line	おば	Tante	今日、おねえちゃんの部屋に行ってみた？ || 本日からボクくん解禁…っておねえちゃん言ってたわよ	Tu es allé dans la chambre de grande sœur aujourd'hui ? || Grande sœur a dit qu'à partir d'aujourd'hui, Boku y a de nouveau accès…	M_G03000:0821_00
+981	b03	line	おば	Tante	今日、おねえちゃんの部屋に行ってみた？ || 本日からボクくん解禁…っておねえちゃん言ってたわよ	Tu es allé dans la chambre de Moe aujourd'hui ? || Moe a dit qu'à partir d'aujourd'hui, Boku y a de nouveau accès…	M_G03000:0821_00
 982	b03	line	おば	Tante	あっ… そろそろみりんがないなぁ || じゃあ、明日にしようかな	Ah… il n'y a bientôt plus de mirin, || bon, ce sera pour demain.	M_G03000:1021_00
 983	b03	line	おば	Tante	わっ！ 萌が買ってきたの、みりんじゃなくてサラダオイルだ〜 || もう、やだぁ〜！ || 煮付けがムニエルになっちゃった！	Oh ! Ce que Moe a rapporté, ce n'est pas du mirin, c'est de l'huile de salade ! || Franchement ! || Mon plat mijoté devient une meunière !	M_G03000:1121_00
 984	b03	line	おば	Tante	いい結果がでればいいなぁ…	Pourvu qu'on ait de bons résultats…	M_G03000:1820_08
@@ -994,7 +994,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 992	b03	line	ボク	Boku	女の人ってデラックスなんだね	Les femmes, c'est vraiment de luxe.	M_G03000:1820_04
 993	b03	line	おば	Tante	…デリケートじゃないのかな？	…Tu voulais dire « délicates », non ?	M_G03000:1820_05
 994	b03	line	ボク	Boku	…それ	…C'est ça.	M_G03000:1820_06
-995	b03	line	おば	Tante	今日は、おねえちゃんそっとしておいてあげてね	Aujourd'hui, laisse grande sœur tranquille.	M_G03000:1820_07
+995	b03	line	おば	Tante	今日は、おねえちゃんそっとしておいてあげてね	Aujourd'hui, laisse Moe tranquille.	M_G03000:1820_07
 996	b03	line	おば	Tante	まぁ、おねえちゃんのダイエットにはちょうどいいのかな…	Bon, pour son régime, c'est peut-être bien ainsi…	M_G03000:1921_00
 997	b03	line	ボク	Boku	おじちゃんがおばちゃんには絶対秘密だぞって言っていたから || 何も教えないよ	Tonton m'a dit que c'était un secret absolu pour Tata, || donc je ne dirai rien.	M_G03000:2221_00
 998	b03	line	おば	Tante	あらそうなの？ 貴重な情報をありがとうボクくん	Ah bon ? Merci pour cette précieuse information, Boku.	M_G03000:2221_01
@@ -1088,9 +1088,9 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1086	b04	line	萌	Moe	え？ え〜と	Hein ? Euh…	M_G15000:0930_02
 1087	b04	line	萌	Moe	へへ、今はちょっとだけさぼりタイム	Hé hé, là, je fais juste une petite pause.	M_G15000:0930_03
 1088	b04	line	ボク	Boku	なんで、そんなにいつもお勉強ばっかりしているの？	Pourquoi tu étudies toujours autant ?	M_G15000:0930_04
-1089	b04	line	萌	Moe	それはね、おねえさんは悲しき受験生だからだよ	C'est parce que grande sœur est une triste candidate aux examens.	M_G15000:0930_05
+1089	b04	line	萌	Moe	それはね、おねえさんは悲しき受験生だからだよ	C'est parce que je suis une pauvre candidate aux examens.	M_G15000:0930_05
 1090	b04	line	萌	Moe	受験生かぁ…さえない青春だなぁ	Candidate aux examens… quelle jeunesse terne.	M_G15000:0930_06
-1091	b04	line	萌	Moe	えへへ… || 実は今おねえちゃんとっても幸せなんだ…	Hé hé… || en fait, en ce moment, grande sœur est très heureuse…	M_G15000:1130_00
+1091	b04	line	萌	Moe	えへへ… || 実は今おねえちゃんとっても幸せなんだ…	Hé hé… || en fait, en ce moment, je suis très heureuse…	M_G15000:1130_00
 1092	b04	line	萌	Moe	どうしても	Malgré tout.	M_G15000:1130_02
 1093	b04	line	萌	Moe	だって幸せなんだもん	Parce que je suis heureuse, voilà.	M_G15000:1130_03
 1094	b04	line	萌	Moe	さっきのお坊さん面白かったでしょ || 毎年、少しづつパワーアップしてるんだよ	Le moine de tout à l'heure était drôle, non ? || Chaque année, il gagne en puissance.	M_G15000:1230_00
@@ -1108,7 +1108,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1106	b04	line	ボク	Boku	なにが？	Qu'est-ce qui ne vient pas ?	M_G15000:1730_01
 1107	b04	line	萌	Moe	もし、明日中に返事が来なかったら、思いきって電話してみようかな…	Si la réponse n'arrive pas d'ici demain, je me jetterai à l'eau et je téléphonerai…	M_G15000:1730_03
 1108	b04	line	萌	Moe	ねぇねぇ、そういえば龍神池のふちにある防空壕って入ったことある？ || あそこは、もう半分崩れかかっているから入っちゃだめよ || とっても危ないんだから	Dis, tu es déjà entré dans l'abri antiaérien au bord de l'étang Ryūjin ? || Il est à moitié effondré, n'y entre pas. || C'est très dangereux.	M_G15000:2630_00
-1109	b04	line	萌	Moe	おねえちゃんは臆病者だからあそこは怖くて入れないなぁ	Grande sœur est une froussarde, alors je ne peux pas y entrer, j'ai trop peur.	M_G15000:2630_01
+1109	b04	line	萌	Moe	おねえちゃんは臆病者だからあそこは怖くて入れないなぁ	Je suis une froussarde, moi, j'ai bien trop peur d'y entrer.	M_G15000:2630_01
 1110	b04	line	萌	Moe	いやぁ、昨日の夜受験勉強してたらさ… || なんつ〜か、本格的に居眠りしちゃって、教科書ぐちゃぐちゃ	Hier soir, pendant que je révisais… || comment dire, je me suis carrément endormie, et mon manuel est tout froissé.	M_G15000:2630_02
 1111	b04	line	萌	Moe	よだれで	À cause de la bave.	M_G15000:2630_04
 1112	b04	line	萌	Moe	新学期になって、成績悪くなかったら || もうちょっとマイペースで勉強しようかな	À la rentrée, si mes notes ne sont pas mauvaises, || je réviserai à mon propre rythme.	M_G15000:2630_05
@@ -1162,11 +1162,11 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1160	b04	line	ボク	Boku	…栄養	…Des nutriments.	M_G16001:2130_02
 1161	b04	line	萌	Moe	あ〜あ、ほんとになんにもやる気がしないなぁ || ここで寝たま〜んまでなんでもできるといいのになぁ…	Ah… je n'ai vraiment envie de rien. || Si seulement je pouvais tout faire en restant couchée ici…	M_G16001:2330_17
 1162	b04	line	萌	Moe	あ〜あ… なんか誰でもいいから私を元気にして欲しいな	Ah… n'importe qui, j'aimerais que quelqu'un me redonne la pêche.	M_G16001:2330_18
-1163	b04	line	萌	Moe	最近、昼間眠くてさ || おねえちゃん、夜型になっちゃったのかな	Ces temps-ci, j'ai sommeil en journée, || grande sœur est peut-être devenue un oiseau de nuit.	M_G16001:2430_00
+1163	b04	line	萌	Moe	最近、昼間眠くてさ || おねえちゃん、夜型になっちゃったのかな	Ces temps-ci, j'ai sommeil en journée, || je suis peut-être devenue noctambule.	M_G16001:2430_00
 1164	b04	line	ボク	Boku	ヨルガータ？	Un oiseau de nuit ?	M_G16001:2430_01
 1165	b04	line	萌	Moe	夜行性ってことだよ || フクロウさんとかコウモリくん… || ムササビさんとかモモンガちゃんもそうだね	Ça veut dire nocturne, || comme les hiboux, les chauves-souris… || les grands et petits polatouches aussi.	M_G16001:2430_02
 1166	b04	line	萌	Moe	でも、ムササビさんとモモンガちゃんの違いは聞かないでね	Mais ne me demande pas la différence entre le grand polatouche et le petit polatouche.	M_G16001:2430_03
-1167	b04	line	萌	Moe	ねぇ、不思議な話なんだけどさ || あの、教頭先生がこの辺の山中に宝物を隠したって話… || おねえちゃん、なんだか気になってしょうがないんだよね…	Dis, c'est une histoire étrange, mais… || cette histoire du directeur adjoint qui aurait caché un trésor dans les montagnes d'ici… || grande sœur n'arrive pas à ne pas y penser…	M_G16001:2530_00
+1167	b04	line	萌	Moe	ねぇ、不思議な話なんだけどさ || あの、教頭先生がこの辺の山中に宝物を隠したって話… || おねえちゃん、なんだか気になってしょうがないんだよね…	Dis, c'est une histoire étrange, mais… || cette histoire du directeur adjoint qui aurait caché un trésor dans les montagnes d'ici… || je n'arrête pas d'y penser…	M_G16001:2530_00
 1168	b04	line	萌	Moe	いったいどこに隠したんだろう？ || この辺の山中に、いかにも宝物を隠しましたって場所はないからなぁ…	Où l'a-t-il caché ? || Dans ces montagnes, il n'y a aucun endroit qui ressemble à une cachette de trésor…	M_G16001:2530_01
 1169	b04	line	萌	Moe	朝方まで勉強してたんだ…	J'ai étudié jusqu'à l'aube…	M_G16001:2530_02
 1170	b04	line	萌	Moe	だから、もう少し横になってたいんだな	C'est pourquoi je voudrais rester couchée encore un peu.	M_G16001:2530_03
@@ -1496,7 +1496,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1494	b05	line	萌	Moe	いっしょにお風呂入ろ	Prenons le bain ensemble.	M_G02200:2104_02
 1495	b05	line	ボク	Boku	…え？ なんで？	…Hein ? Pourquoi ?	M_G02200:2104_03
 1496	b05	line	萌	Moe	いっしょに入ろ…背中、流してあげるから	Prenons-le ensemble… je te frotterai le dos.	M_G02200:2104_04
-1497	b05	line	おば	Tante	おねえちゃん、詩今日はどうもありがとう || プレゼントはおとうさんおかあさんの一生の宝物にするからね	Grande sœur, Shirabe, merci pour aujourd'hui. || Votre cadeau, papa et maman le garderont comme le trésor de toute leur vie.	M_G02200:2204_00
+1497	b05	line	おば	Tante	おねえちゃん、詩今日はどうもありがとう || プレゼントはおとうさんおかあさんの一生の宝物にするからね	Moe, Shirabe, merci pour aujourd'hui. || Votre cadeau, papa et maman le garderont comme le trésor de toute leur vie.	M_G02200:2204_00
 1498	b05	line	萌	Moe	宝物かぁ… || 私も一生の宝物なんて言えるものを欲しいな…	Un trésor de toute une vie… || moi aussi, j'aimerais avoir quelque chose que je puisse appeler ainsi…	M_G02200:2204_01
 1499	b05	line	おじ	Oncle	萌はまだ十五なんだから || これからいくらでも見つけることができるんじゃないか？	Moe n'a que quinze ans, || elle en trouvera encore plein, non ?	M_G02200:2204_02
 1500	b06	line	萌	Moe	う〜ん、人生そうあるべきよね…	Hmm, la vie devrait être comme ça…	M_G02200:2204_03
@@ -1564,7 +1564,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1562	b06	line	沙織	Saori	あら、誰かしら？ごめんなさい入っていますよ	Oh, qui est-ce ? Pardon, je suis dedans.	M_G04204:2061_00
 1563	b06	line	萌	Moe	あのさ…	Dis…	M_G05200:2104_05
 1564	b06	line	ボク	Boku	なあに？	Quoi ?	M_G05200:2104_06
-1565	b06	line	萌	Moe	おねえちゃん…失恋しちゃったんだ	Grande sœur… a eu un chagrin d'amour.	M_G05200:2104_07
+1565	b06	line	萌	Moe	おねえちゃん…失恋しちゃったんだ	J'ai… eu un chagrin d'amour.	M_G05200:2104_07
 1566	b06	line	萌	Moe	わ！	Oh !	M_G05200:2104_08
 1567	b06	line	ボク	Boku	男の子だって…	Même les garçons…	M_G06200:2904_06
 1568	b06	line			やったぁおめでとう	Bravo, félicitations !	M_G06200:2904_07
@@ -1732,9 +1732,9 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1730	b06	line	萌	Moe	卒業したら必ず帰ってくるよ	Je reviendrai sûrement après mes études.	M_G17200:2432_11
 1731	b06	line	ボク	Boku	絶対に？	Promis ?	M_G17200:2432_12
 1732	b06	line	萌	Moe	うん！	Oui !	M_G17200:2432_13
-1733	b06	line	萌	Moe	おねえちゃん、今晩お豆腐屋さんなの	Ce soir, grande sœur est la marchande de tofu.	M_G17200:2432_17
+1733	b06	line	萌	Moe	おねえちゃん、今晩お豆腐屋さんなの	Ce soir, ma clarinette fait la trompette du marchand de tofu.	M_G17200:2432_17
 1734	b06	line	ボク	Boku	ねぇボク、洞窟の奥で不思議なものを拾ったんだ	Dis, j'ai ramassé quelque chose de mystérieux au fond de la grotte.	M_G17200:2432_14
-1735	b06	line	萌	Moe	え？ なんだろう？ || じゃあ、明日の昼にでもおねえちゃんのお部屋に持ってきてね	Hein ? Quoi donc ? || Alors apporte-le dans la chambre de grande sœur demain à midi.	M_G17200:2432_15
+1735	b06	line	萌	Moe	え？ なんだろう？ || じゃあ、明日の昼にでもおねえちゃんのお部屋に持ってきてね	Hein ? Qu'est-ce que c'est ? || Alors apporte-le dans ma chambre demain midi.	M_G17200:2432_15
 1736	b06	line	萌	Moe	なんか、あの古い手紙を読んだらさ || 私の悩みなんて、もしかしたらちっぽけ？ || なんて、頭混乱してグルングルン…	Quand j'ai lu cette vieille lettre, || mes soucis à moi, ce n'est peut-être rien du tout ? || Ma tête tourne, tout est confus…	M_G17200:2331_00
 1737	b06	line	ボク	Boku	でも、あれは誰のものなの？	Mais à qui appartient-elle ?	M_G17200:2331_01
 1738	b06	line	萌	Moe	誰かはわからないけどん〜 なんつうか… || とっても心の暖かい人が残していったものなんだろうね…	Je ne sais pas qui, mais… comment dire… || c'est sûrement laissé par quelqu'un au cœur très chaleureux…	M_G17200:2331_02
@@ -1766,7 +1766,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1764	b07	line	萌	Moe	あ〜あ… 私ってやっぱり根暗なんだなぁ || こんな時間にお外でいったい何をやってるんだろう？	Ah… je suis vraiment du genre sombre, moi… || qu'est-ce que je fabrique dehors à cette heure ?	M_G17200:2732_07
 1765	b07	line	萌	Moe	お兄ちゃんになったんだからボクくんももっとしっかりしなきゃね	Maintenant que tu es grand frère, Boku, il faut que tu sois plus responsable.	M_G17200:2932_00
 1766	b07	line	ボク	Boku	うん！ ボクがんばるよ	Oui ! Je ferai de mon mieux.	M_G17200:2932_01
-1767	b07	line	萌	Moe	しっかりしなきゃいけないのは、おねえちゃんの方だったりして…	Celle qui devrait être plus responsable, c'est peut-être grande sœur…	M_G17200:2932_02
+1767	b07	line	萌	Moe	しっかりしなきゃいけないのは、おねえちゃんの方だったりして…	Celle qui devrait être plus responsable, c'est peut-être plutôt moi…	M_G17200:2932_02
 1768	b07	line	萌	Moe	げ〜 煙が目に入っちゃったよぉ…	Beurk… de la fumée dans les yeux…	M_G17201:1104_08
 1769	b07	line	萌	Moe	大丈夫？ || なんだか萌ねえちゃん大失敗の巻って感じでした… || もう頭とかクラクラしない？	Ça va ? || J'ai l'impression d'avoir fait un énorme fiasco, grande sœur Moe… || Tu n'as plus la tête qui tourne ?	M_G13200:2105_00
 1770	b07	line	萌	Moe	おとうさんに怒られちゃった今の私はヤケクソなんだって	Papa m'a grondée, alors paraît-il que je suis au désespoir.	M_G13200:2105_02
@@ -1799,7 +1799,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1797	b07	line	萌	Moe	あ〜あ、もう勉強なんてやめやめ… || めんどくさい〜	Ah… j'arrête les révisions… || quelle corvée.	M_G15200:0931_00
 1798	b07	line	萌	Moe	戦争でも始まって、来年の入試、すぱっとなくならないかなぁ？	Si une guerre éclatait, l'examen d'entrée de l'an prochain disparaîtrait net, non ?	M_G15200:0931_01
 1799	b07	line	萌	Moe	でも、本当に戦争が始まったら、それなりに困るよなぁ	Mais si une guerre éclatait vraiment, ce serait quand même bien embêtant.	M_G15200:0931_02
-1800	b07	line	萌	Moe	えへへ…今、お姉ちゃんね || 大事な大事なものを熱烈、執筆中なんだ	Hé hé… en ce moment, grande sœur écrit || avec passion quelque chose de très très important.	M_G15200:1031_00
+1800	b07	line	萌	Moe	えへへ…今、お姉ちゃんね || 大事な大事なものを熱烈、執筆中なんだ	Hé hé… en ce moment, j'écris || avec passion quelque chose de très, très important.	M_G15200:1031_00
 1801	b07	line	萌	Moe	明日…お天気晴れるかなぁ？	Demain… est-ce que le temps sera beau ?	M_G15200:1031_01
 1802	b07	line	萌	Moe	線香花火って悲しいよね	Les feux d'artifice « senkō hanabi », c'est triste, non ?	M_G15200:1131_00
 1803	b07	line	ボク	Boku	なんでだろ？	Pourquoi ?	M_G15200:1131_01
@@ -1815,7 +1815,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1813	b07	line	ボク	Boku	でもボク…岬でおかあさんの事を思い出しちゃった	Mais au cap, moi… j'ai pensé à maman.	M_G15200:1431_03
 1814	b07	line	萌	Moe	変だなぁ… || 今日、郵便屋さん来てなかったよね？	Bizarre… || le facteur n'est pas venu aujourd'hui, non ?	M_G15200:1531_00
 1815	b07	line	萌	Moe	ちゃんと切手貼って出したか不安になってきたな…	Je commence à me demander si j'ai bien mis le timbre…	M_G15200:1531_01
-1816	b07	line	萌	Moe	おねえちゃん決心したんだボクくんにも色々、迷惑かけてごめんね…	Grande sœur a pris sa décision. Pardon, Boku, de t'avoir causé des soucis…	M_G15200:1931_00
+1816	b07	line	萌	Moe	おねえちゃん決心したんだボクくんにも色々、迷惑かけてごめんね…	J'ai pris ma décision. Pardon, Boku, de t'avoir causé tous ces soucis…	M_G15200:1931_00
 1817	b07	line	萌	Moe	このチャンスを生かしてさ… 徹底的にダイエットするんだ！	Je vais saisir cette occasion… et faire un régime à fond !	M_G15200:1931_01
 1818	b07	line	萌	Moe	なんだか私、ボクくんには悪いけど、お風呂でびっくりしたせいで… || 心のモヤモヤがちょっぴり晴れて、楽になったみたい	Pardon, Boku, mais || avec la surprise du bain… || le brouillard dans mon cœur s'est un peu dissipé, je me sens plus légère.	M_G15200:2105_11
 1819	b07	line	萌	Moe	でも、まだ勉強とか青春とか… || 面倒なことは、まったくやる気がしないなぁ…	Mais pour tout ce qui est étude, jeunesse… || les choses compliquées, je n'ai toujours aucune envie.	M_G15200:2105_13
@@ -1831,7 +1831,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1829	b07	line	萌	Moe	なんでだろ？ ちょっとだけ興味あるんだよね	Pourquoi, je me le demande ? Ça m'intrigue un peu.	M_G15200:2331_07
 1830	b07	line	ボク	Boku	ねぇボク、洞窟の奥で不思議なものを見つけたんだ	Dis, j'ai trouvé quelque chose de mystérieux au fond de la grotte.	M_G15200:2331_08
 1831	b07	line	萌	Moe	え〜 なに〜 || ん〜 今めんどくさがりやモードだから、明日の昼に持ってきて	Quoi, quoi… hmm, je suis en mode flemme, alors apporte-le demain à midi.	M_G15200:2331_09
-1832	b07	line	萌	Moe	もう、おねえちゃんおネムさんなの…	Grande sœur a sommeil…	M_G15200:2331_10
+1832	b07	line	萌	Moe	もう、おねえちゃんおネムさんなの…	J'ai sommeil, moi…	M_G15200:2331_10
 1833	b07	line	萌	Moe	今日、詩さぁ…おとうさんが見つけたときひまわり畑にいたらしいよ || 詩からのプレゼント、大事にしてあげてね…	Aujourd'hui, Shirabe… paraît-il que papa l'a trouvée dans le champ de tournesols. || Garde bien le cadeau de Shirabe…	M_G15200:3031_05
 1834	b07	line	萌	Moe	詩ったら、ボクくんにプレゼントするひまわりを摘みに || 朝っぱらから出かけてたのかなぁ？	Shirabe, elle est partie dès l'aube cueillir des tournesols pour te les offrir, Boku ?	M_G15200:3031_03
 1835	b07	line	ボク	Boku	どうなんだろ…	Je ne sais pas…	M_G15200:3031_04
@@ -1842,7 +1842,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1840	b07	line	萌	Moe	あ〜あ、あさってからまた、学校かぁ…	Ah… après-demain, déjà l'école de nouveau…	M_G15200:3031_07
 1841	b07	line	萌	Moe	もう、なんにもしたくないなぁ… || このまま… ご飯食べないで死んじゃうのかな…	Je n'ai envie de rien… || je vais peut-être mourir comme ça, sans manger…	M_G16201:1831_00
 1842	b07	line	萌	Moe	私ってバカだな	Je suis bête.	M_G16201:1831_01
-1843	b07	line	萌	Moe	おねえちゃんてひどく残酷な性格なんだ…	Grande sœur a un caractère terriblement cruel…	M_G16201:2031_00
+1843	b07	line	萌	Moe	おねえちゃんてひどく残酷な性格なんだ…	J'ai vraiment un caractère cruel…	M_G16201:2031_00
 1844	b07	line	萌	Moe	はぁ… 正直すぎるんだな	Haa… je suis trop honnête.	M_G16201:2031_02
 1845	b07	line	萌	Moe	…どうすればいいんだろ	…Que faire ?	M_G16201:2031_03
 1846	a_open	line	ボク	Boku	おかあさんのおなかが大きくなったので || 今日からひと月夏休みが終わるまでの間お世話になります	Comme le ventre de maman a grossi, || pendant un mois, jusqu'à la fin des vacances d'été, je compte sur vous.	M_H01000:0106_04
@@ -1866,7 +1866,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1864	a_open	line	ボク	Boku	最後のお願い…	Un dernier souhait…	M_H02001:3102_20
 1865	a_open	line	おば	Tante	え？ なんだろう？	Hein ? Quoi donc ?	M_H02001:3102_21
 1866	a_open	line	ボク	Boku	だっこして	Prends-moi dans tes bras.	M_H02001:3102_22
-1867	a_open	line	おじ	Oncle	初めまして、ボクくん長旅、ご苦労さまでした	Enchanté, Boku. Bon voyage, tu as dû être fatigué du long trajet.	M_H03000:0106_05
+1867	a_open	line	おじ	Oncle	初めまして、ボクくん長旅、ご苦労さまでした	Enchanté, Boku. Un si long voyage, tu dois être fatigué.	M_H03000:0106_05
 1868	a_open	line	おば	Tante	おばちゃんのことを覚えてる？ || あなたのオムツを替えたこともあるのよ	Tu te souviens de Tata ? || Je t'ai même changé les couches.	M_H03000:0106_12
 1869	b07	line			爆竹を使った	Tu as utilisé les pétards.	M_H04000:-
 1870	b07	line	詩	Shirabe	男の子ってガサツだから大っキライ	Je déteste les garçons, ils sont grossiers.	M_H04000:0340_00
@@ -1906,7 +1906,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1904	b07	line	おば	Tante	あら本当だ… もう寿命だったんだね、たぶん || このあと元気な朝顔の種がたくさんたくさん採れると思うよ || ボクくん… ご苦労様でした	Ah, c'est vrai… elle était en fin de vie, sans doute. || Ensuite, on pourra récolter plein de bonnes graines d'ipomée. || Boku… merci pour ton travail.	M_H05000:1805_01
 1905	b07	line	おば	Tante	ねぇ、ボクくんもひまわりが好きなの？	Dis, toi aussi tu aimes les tournesols ?	M_H05000:2920_00
 1906	b07	line	おば	Tante	男の子はみんなひまわりが好きなの？	Tous les garçons aiment les tournesols ?	M_H05000:2920_02
-1907	b07	line	おば	Tante	うちの死んじゃったお兄ちゃんも、ひまわりの花が大好きだったのよね…	Notre grand frère, celui qui est mort, adorait aussi les tournesols…	M_H05000:2920_04
+1907	b07	line	おば	Tante	うちの死んじゃったお兄ちゃんも、ひまわりの花が大好きだったのよね…	Notre fils, celui qui est mort, adorait aussi les tournesols…	M_H05000:2920_04
 1908	b07	line	ボク	Boku	ごめんね…	Pardon…	M_H06000:1006_00
 1909	b07	line	ボク	Boku	えいっ！	Hop !	M_H06000:1006_02
 1910	b07	line	おば	Tante	天気快晴！ || 真夏のお洗濯ってやっぱり気もちいいわね！	Ciel dégagé ! || La lessive en plein été, c'est vraiment agréable !	M_H06000:0220_00
@@ -1950,7 +1950,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1948	b07	line	ボク	Boku	ウグイスの出したフン…本当にそんなものあるんだ？	…Ça existe vraiment, ça ?	M_H06000:0720_04
 1949	b07	line	おば	Tante	そうよ、女の人はみんな知っているわ	Oui, toutes les femmes le savent.	M_H06000:0720_05
 1950	b07	line	おば	Tante	昨日、鷺の郷で花火大会があったのよ || ボクくんの部屋からなら見えたと思うんだけど || 気づかなかった？	Hier, il y avait le feu d'artifice de Sagi-no-Sato. || On devait le voir de ta chambre, || tu ne l'as pas remarqué ?	M_H06000:0920_01
-1951	b07	line	おば	Tante	昨日の花火とってもきれいだったでしょ || ここの家のお兄ちゃんも鷺の郷の花火大会が大好きだったのよ	Le feu d'artifice d'hier était très beau, non ? || Le grand frère de la maison aussi adorait le feu d'artifice de Sagi-no-Sato.	M_H06000:0920_00
+1951	b07	line	おば	Tante	昨日の花火とってもきれいだったでしょ || ここの家のお兄ちゃんも鷺の郷の花火大会が大好きだったのよ	Le feu d'artifice d'hier était très beau, non ? || Notre fils aussi adorait le feu d'artifice de Sagi-no-Sato.	M_H06000:0920_00
 1952	b07	line	おば	Tante	おばちゃん子供の頃の花火大会って || チビ助だったせいで、前に立っている人の浴衣の柄しか覚えてないんだなぁ	Les feux d'artifice de mon enfance, || j'étais si petite que je ne me souviens que du motif du yukata des gens devant moi.	M_H06000:0920_02
 1953	b07	line	おば	Tante	大事な大事な手紙〜	Une lettre importante, très importante~	M_H06000:1120_00
 1954	b07	line	ボク	Boku	ねぇ、その歌、なんの歌？	Dis, c'est quelle chanson ?	M_H06000:1120_01
@@ -1978,7 +1978,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1976	b07	line	おば	Tante	萌ちゃんがボクくん解禁！ って言っていたわよ || フフ… 何かしらね || 気になるならお部屋に行ってみたら？	Moe disait : Boku, accès autorisé ! || Hihi, qu'est-ce que ça peut être ? || Si ça t'intrigue, va voir dans la chambre.	M_H08000:1020_01
 1977	b07	line	おば	Tante	お醤油… 生姜…お砂糖… || …あと、お魚は何にしようかな？	Sauce de soja… gingembre… sucre… || …et comme poisson, qu'est-ce que je vais prendre ?	M_H08000:1020_00
 1978	b07	line	おば	Tante	今日もいい風が吹いてくるわ	Aujourd'hui aussi, il souffle une bonne brise.	M_H08000:1020_02
-1979	b07	line	ボク	Boku	ねぇ、ここの家のお兄ちゃんって、いつ死んじゃったの？	Dis, le grand frère de la maison, il est mort quand ?	M_H08000:1220_00
+1979	b07	line	ボク	Boku	ねぇ、ここの家のお兄ちゃんって、いつ死んじゃったの？	Dis, ton fils, il est mort quand ?	M_H08000:1220_00
 1980	b07	line	おば	Tante	……三年前よ	……Il y a trois ans.	M_H08000:1220_01
 1981	b07	line	おば	Tante	ボクくん、その時麻疹にかかってたから、お葬式来られなかったのよ	Boku, tu avais la rougeole à ce moment-là, alors tu n'as pas pu venir aux funérailles.	M_H08000:1220_03
 1982	b07	line	ボク	Boku	マシーン？	La rouge-hôle ?	M_H08000:1220_04
