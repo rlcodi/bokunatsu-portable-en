@@ -1,4 +1,4 @@
-import sys, os, glob, json, struct, subprocess
+import sys, os, glob, json, struct, subprocess, collections
 sys.path.insert(0, os.path.dirname(__file__))
 import bnnlib as B
 
@@ -36,24 +36,38 @@ repl, problems = entext.load(S, EN, rev)
 for p_ in problems[:40]: print('  !', p_)
 print('problems:', len(problems))
 print('translations loaded:', len(repl))
+_rows = json.load(open(S + '/script_v3.json', encoding='utf8'))
+ids = {bytes.fromhex(r['raw']): r['id'] for r in _rows}
+want = {bytes.fromhex(r['raw']): r['count'] for r in _rows if r.get('count')}   # occurrences seen by the dump
 
 dfi = B.Dfi(open(S + '/bnn-x/PSP_GAME/USRDIR/cdimg.idx', 'rb').read())
 img = bytearray(open(S + '/bnn-img/PSP_GAME/USRDIR/cdimg0.img', 'rb').read())
 changed = 0
 stats = {'text_ptrs': 0, 'unpaired': 0}
 lines = 0
+hit = collections.Counter()   # raw message key -> times written into a scene
+skipped = []            # containers that could not be round-tripped (their text stays Japanese)
 for path in sorted(glob.glob(S + '/bnn-files/gz/*.bin')):
     name = os.path.basename(path)
     raw = open(path, 'rb').read()
     try:
         c = B.Container(raw)
-        assert 0 < c.n < 200 and c.pack() == raw
-    except Exception:
+        # same entry limit as tools/gzc_unpack.py, which is where the story text in tr/ was dumped from;
+        # the old limit (< 200) silently left bigger containers untranslated
+        if not 0 < c.n <= 2000:
+            raise ValueError('%d entries' % c.n)
+        if c.pack() != raw:
+            raise ValueError('repack differs from original')
+    except Exception as e:
+        skipped.append('%s (%s)' % (name, e))
         continue
     mod = False
     for i in range(c.n):
-        scene = B.Scene(c.get_scene(i))
-        n = scene.retext(repl)
+        try:
+            scene = B.Scene(c.get_scene(i))
+        except Exception:
+            continue    # not a script scene (no 7-section header)
+        n = scene.retext(repl, hit)
         if n:
             c.set_scene(i, scene.pack())
             lines += n
@@ -69,6 +83,18 @@ for path in sorted(glob.glob(S + '/bnn-files/gz/*.bin')):
     changed += 1
 print('pointer stats:', stats)
 print('containers changed:', changed, 'records retargeted:', lines, 'new img size:', len(img))
+for s_ in skipped:
+    print('  ! container skipped (any story text in it stays Japanese):', s_)
+missing = sorted(ids[k] for k in repl if not hit[k])
+short = sorted((ids[k], hit[k], want[k]) for k in repl if hit[k] and k in want and hit[k] < want[k])
+for i_ in missing[:40]:
+    print('  ! translated line never written into a scene: id', i_)
+for i_, got, exp in short[:40]:
+    print('  ! translated line written %d of %d times: id %d' % (got, exp, i_))
+missing += [i_ for i_, _, _ in short]
+print('containers skipped:', len(skipped), 'translated lines not written:', len(missing))
+if missing and os.environ.get('BNN_STRICT', '1') != '0':
+    raise SystemExit('stopping: some story text would stay Japanese (see above). BNN_STRICT=0 builds anyway.')
 
 import zlib, uibuild
 ENALL = json.load(open(S + '/font_en_map.json', encoding='utf8')) if os.path.exists(S + '/font_en_map.json') else {'plain': {}}
