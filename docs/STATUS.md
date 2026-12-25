@@ -1,6 +1,6 @@
 # Translation status
 
-Build 40. Patched SHA-1 `3eb71c02b4be79dc5e624221fd38d4cd33afc631`. Last updated 11/19/26.
+Build 41. Patched SHA-1 `7b915112ca9fdea0e15b81a9dffd437c3ed00620`. Last updated 12/24/26.
 
 Short version: fully playable. All the text has been translated programmatically and is now being confirmed
 on a physical PSP. Some screens are still unverified, so display issues may still turn up. Corrections and
@@ -10,6 +10,8 @@ bug reports are welcome.
 
 - **Story:** all 2,288 messages (dialogue, narration, hints, choices). Shown as centered subtitles.
   All of them load and encode with no errors.
+- **Issue #2 (pickup subtitle):** fixed in build 41. The line displays from `oji.bin`, a script segment
+  inside `startup.bin` that the build now retexts; verified in-game (pickup subtitle in English).
 - **Interface text:** all 459 text blocks across the game's files. Item names and notes, bug names and entries,
   kite names, fishing notes, sumo and cage prompts, save/load/Favorites messages, settings, controls help.
 - **Pictures:** title menu and subtitle, settings screen, the desk and speech bubbles, plaques and buttons,

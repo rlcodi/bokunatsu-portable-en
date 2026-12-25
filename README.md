@@ -13,7 +13,7 @@
  PLATFORM .... Sony PlayStation Portable (PSP)
  ID .......... UCJS10038
  REGION ...... Japan
- BUILD ....... 40
+ BUILD ....... 41
  FORMAT ...... xdelta3 patch, no game data included
 ```
 
