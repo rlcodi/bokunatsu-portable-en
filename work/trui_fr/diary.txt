@@ -1,0 +1,99 @@
+# picture diary pages: file number | French text (\\n = forced line break)
+01|Maman va avoir un bébé, alors c'est le bazar à la maison ! Je reste chez mon oncle un moment. Je me demande si plein de trucs rigolos vont arriver ?
+02|Les bestioles sont rapides. Moi je suis lent. J'ai que deux pattes. Eux ils en ont plein. Je perds.
+03|Je suis allé pêcher pour la toute première fois ! Un poisson qui mord même à un faux appât doit être juste un peu plus glouton que moi.
+04|J'ai marché dans les collines et les champs avec la petite fille. Le soleil brillait, brillait. On a fait pan, pan. La brise était trop, trop bonne.
+05|Tante a pris ma photo. J'ai fait le signe paix pour elle. Tante est jolie ET elle a un appareil photo, aussi.
+06|Oncle était sorti, alors je me suis glissé hors de la maison pour attraper des lucioles. Leurs fesses s'allument, mais ça brûle pas.
+07|J'ai attrapé un poisson super énorme. J'étais tellement surpris que j'ai fait un peu pipi dans mon pantalon.
+08|J'ai donné un coup de perche dans une ruche et je l'ai fait tomber. Les abeilles étaient choquées. Moi aussi.
+10|J'ai enfin attrapé un lucane. Il est noir et trop cool. C'est ma Bestiole N°1 !
+100|Ces vacances d'été n'avaient rien de spécial du tout. C'étaient de merveilleuses vacances d'été.
+101|Je l'ai enfin vu ! Il s'est ouvert avec un pop, et le voilà sorti. Bonjour, Monsieur Grand Pourpre ! Ses jolies ailes sont toutes brillantes et scintillantes.
+102|L'endroit où j'ai rencontré Aniki, c'est en bas près de la rivière. C'est frais et plein de trucs étranges. Un mystère. Ça me donne une drôle de sensation.
+103|Dans le champ, je suis tombé sur le proviseur adjoint et Yoshiko. On aurait dit qu'ils s'amusaient. Ils mangeaient du baumkuchen.
+104|Je suis tombé nez à nez avec un vieil homme. Bonjour ! Il dit qu'il est proviseur adjoint. Alors apprends-moi plein de choses, toi aussi. Ou fais mes devoirs à ma place.
+105|J'ai rencontré Yoshiko à la rivière. Elle dit qu'aujourd'hui elle fait du repérage. Le repérage, c'est plus proche d'être détective que d'être la police.
+11|En haut de la colline, j'ai fait voler le cerf-volant qu'Oncle m'a donné. C'était vraiment dur, mais il est monté très haut dans le ciel bleu.
+12|Sur la colline à cerfs-volants, j'ai vu une étoile filante en plein jour. C'était vraiment un satellite, copain avec les OVNIs. De l'autre côté du ciel bleu, il y a l'immense univers.
+13|Oncle m'a donné une mouche spéciale. Maintenant la truite géante de l'étang est à moi. Tous, chacun, tous à moi.
+16|L'ipomée que j'ai élevée a fleuri. Elle a fleuri si, si jolie. Mais quand midi arrive, elle fane. Pas assez d'engrais ?
+17|Plouf, plouf. Le soleil a plongé dans la mer. C'est un secret qu'il a changé en sept couleurs.
+18|J'ai levé les yeux au ciel et cherché des noms pour les nouveaux genres de nuages. J'ai eu faim, et maman m'a manqué.
+20|Aujourd'hui j'ai gardé la maison. Tout seul, tout seul. Tout seul, tout seul. Je suis pas seul ou quoi.
+21|Cet objet mystère était un os d'oreille de baleine ! Hé, raconte-moi une histoire sur la mer lointaine.
+22|Il y avait un truc bizarre dans les bois, et il a hurlé sur moi. Bref, ça faisait peur. J'ai fui aussi vite que je pouvais.
+23|La balançoire fait vlan, vlan. Trop rigolo ! Je tourne tout autour et je suis le roi de la jungle ! L'appel de la nature !
+24|Mon premier travail, c'est le service ipomées. J'espère que plein et plein de jolies fleurs vont éclore.
+25|J'ai trouvé en secret une base secrète ! Il y avait aussi une pastèque à moitié mangée. Qui peut être le coupable ?
+26|Houf, houf. Le dur labeur c'est dur. J'ai aidé Oncle dans le champ. Je suis pas génial, hein !
+27|Croc, croc, glace pilée. Verse plein de sirop de fraise ou de melon, et ta langue devient de la couleur d'un extraterrestre.
+28|Le voleur de pastèque court sûrement vite. La prochaine fois il s'en sortira pas, pas question. Je crois.
+29|J'ai fini par me faire des amis avec le voleur... Bah, c'est la vie.
+30|Les scarabées rhinocéros adorent les sucreries. Hé, ils sont juste comme nous. Tu oublies de te brosser les dents et tu te fais gronder.
+31|Le sumo de bestioles, c'est un combat jusqu'au bout. Tout se joue à qui s'accroche le plus. Prêts, partez, go ! Clac-clac, clac-clac.
+33|Un piège à scarabées rhinocéros ! Des tonnes et des tonnes d'eau sucrée ! Ça va attirer plein de bestioles ?
+34|Boum ! De jolis feux d'artifice, au loin. Ça crépite… Plein de feux d'artifice ont fleuri dans le ciel nocturne calme.
+35|Tout le monde, tout le monde, au revoir. Tout le monde, tout le monde, tenez bon. Tout le monde, tout le monde, je vous aime tous.
+36|Le fond du puits est sombre, si sombre. Peur, si peur. Un fantôme va sortir. Plein et plein de fantômes effrayants vont sortir.
+37|Dans l'étang, une énorme truite a brillé, toute glissante. Je suis sûr qu'elle me regardait droit dans les yeux.
+38|Ça sent l'intérieur d'une commode. Un yukata. Ça me fait penser à la maison de Grand-mère. Je me demande si son gros chat calico va bien.
+39|L'étincelle d'un cierge magique. Même un écolier devient triste à sa façon... Je fixe bien comme ça disparaît vite.
+40|Un scarabée rhinocéros qui enfreint les règles. Il est énorme, il est lourd et c'est un gros problème. Il fait sûrement des trucs flashy.
+41|Enfin, le pont de rondins est fini. Un pas de géant pour l'humanité a commencé.
+42|L'ipomée a fané. Je me demande si elle avait faim.
+44|La première mante religieuse que j'aie jamais vue était l'arme secrète de Guts.
+45|Quelque chose a fait flash dans les bois. C'est la seule raison pour laquelle j'ai sursauté, OK ?
+46|Près de l'étang, une tente rouge vif. Qui l'a montée, cette tente couleur d'automne ?
+47|Moe a lu une lettre et a perdu tout son pep. Qu'est-ce qui se passe ? Le cœur d'une fille, c'est compliqué.
+48|Au revoir, Mademoiselle Ipomée. Refleuris quelque part l'an prochain, d'accord ? Tu dois. C'est une promesse.
+49|Boum, boum. Une nouvelle grande demoiselle est arrivée. Elle est vraiment jolie, alors je vais le crier à Papa. Et le garder secret pour Maman.
+50|Ces derniers temps, Moe a toujours pas retrouvé son pep. Le cœur d'une fille, c'est un truc compliqué.
+51|Personne me croit. Pas du tout, pas un petit peu. Je vais tourner mauvais, juste un peu. Juste un peu.
+52|Oncle, Tante et Moe font une réunion. C'est ce truc qu'ils appellent la puberté.
+53|Encore ce truc étrange et bizarre. Je l'ai recroisé une fois de plus dans les bois. Un truc bizarre qui adore les sucreries.
+54|La machine de la Fille-loup. Attirer tu-sais-quoi et le photographier. Quelle idée brillante !
+55|J'ai eu la tête qui tourne dans le bain et j'ai fait un rêve bizarre. Moi aussi je traverse la puberté, tu sais. Le cœur délicat d'un écolier.
+56|Si excité, si excité. Mais si c'est un extraterrestre, il pourrait venir me chercher. Peur, si peur.
+57|Oncle et Tante, joyeux anniversaire de mariage. J'espère que vous deux resterez heureux pour toujours et toujours et toujours.
+58|Je déteste vraiment les serpents. Mais j'aime vraiment l'anguille, alors c'est compliqué.
+59|La grande opération. Un succès ? Un échec ? Le truc qui est apparu sur la photo était un loup du Japon.
+60|Un livre secret est apparu dans la grotte. Un trésor d'enfant d'autrefois, de la guerre. Et devine quoi, c'était un dictionnaire anglais.
+61|Moe a retrouvé son pep. Même au lycée, continue à jouer avec moi, d'accord ? Tu dois.
+63|Au tout en haut du mont Teppen, l'air a super bon goût, et on voit très, très loin.
+64|La pluie qui descend, vlan. J'ai attendu que ça passe. Quand ça s'est arrêté, un pont arc-en-ciel scintillant. L'air était si clair que je voyais jusqu'aux bois lointains.
+65|Aujourd'hui je me suis fiancé avec la Fille-loup. Je m'inquiète de savoir si je vais vraiment pouvoir subvenir à ses besoins.
+66|Dans le grand grand arbre, plein et plein d'eau coule. Goutte, goutte. J'entends le bruit.
+67|Adieu, la dame que j'aimais. Donc tu aimais mieux le loup du Japon que moi.
+68|Tourne, tourne, mes yeux tournent. Tourne, tourne. Fleurs, ciel, tout, continuez à tourner.
+69|Toux, toux. J'ai attrapé un rhume d'été, et puis, boum-boum : Tante a mis son front contre le mien... Je voudrais bien rester un gamin dans cette famille.
+70|Mon petit frère est né. Je suis si heureux. Mais les vacances d'été sont presque finies. Je suis heureux. Je suis triste.
+71|Elle a disparu en cherchant des tournesols. C'étaient un cadeau pour moi. Merci, Shirabe. Merci.
+72|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+73|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+74|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+75|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+76|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+77|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+78|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+79|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+80|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+81|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+82|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+83|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+84|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+85|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+86|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+87|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+88|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+89|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+90|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+91|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+92|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+93|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+94|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+95|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+96|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+97|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+98|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.
+99|Aujourd'hui a été une journée merveilleuse sans rien de spécial du tout.

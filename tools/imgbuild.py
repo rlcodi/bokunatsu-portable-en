@@ -2,17 +2,19 @@
 import sys,os,zlib
 sys.path.insert(0,os.path.dirname(__file__)); import pim2
 from imgtext import R,Sheet,BOLD,MED,lum
+import trstr, guide_data
+from trstr import tr
 def load(S,files,rel):
     if rel in files: return bytearray(files[rel])
     p=S+'/'+rel
     return bytearray(open(p,'rb').read())
 def title(S,r,d):
     sh=Sheet(d,pim2.find(d)[1])
-    sh.outlined(r,(396,127,104,17),2,'New Game')
-    sh.outlined(r,(396,148,104,17),3,'Continue')
-    sh.outlined(r,(396,169,104,17),4,'Summer Memories')
-    sh.outlined(r,(378,358,56,17),5,'Settings'); sh.clear(468,2,31,17); sh.set_sprite(5,378,358,56,17)
-    sh.outlined(r,(336,252,86,17),25,'Sneak Peek')
+    sh.outlined(r,(396,127,104,17),2,tr('New Game'))
+    sh.outlined(r,(396,148,104,17),3,tr('Continue'))
+    sh.outlined(r,(396,169,104,17),4,tr('Summer Memories'))
+    sh.outlined(r,(378,358,56,17),5,tr('Settings')); sh.clear(468,2,31,17); sh.set_sprite(5,378,358,56,17)
+    sh.outlined(r,(336,252,86,17),25,tr('Sneak Peek'))
     for yy in range(218+3,218+29):       # erase between the capsule's left and right border runs
         a=2
         while sh.get(a,yy)==0: a+=1
@@ -21,7 +23,10 @@ def title(S,r,d):
         while sh.get(b,yy)==0: b-=1
         while sh.get(b,yy)!=0: b-=1
         for xx in range(a,b+1): sh.put(xx,yy,0)
-    print('  subtitle',sh.alpha(r,(2+12,218+3,305,26),8,'Dr. Bug and the Secret of Mt. Teppen!!',size=17,margin=2))
+    print('  subtitle',sh.alpha(r,(2+12,218+3,305,26),8,tr('Dr. Bug and the Secret of Mt. Teppen!!'),size=17,margin=2))
+    ps=tr('PRESS START BUTTON')       # sprite 6: baked into the JP original art in English; redraw only when translated (EN stays byte-identical)
+    if ps!='PRESS START BUTTON':
+        print('  press-start',sh.outlined(r,(2,254,257,15),6,ps,size=16,stroke=1.2,track=5.5,margin=0))
     sh.save()
 LIB=[]   # clean bubbles: (transparency mask, rgba list)
 def bubble(sh,r,x,y,p,text,size=11,w=48,h=36):
@@ -45,7 +50,7 @@ def bubble(sh,r,x,y,p,text,size=11,w=48,h=36):
     ink=min((c for c in pal if c[3]>=0xf0),key=lambda c:sum(c[:3]))[:3]
     return sh.inked(r,(x+cx-w//2,y+cy-h//2,w,h),p,text,size=size,lg=-1,margin=1,ink=ink,paper=pal[paper][:3])
 def bubbles(sh,r,p,labels):
-    for (x,y),t in labels.items(): print('  bubble',t.replace('\n','/'),bubble(sh,r,x,y,p,t))
+    for (x,y),t in labels.items(): t=tr(t); print('  bubble',t.replace('\n','/'),bubble(sh,r,x,y,p,t))
 def desk(S,r,d):
     sh=Sheet(d,pim2.find(d)[0])
     bubbles(sh,r,1,{(186,124):'Items',(190,0):'Fishing\nTackle',(128,0):'Fly\nKite',(190,62):'Nothing',(0,112):'Bug\nNet',(62,112):'Back',(124,124):'Settings',(128,62):'Bug\nKit'})
@@ -61,13 +66,13 @@ def specimen(S,r,d):
     sh.save()
 def nbcover(S,r,d):                              # picture-diary notebook cover (flat frame): hand-lettered label
     sh=Sheet(d,pim2.find(d)[0])
-    print('  notebook label',sh.relabel(r,(139,179,101,23),0,'Picture Diary',lambda R,G,B,A:lum(R,G,B)<150,grow=1,flat=True,size=13,fill=(0x10,0x10,0x10),margin=0))
+    print('  notebook label',sh.relabel(r,(139,179,101,23),0,tr('Picture Diary'),lambda R,G,B,A:lum(R,G,B)<150,grow=1,flat=True,size=13,fill=(0x10,0x10,0x10),margin=0))
     sh.save()
 def sumo(S,r,d):
     sh=Sheet(d,pim2.find(d)[0]); sumo0(sh,r); sh.save()
     sh=Sheet(d,pim2.find(d)[3])
-    print('  stamina',sh.relabel(r,(203,157,46,20),5,'Stamina',lambda R,G,B,A:lum(R,G,B)>140 or lum(R,G,B)<85,grow=1,flat=True,size=10,fill=(0xf0,0xc8,0x80),edge=(0x40,0x28,0x08),stroke=0.8,margin=0))
-    print('  swap',sh.relabel(r,(271,157,31,22),9,'Swap',lambda R,G,B,A:lum(R,G,B)<170 and abs(R-B)<40,grow=1,flat=True,size=10,fill=(0x18,0x18,0x18),margin=0))
+    print('  stamina',sh.relabel(r,(203,157,46,20),5,tr('Stamina'),lambda R,G,B,A:lum(R,G,B)>140 or lum(R,G,B)<85,grow=1,flat=True,size=10,fill=(0xf0,0xc8,0x80),edge=(0x40,0x28,0x08),stroke=0.8,margin=0))
+    print('  swap',sh.relabel(r,(271,157,31,22),9,tr('Swap'),lambda R,G,B,A:lum(R,G,B)<170 and abs(R-B)<40,grow=1,flat=True,size=10,fill=(0x18,0x18,0x18),margin=0))
     bubbles(sh,r,8,{(68,54):'Bug\nCage',(2,54):'Swap\nBug',(250,22):'Release\nBug',(250,88):'Mine',(2,120):'Bug\nRank',(68,120):'Place\nBug',(134,122):'Gong'})
     sh.save()
     sh=Sheet(d,pim2.find(d)[2]); sumo2(sh,r); sh.save()
@@ -82,22 +87,22 @@ def sumo0(sh,r):                                  # cage-selection backdrop: red
     for rect in ((70,118,66,52),(46,172,114,36),(66,208,88,42)):
         m=sh.mask_rgb(rect,0,redp,grow=2); sh.inpaint_any(rect,m,0)
     for rect,txt,sz in (((66,120,74,48),'Bug',34),((54,172,98,34),'Swap',28),((52,208,102,36),'Notebook',24)):
-        print('  sumo notebook',txt,sh.over(r,rect,0,txt,font=HAND,size=sz,stroke=1.4,fill=red,edge=red,margin=0))
+        txt=tr(txt); print('  sumo notebook',txt,sh.over(r,rect,0,txt,font=HAND,size=sz,stroke=1.4,fill=red,edge=red,margin=0))
 def sumo3(sh,r):                                  # winning-move names: vertical brush lettering -> rotated text
     for k,t in MOVES.items():
-        sz=sh.vtext(r,k,t,size=13 if k==0 else 17,stroke=1.2 if k==0 else 1.5,top=0 if k==0 else 15)
+        t=tr(t); sz=sh.vtext(r,k,t,size=13 if k==0 else 17,stroke=1.2 if k==0 else 1.5,top=0 if k==0 else 15)
         if sz<(11 if k==0 else 15): print('  move',k,t,'size',sz)
 def sumo2(sh,r):
     dark=lambda R,G,B,A:lum(R,G,B)<178
     for dy in (0,144,274):
         p=5 if dy<272 else 6; ink=dict(fill=(0x20,0x20,0x20),font=MED,margin=0)
-        sh.relabel(r,(150,34+dy,60,19),p,'Caught',dark,grow=1,size=12,**ink)
-        sh.relabel(r,(108,82+dy,156,16),p,'Saw stag beetle value:',dark,grow=1,size=11,**ink)
-        sh.relabel(r,(188,100+dy,60,16),p,'beetles',dark,grow=1,size=11,align='left',**ink)
+        sh.relabel(r,(150,34+dy,60,19),p,tr('Caught'),dark,grow=1,size=12,**ink)
+        sh.relabel(r,(108,82+dy,156,16),p,tr('Saw stag beetle value:'),dark,grow=1,size=11,**ink)
+        sh.relabel(r,(188,100+dy,60,16),p,tr('beetles'),dark,grow=1,size=11,align='left',**ink)
     for dy in (0,274):
         p=5 if dy<272 else 6
-        sh.relabel(r,(242,125+dy,41,14),p,'Close',lambda R,G,B,A:lum(R,G,B)<90,grow=0,flat=True,size=9.5,fill=(0x28,0x18,0x08),margin=0)
-    for k,t in enumerate(('STRONG','WEAK')):     # chalk kanji inside the ring
+        sh.relabel(r,(242,125+dy,41,14),p,tr('Close'),lambda R,G,B,A:lum(R,G,B)<90,grow=0,flat=True,size=9.5,fill=(0x28,0x18,0x08),margin=0)
+    for k,t in enumerate((tr('STRONG'),tr('WEAK'))):     # chalk kanji inside the ring
         cx,cy=351,42+96*k; rect=(cx-36,cy-25,72,50)
         m=[q for q in sh.mask_rgb(rect,0,lambda R,G,B,A:lum(R,G,B)>110,grow=1) if ((q[0]-cx)/35.)**2+((q[1]-cy)/24.)**2<1]
         sh.inpaint_any(rect,m,0)
@@ -113,6 +118,7 @@ def kitebook(S,r,d):
     sh=Sheet(d,pim2.find(d)[0]); bubbles(sh,r,0,{(0,0):'Make\nThis Kite'}); sh.save()
     ink=lambda R,G,B,A:lum(R,G,B)<150 and max(R,G,B)-min(R,G,B)<50
     for k,(name,grade,body) in enumerate(KITES):
+        name,grade,body=tr(name),tr(grade),tr(body)
         sh=Sheet(d,pim2.find(d)[2+k])
         sh.erase_text([(164,6,150,211),(138,14,24,202)],0,ink)
         sh.textblock(r,(168,12,140,18),0,name,font=BOLD,size=14,lh=16,align='center',wrap=False)
@@ -133,11 +139,11 @@ def fishing(S,r,d):
     sh=Sheet(d,pim2.find(d)[3]); bubbles(sh,r,0,{(0,58):'Fishing\nTackle'})
     sh.clear(146,0,108,76,15)                       # tackle names, 19px bands, black on white
     for i,t in enumerate(('Bait (worm)','Bait (worm) + float','Tenkara (small fly)','Tenkara (large fly)')):
-        print('  tackle',t,sh.inked(r,(146,19*i+1,108,17),1,t,font=MED,size=10.5,align='left',margin=1))
+        t=tr(t); print('  tackle',t,sh.inked(r,(146,19*i+1,108,17),1,t,font=MED,size=10.5,align='left',margin=1))
     sh.clear(0,18,100,40,15); sh.clear(126,0,20,18,15)   # Size / Avg / Max; drop the fish counter word
-    sh.inked(r,(1,20,58,17),2,'Size',font=MED,size=12,align='left',margin=0)
-    sh.inked(r,(62,20,36,17),2,'Avg',font=MED,size=12,align='left',margin=0)
-    sh.inked(r,(62,38,36,17),2,'Max',font=MED,size=12,align='left',margin=0)
+    sh.inked(r,(1,20,58,17),2,tr('Size'),font=MED,size=12,align='left',margin=0)
+    sh.inked(r,(62,20,36,17),2,tr('Avg'),font=MED,size=12,align='left',margin=0)
+    sh.inked(r,(62,38,36,17),2,tr('Max'),font=MED,size=12,align='left',margin=0)
     sh.save()
 def hud(S,r,d):
     sh=Sheet(d,pim2.find(d)[2],swz=False)
@@ -145,32 +151,32 @@ def hud(S,r,d):
     for k in range(3):
         rc=(48*k,16,48,48); m=sh.text_mask(rc,(5,6,10,11),(0,1,2,3,4),grow=4)+sh.text_mask(rc,(7,8,9),(),grow=0)
         sh.inpaint(rc,m,(12,13,14,15))
-        sh.over(r,(48*k+6,16+10,34,17),10,'RARE',size=11,stroke=1.2,fill=(0xdb,0x1a,0x17),edge=(0x62,0x0b,0x08),margin=0)
+        sh.over(r,(48*k+6,16+10,34,17),10,tr('RARE'),size=11,stroke=1.2,fill=(0xdb,0x1a,0x17),edge=(0x62,0x0b,0x08),margin=0)
     # Back plaque (stone arrow)
     rc=(144,48,64,32); m=[q for q in sh.text_mask(rc,(7,10,11),(0,1,2,3,5),grow=4) if q[1]>=48+10]+[q for q in sh.text_mask(rc,(7,10,11,12),(0,1,2,3,5),grow=1) if q[1]<48+10]
     sh.inpaint(rc,m,(6,8,9,13,14,15))
-    sh.over(r,(144+11,48+3,36,17),9,'Back',size=13,fill=(0x11,0x0d,0x0c),margin=0)
+    sh.over(r,(144+11,48+3,36,17),9,tr('Back'),size=13,fill=(0x11,0x0d,0x0c),margin=0)
     # butterfly button
     rc=(208,48,48,32); m=sh.text_mask(rc,(4,5,6,7,8),(0,1,2,3),grow=2)
     sh.inpaint(rc,m,(9,10,11,12,13,14,15))
-    sh.over(r,(208+4,48+4,40,24),12,'Take\nOut',size=10,lg=-1,fill=(0x19,0x1a,0x0d),margin=0)
+    sh.over(r,(208+4,48+4,40,24),12,tr('Take\nOut'),size=10,lg=-1,fill=(0x19,0x1a,0x0d),margin=0)
     # voice tag: 20x9 black box at (2,2)
     for b in range(2,12):
         for a in range(2,22): sh.put(a,96+b,1)
-    sh.pixtext(3,96+3,'VOICE',15)
+    sh.pixtext(3,96+3,tr('VOICE'),15)
     sh.save()
 def config(S,r,d):
     sh=Sheet(d,pim2.find(d)[1]); white=lambda R,G,B,A:lum(R,G,B)>140 or lum(R,G,B)<42
     kw=dict(fill=(255,255,255),edge=(0x38,0x08,0x14),stroke=1.0,margin=1)
     for rect,t,sz in (((120,186,114,26),'Voice + Subtitles',13),((2,186,114,26),'Voice + Subtitles',11),((162,62,92,26),'Voice Only',13),((162,92,92,26),'Voice Only',11),
                       ((162,2,92,26),'Subtitles Only',13),((162,32,92,26),'Subtitles Only',11)):
-        x,y,w,h=rect; print('  cfg',t,sh.relabel(r,(x+2,y+2,w-4,h-4),0,t,white,grow=2,size=sz,**kw))
-    print('  plaque',sh.relabel(r,(23,231,58,34),1,'Settings',lambda R,G,B,A:lum(R,G,B)<150,grow=1,size=12,fill=(0x18,0x18,0x18),margin=1))
+        x,y,w,h=rect; t=tr(t); print('  cfg',t,sh.relabel(r,(x+2,y+2,w-4,h-4),0,t,white,grow=2,size=sz,**kw))
+    print('  plaque',sh.relabel(r,(23,231,58,34),1,tr('Settings'),lambda R,G,B,A:lum(R,G,B)<150,grow=1,size=12,fill=(0x18,0x18,0x18),margin=1))
     sh.save()
 def memory(S,r,d):
     sh=Sheet(d,pim2.find(d)[0]); dark=lambda R,G,B,A:lum(R,G,B)<150
-    print('  plaque',sh.relabel(r,(21,287,118,34),0,'Summer Memories',dark,grow=1,size=13,fill=(0x18,0x18,0x18),margin=1))
-    print('  plaque',sh.relabel(r,(175,287,118,34),0,'Favorites',dark,grow=1,size=13,fill=(0x18,0x18,0x18),margin=1))
+    print('  plaque',sh.relabel(r,(21,287,118,34),0,tr('Summer Memories'),dark,grow=1,size=13,fill=(0x18,0x18,0x18),margin=1))
+    print('  plaque',sh.relabel(r,(175,287,118,34),0,tr('Favorites'),dark,grow=1,size=13,fill=(0x18,0x18,0x18),margin=1))
     sh.save()
     sh=Sheet(d,pim2.find(d)[1]); memthumbs(sh,r); sh.save()
 def memthumbs(sh,r):                              # Summer Memories preview pictures: shrunk screenshots of the viewers with vertical Japanese text
@@ -179,12 +185,12 @@ def memthumbs(sh,r):                              # Summer Memories preview pict
     def swap(rect,p,txt,font,size,lh,pred=ink,erase=None,grow=1):
         x,y,w,h=rect; er=erase or rect; m=sh.mask_rgb(er,p,pred,grow=grow); sh.inpaint_any(er,m,p)
         n=sh.textblock(r,rect,p,txt,font=font,size=size,lh=lh,wrap=False,fill=(0x28,0x28,0x28)); print('  thumb',txt[:14].replace('\n','/'),n)
-    swap((27,93,116,41),0,'Aug. 1: Mom is having a baby, so\nthings are crazy! I am going to\nUncle\'s place. Lots of fun things\nto do there, I bet!',HAND,8,9)
-    swap((158,113,53,47),1,'Swallowtail\nButterfly.\nSeen all\nover Japan.',MED,7,8,ink2,erase=(157,112,55,56))
-    swap((314,292,53,52),5,'Giant Stag\nBeetle. Big\nand strong,\nand very\nrare.',MED,7,8,ink2)
+    swap((27,93,116,41),0,tr('Aug. 1: Mom is having a baby, so\nthings are crazy! I am going to\nUncle\'s place. Lots of fun things\nto do there, I bet!'),HAND,8,9)
+    swap((158,113,53,47),1,tr('Swallowtail\nButterfly.\nSeen all\nover Japan.'),MED,7,8,ink2,erase=(157,112,55,56))
+    swap((314,292,53,52),5,tr('Giant Stag\nBeetle. Big\nand strong,\nand very\nrare.'),MED,7,8,ink2)
     # kite book spread: right page vertical column text + title + label
     m=sh.mask_rgb((380,44,11,84),2,ink,grow=1); sh.inpaint_any((380,44,11,84),m,2)     # caption column in the margin
-    swap((393,46,54,80),2,'Square Kite\nThe classic\nkite. Steady\nin a gentle\nwind, so it\nis easy to\nfly. Great\nfor first-\ntimers.',MED,6,8,lambda R,G,B,A:lum(R,G,B)<185,erase=(391,40,62,92),grow=2)
+    swap((393,46,54,80),2,tr('Square Kite\nThe classic\nkite. Steady\nin a gentle\nwind, so it\nis easy to\nfly. Great\nfor first-\ntimers.'),MED,6,8,lambda R,G,B,A:lum(R,G,B)<185,erase=(391,40,62,92),grow=2)
 def saveload(S,r,d):
     sh=Sheet(d,pim2.find(d)[1])
     for (x,y,w,h,p) in sh.sp:
@@ -192,15 +198,15 @@ def saveload(S,r,d):
         for yy in range(y+38,y+68):                 # background is a vertical gradient: refill each row from its left edge
             v=sh.get(x+1,yy)
             for xx in range(x+2,x+74): sh.put(xx,yy,v)
-        sh.over(r,(x+2,y+41,71,24),p,'Linking',size=13,stroke=1.3,fill=(255,255,255),edge=(0,0,0),margin=1)
+        sh.over(r,(x+2,y+41,71,24),p,tr('Linking'),size=13,stroke=1.3,fill=(255,255,255),edge=(0,0,0),margin=1)
     p=sh.pal_at(280,110)
-    print('  back',sh.relabel(r,(264,103,42,22),p,'Back',lambda R,G,B,A:lum(R,G,B)<95,grow=1,size=10.5,fill=(0x18,0x12,0x10),margin=0))
+    print('  back',sh.relabel(r,(264,103,42,22),p,tr('Back'),lambda R,G,B,A:lum(R,G,B)<95,grow=1,size=10.5,fill=(0x18,0x12,0x10),margin=0))
     sh.save()
 def radiocard(sh,r):
     p=sh.pal_at(200,340); blue=lambda R,G,B,A:B>R+40 and lum(R,G,B)<215
     kw=dict(fill=(0x30,0xa8,0xe8),margin=0)
-    print('  card',sh.relabel(r,(166,329,76,34),p,'Radio Exercise\nAttendance',blue,grow=1,flat=True,size=9.5,lg=1,**kw))
-    print('  card',sh.relabel(r,(162,484,132,14),p,'Have a healthy summer!',blue,grow=1,flat=True,size=8.5,**kw))
+    print('  card',sh.relabel(r,(166,329,76,34),p,tr('Radio Exercise\nAttendance'),blue,grow=1,flat=True,size=9.5,lg=1,**kw))
+    print('  card',sh.relabel(r,(162,484,132,14),p,tr('Have a healthy summer!'),blue,grow=1,flat=True,size=8.5,**kw))
 from guide_data import GUIDE,BOOK
 def guide_page(sh,r,e,book=False):
     name,fam,sizes,food,body=e
@@ -251,19 +257,19 @@ def cover_insect(S,r,d):
     sh.inpaint_any((78,57,152,24),hole,0)
     O=(122,23,62,22); m=sh.mask_rgb(O,0,lambda R,G,B,A:G>red[1]+50 and not yel(R,G,B),grow=1)
     for q in m: sh.put(q[0],q[1],sh.idx[33*sh.w+118])
-    sh.over(r,(122,25,62,19),0,'RARE',size=14,fill=white,margin=0)
-    sh.over(r,(82,45,146,26),0,'INSECT GUIDE',size=18,stroke=1.6,fill=black,edge=white,margin=1)
+    sh.over(r,(122,25,62,19),0,tr('RARE'),size=14,fill=white,margin=0)
+    sh.over(r,(82,45,146,26),0,tr('INSECT GUIDE'),size=18,stroke=1.6,fill=black,edge=white,margin=1)
     U=(108,73,90,11); m=sh.mask_rgb(U,0,lambda R,G,B,A:lum(R,G,B)>k-90 and sat(R,G,B)<70,grow=1); sh.inpaint_any(U,m,0)
-    sh.over(r,(104,71,98,14),0,'Unusual Bugs',size=9,stroke=0.9,fill=white,edge=black,margin=0)
+    sh.over(r,(104,71,98,14),0,tr('Unusual Bugs'),size=9,stroke=0.9,fill=white,edge=black,margin=0)
     sh.save()
 def cover_kite(S,r,d):
     sh=Sheet(d,pim2.find(d)[0]); T=(136,24,40,118)
     black=sh.pick(T,0,lambda R,G,B:-lum(R,G,B)); white=sh.pick(T,0,lambda R,G,B:lum(R,G,B),lambda R,G,B:sat(R,G,B)<40)
     red=sh.pick(T,0,lambda R,G,B:R-G-B)
     m=sh.mask_rgb(T,0,lambda R,G,B,A:lum(R,G,B)<lum(*black)+45 or (R>red[0]-60 and R-G>90 and R-B>90),grow=2); sh.inpaint_any(T,m,0)
-    sh.over(r,(92,46,126,16),0,'The Fun',size=13,stroke=1.2,fill=red,edge=white,margin=0)
-    sh.over(r,(92,61,126,30),0,'KITE',size=27,stroke=1.8,fill=black,edge=white,margin=0)
-    sh.over(r,(90,90,130,16),0,'ENCYCLOPEDIA',size=12.5,stroke=1.3,fill=black,edge=white,margin=1)
+    sh.over(r,(92,46,126,16),0,tr('The Fun'),size=13,stroke=1.2,fill=red,edge=white,margin=0)
+    sh.over(r,(92,61,126,30),0,tr('KITE'),size=27,stroke=1.8,fill=black,edge=white,margin=0)
+    sh.over(r,(90,90,130,16),0,tr('ENCYCLOPEDIA'),size=12.5,stroke=1.3,fill=black,edge=white,margin=1)
     sh.save()
 JOBS={'bnn-files/sub/MOPA1.pm2':cover_insect,'bnn-files/sub/MOPN1.pm2':cover_insect,'bnn-files/sub/TOPA1.pm2':cover_kite,'bnn-files/sub/TOPN1.pm2':cover_kite,'bnn-files/sub/insect_book_day.bin':guide_book,'bnn-files/sub/insect_book_night.bin':guide_book,'bnn-gzx/system/saveload_normal.bin':saveload,'bnn-gzx/system/saveload_favorite.bin':saveload,'bnn-gzx/title/config.bin':config,'bnn-files/title/memory.bin':memory,'bnn-gzx/sub/0sub.bin':desk,'bnn-gzx/01startup/startup.bin':hud,'bnn-files/title/title.bin':title,
       'bnn-files/sub/specimen2.bin':specimen,'bnn-files/sub/sumo.dat':sumo,'bnn-files/sub/jumbo.bin':jumbo,'bnn-files/diary/icon.bin':diaryicon,'bnn-files/diary/Z_A00.pm2':nbcover,'bnn-files/diary/Z_N00.pm2':nbcover,
@@ -271,7 +277,7 @@ JOBS={'bnn-files/sub/MOPA1.pm2':cover_insect,'bnn-files/sub/MOPN1.pm2':cover_ins
 HAND='fontdl/PatrickHand-Regular.ttf'
 def ending(S,r,d):
     sh=Sheet(d,pim2.find(d)[2]); sh.clear(0,0,288,64,0)
-    sh.inked(r,(0,1,288,36),0,'Produced and copyrighted by\nSony Computer Entertainment Inc.',font=MED,size=12,lg=4,ink=(0xe7,0xe7,0xe7),paper=(0,0,0),margin=1)
+    sh.inked(r,(0,1,288,36),0,tr('Produced and copyrighted by\nSony Computer Entertainment Inc.'),font=MED,size=12,lg=4,ink=(0xe7,0xe7,0xe7),paper=(0,0,0),margin=1)
     for i in range(288*64):                      # keep the background transparent
         if sh.idx[i]==1 or sh.pal[sh.idx[i]][:3]<(0x10,0x10,0x10): sh.idx[i]=0
     sh.save()
@@ -279,14 +285,14 @@ def kitehud(S,r,d):
     sh=Sheet(d,pim2.find(d)[0]); pal=sh.palette(0)
     fill=max(pal,key=lambda c:lum(*c[:3])*(c[3]>200))[:3]; edge=min((c for c in pal if c[3]>200),key=lambda c:lum(*c[:3]))[:3]
     for rect,t in (((3,417,36,19),'Dir.'),((41,417,36,19),'Wind'),((79,417,37,19),'Alt.')):
-        print('  kite hud',t,sh.outlined(r,rect,0,t,font=HAND,size=15,stroke=1.2,fill=fill,edge=edge,margin=1))
+        t=tr(t); print('  kite hud',t,sh.outlined(r,rect,0,t,font=HAND,size=15,stroke=1.2,fill=fill,edge=edge,margin=1))
     sh.save()
 def diary_page(text):
     def f(S,r,d):
         sh=Sheet(d,pim2.find(d)[0]); R_=(3,141,298,94)
         ink=lambda R,G,B,A:(lum(R,G,B)<150 and sat(R,G,B)<50) or (B>R+6 and lum(R,G,B)<238)     # writing, and the column rules
         sh.erase_text([R_],0,ink,grow=2)
-        sh.textblock(r,(277,145,26,16),0,'Aug.',font=HAND,size=12,lh=13,align='center',wrap=False,fill=(0x20,0x20,0x20))
+        sh.textblock(r,(277,145,26,16),0,tr('Aug.'),font=HAND,size=12,lh=13,align='center',wrap=False,fill=(0x20,0x20,0x20))
         for size,lh in ((15,16),(14,15),(13,14),(12,13)):
             ls=r.wrap(text,HAND,size,258)
             if len(ls)*lh<=90: break
@@ -294,23 +300,28 @@ def diary_page(text):
         sh.textblock(r,(10,147,264,90),0,'\n'.join(ls),font=HAND,size=size,lh=lh,wrap=False,fill=(0x20,0x20,0x20))
         sh.save()
     return f
-def _diary(S_):
-    for ln in open(S_+'/trui/diary.txt',encoding='utf8'):
+def _diary(S_,lang='en'):
+    TRUI='trui' if lang=='en' else 'trui_'+lang
+    for ln in open(S_+'/'+TRUI+'/diary.txt',encoding='utf8'):
         if '|' in ln and not ln.startswith('#'):
             k,t=ln.rstrip('\n').split('|',1); JOBS['bnn-files/diary/NIKKI%s.pm2'%k]=diary_page(t)
 for _k in range(5): JOBS['bnn-files/oti/oti%02d.bin'%_k]=ending
 for _k in range(2): JOBS['bnn-files/tako/tbg%02d.pm2'%_k]=kitehud
 for _k in range(17):
     for _c in 'AN': JOBS['bnn-files/sub/MZ%s%02d.pm2'%(_c,_k+1)]=guide_file(_k)
-def apply(S,files,only=None):
-    _diary(S)
+def apply(S,files,only=None,lang='en'):
+    trstr.load(S,lang)
+    global GUIDE,BOOK
+    GUIDE,BOOK=guide_data.for_lang(lang)
+    _diary(S,lang)
     r=R(S); out=dict(files)
     for rel,fn in JOBS.items():
         if only and rel not in only: continue
         d=load(S,files,rel); print('img',rel); fn(S,r,d); out[rel]=bytes(d)
     return out
 if __name__=='__main__':
-    S=sys.argv[1]; want=sys.argv[2:]; _diary(S); out=apply(S,{},only=set(k for k in JOBS if any(os.path.basename(k)==w.split(':')[0] for w in want)) or None)
+    S=sys.argv[1]; want=sys.argv[2:]; lang=os.environ.get('BNN_LANG','en')
+    _diary(S,lang); out=apply(S,{},lang=lang,only=set(k for k in JOBS if any(os.path.basename(k)==w.split(':')[0] for w in want)) or None)
     for rel,d in out.items():
         for k,o in enumerate(pim2.find(d)):
             tag='%s:%d'%(os.path.basename(rel),k)

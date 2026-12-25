@@ -1,0 +1,240 @@
+0|C'est froid…
+1|Hein, c'est quoi ?
+2|Waouh ! C'est quoi, ce truc ?
+3|Dois-je parler du voleur de pastèques à mon oncle ?
+4|Pourquoi je ne peux pas entrer dans la chambre de Moe ?
+5|Où se trouvent les enfants du quartier ?
+6|Le nid de guêpes me fait trop peur, je ne peux pas aller plus loin…
+7|Il y a un endroit où je ne peux pas avancer faute de pont…
+8|Comment gagner au sumo d'insectes ?
+9|Comment passer mes vacances d'été ?
+10|Comment utiliser le filet à insectes ?
+11|Où trouver des insectes rares ?
+12|Comment bien écrire son journal illustré ?
+13|Où est le plus bel endroit avec vue ?
+14|Comment faire pour nager dans la mer ?
+15|Comment avoir plus de chance ?
+16|La nuit, j'ai peur d'aller faire pipi…
+17|Hein ? Un voleur de pastèques ! || Franchement, il y en a qui n'ont aucune honte. || …Au fait, de quel oncle parles-tu ?
+18|Hmm, les jeunes filles sont très pointilleuses sur la propreté, || ce n'est pas toujours facile à comprendre. || …Au fait, ce Moe, c'est bien Moe Sorano, de notre collège ?
+19|Les endroits où les enfants se retrouvent… tu veux dire leur cachette secrète ?
+20|Quoi, quoi ? Voilà un sacré problème ! || Et si tu essayais de le piquer avec quelque chose de long ? || Hmm, une canne à pêche, par exemple…
+21|Alors il ne reste qu'à abattre un arbre des environs pour faire un pont. || Si seulement on avait une hache… || As-tu fouillé la remise, par exemple ?
+22|Tiens, toi aussi tu fais du sumo d'insectes ? || Pour gagner, juste avant le début du combat, pique ton insecte dans le dos sur le ring. || Insiste, pique-le plusieurs fois sans lâcher. || L'insecte s'excite et sort plus facilement ses prises. || C'est ma méthode infaillible, le « Ultra Pique-Pique » !
+23|Si tu étais élève de notre collège, || je te dirais : « Étudie jusque tard chaque soir ! N'oublie pas de réviser le premier trimestre ! » || Voilà ce que j'aimerais dire, mais… || tu es encore à l'école primaire, après tout…
+24|Le filet à insectes ne s'utilise pas dans la maison, || mais une fois dehors, tu peux l'équiper et t'en servir à tout moment. || Essaie donc !
+25|Voyons voir… || Oui, oui, il y en a justement beaucoup par ici, derrière. || Il y a un passage secret qui s'enfonce profondément dans la montagne.
+26|Dans ton journal illustré, tu écris ce qui t'a le plus marqué || parmi les événements de la journée. || Mais ne sois pas déçu || si rien de grand ne s'est passé !
+27|Pour une belle vue dans le coin, || c'est le sommet du mont Teppen. || Mais le sentier d'accès ferme tôt, || et y arriver à temps en marchant normalement, || ce n'est peut-être pas si facile.
+28|Si tu veux nager dans la mer, joue donc à « Boku no Natsuyasumi 2 : Aventure en mer » !
+29|Un moyen d'avoir de la chance ? || Prier la statue de Jizō ! || Se remettre aux dieux, c'est avoir la foi… et le foie ! || …Hé, hé, ce n'est pas parce que c'est ton professeur qui le dit || qu'il faut tout croire si facilement.
+30|C'est pareil pour moi.
+31|Au fait, ce n'est pas moi, le voleur de pastèques, hein !
+32|Elle travaille aussi dur que moi. || Même si ça ne se voit pas, on s'entend bien, elle et moi.
+33|À propos, sous l'autoroute, || des enfants apportent des affaires et y jouent comme ils veulent, || des parents s'en sont plaints. || Écoute bien : n'y va surtout pas !
+34|Mais c'est dangereux, || ne le pique avec la canne à pêche qu'une fois par jour. || Compris ?
+35|Mais la hache est dangereuse, et trop grande pour toi. || Ne l'utilise qu'une fois par jour. || Voilà, c'est la mise en garde de ton professeur.
+36|Le sumo d'insectes, ça me rappelle des souvenirs ! || J'adorais ça aussi.
+37|Le soir venu, si tu n'as plus rien à faire, || je te conseille d'écrire ton journal illustré et de te coucher tôt.
+38|Écoute bien : || le filet à insectes, on l'équipe toujours dehors.
+39|Je te conseille de devenir l'ami des enfants du quartier || et de leur demander de te montrer ce passage secret.
+40|Les jours où il ne s'est rien passé de grand, || ce sont ceux qui donnent les journaux illustrés les plus pleins de saveur.
+41|Hmm, si seulement il y avait quelque part || un raccourci jusqu'au mont Teppen…
+42|C'est vraiment très amusant, tu sais.
+43|Mais si tu pries Jizō, || quand il t'arrive vraiment quelque chose de bien, tu remercieras Jizō. || Avoir ce sentiment dans la vie de tous les jours, || ce n'est pas rien, il me semble.
+44|Mais ma femme ne se lève jamais quand il faut. || J'en suis toujours embêté.
+45|Bonjour, ça fait longtemps !
+46|C'est vrai……
+47|À peine revenu ici, || on sent déjà l'automne. || Au fait, pendant mon absence, || as-tu rencontré le chercheur universitaire qui est venu ?
+48|Oui, c'était une belle femme || De qui tu parles ?
+49|…Quoi ? …C'était une femme ? || Je ne le savais pas, quel immense regret !
+50|Depuis quelques années, à partir de la mi-août, || un chercheur universitaire vient, paraît-il, au fond de cette montagne.
+51|Alors, as-tu une question à me poser ?
+52|Bonjour ! || Les vacances d'été de ton professeur touchent bientôt à leur fin.
+53|Pourquoi ?
+54|Chaque année, dans la seconde moitié des vacances d'été, || je dois partir en formation dans une ville lointaine. || Depuis quelques années, après la mi-août, || un chercheur universitaire vient au fond de la montagne, paraît-il, || et j'aurais bien aimé le rencontrer avant de partir.
+55|Ah, d'accord.
+56|Au fait, quelle question intéressante as-tu trouvée aujourd'hui ?
+57|J'ai dit une bêtise… || Mais bon, la recherche en plein air, ça donne faim…
+58|Tiens ? Bonjour ! || Moi, c'est Yoshiko, enchantée !
+59|Aujourd'hui, je suis l'assistante du directeur adjoint pour sa recherche en plein air. || Euh… un baumkuchen ?
+60|Du travail de terrain.
+61|C'est ça !
+62|Alors, as-tu encore une question intéressante aujourd'hui ?
+63|Il fait chaud aujourd'hui aussi, hein ?
+64|Qu'est-ce que vous faites ?
+65|À l'origine, ces collines et ces montagnes sont pour moi pleines de souvenirs. || Alors dès que j'ai du temps, je viens ici observer toutes sortes de choses.
+66|Alors, as-tu une question aujourd'hui ?
+67|Tiens, tu es d'où, toi ? || Tu n'es pas un enfant du coin, n'est-ce pas ?
+68|Moi, je suis Boku.
+69|Je vois, enchanté ! || Même si ça ne se voit pas, j'aime la nature || et je fais du travail de terrain dans les collines tous les jours. || Au fait, je suis aussi le directeur adjoint du collège de Sagi-no-Sato.
+70|Quoi ! C'est vrai ?
+71|Tu doutes ? || Alors pose-moi n'importe quelle question !
+72|Tiens ? Tata !
+73|Hihi… || Je vous attendais ici pour vous prendre en photo || tous les deux, en train de rigoler ensemble.
+74|Ma maman était photographe à Tokyo autrefois… Impressionnant, non ?
+75|Photographe ?
+76|Mais j'étais assistante : je me suis mariée et suis venue ici avant de devenir professionnelle… || Allez, allez, mettez-vous côte à côte, vous deux.
+77|Allez, ce que papa aime, c'est le… ?
+78|Fromage !
+79|Quand la photo sera prête, je te la montrerai. || Montre-la aussi à Mme Yuzuki en rentrant. || Elle sera sûrement ravie !
+80|C'est qui, Yuzuki ?
+81|C'est ma maman.
+82|Il faudra dire à ta maman que tu as été bien sage.
+83|Oui.
+84|Bon, entendez-vous bien tous les deux.
+85|Bon, je vais peut-être rentrer. || Plus loin, le pont est tombé, || et là-bas, il y a un énorme nid de guêpes… || …Toi, tu n'as qu'à surveiller le champ de pastèques.
+86|C'était un tout petit peu amusant. Salut…
+87|Mais toi non plus, ne m'appelle pas « la gamine », ça ne me plaît pas !
+88|Qu'est-ce qu'il y a ?
+89|Chut ! Si-len-ce ! || Là, un coucou oriental est en train de pondre dans le nid d'un autre oiseau, || et… hmm… c'est un moment merveilleux !
+90|Le coucou oriental est un proche cousin du coucou gris. || Ah, quels gestes adorables…
+91|« Soudain, l'air m'a paru froid, et je me suis arrêté sur place… »
+92|Ça fait longtemps !
+93|Bonjour.
+94|Dis, quand je serai au lycée, || je pourrai venir jouer chez toi, non ?
+95|Oui, bien sûr ! || Laisse-moi réfléchir
+96|Hein ? Vraiment ! Ça me fait plaisir, mais… || tu réfléchis bien à ce que tu dis ?
+97|À quoi ?
+98|Et c'est ainsi que Yoshiko apprit || que les charmes ne marchent pas sur un écolier en primaire…
+99|…C'est quoi, ça ?
+100|Les cahiers de devoirs… à qui vais-je les emprunter ?
+101|……
+102|…Moe ne te semblait pas bizarre ?
+103|Oui, elle a l'air déprimée || Elle est en pleine forme !
+104|…Je vois.
+105|Hein ? Elle va bien ? || Franchement ! || Sa meilleure amie vient exprès jusqu'ici, à portée de télépathie… || et monte la garde sous un soleil de plomb, couverte de boutons de chaleur…
+106|C'est quoi, ça ?
+107|Pas « c'est quoi » ! || Je m'inquiète sincèrement, même si ça ne se voit pas !
+108|Qu'est-ce qu'il y a ?
+109|Pfff… || Sur un certain point, il paraît que j'ai gagné contre elle…
+110|Félicitations.
+111|Mais ça ne me réjouit pas du tout. || Pff… je suis bien embêtée moi-même. || Ah ! Regarde, regarde ! Une truite yamame a sauté…
+112|Hein ? Où ça ?
+113|…Quand un poisson saute, || il regarde autour de lui pour vérifier, tu sais.
+114|Moi, c'est Yoshiko ! || Tu es le fameux pensionnaire, celui qui a de l'aplomb et || s'affirme étonnamment beaucoup, un petit écolier casse-pieds ?
+115|Moe n'est pas là aujourd'hui, on dirait. || Où est-elle allée ?
+116|Poster une lettre à Sagi-no-Sato || Acheter du mirin chez Yamashita
+117|Ah, elle est allée poster une lettre…
+118|Ne me dis pas que…
+119|Ah, une course pour la maison, || c'est tout elle.
+120|Dis, tu ne me caches rien, au moins ?
+121|Dis, raconte-moi la ville où tu habites.
+122|Pourquoi ? || Eh bien, la vie en ville m'intéresse. || Par exemple, ton quartier est-il animé ? || Hmm, ta maison est à quel étage ?
+123|C'est une maison individuelle || Au deuxième étage d'un immeuble || Au troisième étage d'une résidence
+124|Ah bon, c'est étonnamment banal, les bâtiments sont comme à la campagne…
+125|Pas de jardin ? Une vraie grande ville !
+126|Troisième étage ! || Ah, tu vis dans une ville où on peut monter || à la hauteur du toit de notre collège sans se faire gronder, || je te vois d'un meilleur œil, un peu, enfin pas mal.
+127|Animé, justement, par ici ce sont les grenouilles qui font la fête la nuit. || Hihi, au début du printemps, bien sûr.
+128|Quand la neige fond et que le printemps arrive, || vers le moment où Sagi-no-Sato, au pied de la montagne, s'affaire à repiquer le riz… || ici, les grenouilles se mettent à chanter…
+129|Dis, tu viens de la ville ?
+130|Oui, c'est ça.
+131|Tu restes tout l'été dans un trou pareil ? || Tu ne t'ennuies pas ?
+132|Pourquoi ?… || Alors, ton impression d'ici ?
+133|C'est vraiment amusant || C'est un peu triste || J'ai super faim
+134|Vraiment ? Moi je trouve qu'il n'y a vraiment rien ici.
+135|N'est-ce pas ! || Surtout par ici, c'est désert, on se sent d'un coup tout triste…
+136|C'est quoi, ça ? || Dis, le pensionnaire, tu mangerais par hasard en te retenant par timidité ?
+137|Quelle chance, un enfant de la ville… || Quand je serai grande, j'habiterai à coup sûr dans une grande ville.
+138|Tes cheveux sont beaux. Tu utilises quel shampooing ? || Je peux toucher ?
+139|T'es qui ?
+140|Une amie de Moe, sa meilleure amie ! Aujourd'hui, c'est reconnaissance.
+141|Comme je suis sa meilleure amie, je suis venue en reconnaissance.
+142|Bon, alors quand Moe s'entraînera avec lui, || laisse-moi regarder aussi. || Bye-bye !
+143|À plus.
+144|Aïe, c'est mal parti… || « Laisse-moi regarder, bye-bye ! » qu'elle dit… || Mais qu'est-ce que je raconte, au juste, à une fille qui est ma rivale en amour…
+145|Toi, t'es qui ?
+146|Alors moi, je suis moi ! || Yoshiko !
+147|Ici, c'était un vrai taudis, et c'est mon papa qui l'a retapé à coups de marteau.
+148|Ah, ton papa est un peu comme un charpentier.
+149|Cette petite rivière s'appelle la rivière Yukino.
+150|Ah bon, d'accord. Yuki, comme neige ?
+151|Oui, la neige qui tombe du ciel.
+152|Ah, il neige ici ?
+153|Chez toi, jamais ?
+154|Non, seulement de temps en temps.
+155|Hihi, pauvre de toi. || …Mais en fait, c'est une rivière où naissent plein de lucioles, pop, pop, pop, || alors on l'a appelée « rivière de la neige », paraît-il.
+156|Hein… ? Pourquoi donc ?
+157|Quoi ?
+158|Pourquoi des lucioles qui naissent pop, pop, pop, ça donne le nom « neige » ?
+159|…C-c'est que…
+160|Ah, tu ne sais pas.
+161|Mais non ! || Papa m'a dit, absolument, absolument, absolument, || de ne jamais te le dire, à toi surtout, quoi qu'il arrive…
+162|C'est un secret absolu !
+163|Où est-elle donc passée, cette enfant ?
+164|Shirabe… Ma petite Shirabe…
+165|Dis, Tata…
+166|Hm… Quoi ?
+167|Peut-être que Shirabe a disparu || parce que je rentre chez moi demain ?
+168|Oui, peut-être. Cette enfant a l'air d'avoir du caractère au premier abord… || mais au fond, elle est très gentille et un peu naïve…
+169|Je vais essayer de la chercher de toutes mes forces.
+170|Bien, alors Boku, cherche du côté de la mer… || Mais ne va pas dans des endroits dangereux.
+171|Oui, je sais.
+172|Des houes, des bêches, de l'engrais… À quelle maison appartient cette remise ?
+173|Plein de petites tombes… on dirait des pièces d'échecs.
+174|Pas possible ! Pourquoi j'ai perdu ? !
+175|C'est vrai qu'il ne faut pas tricher…
+176|Mais Gatchan, Boku est vraiment devenu fort !
+177|Ouais, c'est vrai…
+178|Allez, suis-moi, je vais t'apprendre un truc sympa.
+179|Boku, je vais t'apprendre un truc : appuie sur le bouton ○ ici !
+180|Hein ? Qu'est-ce qui va se passer ?
+181|Hé hé… Bienvenue dans le passage secret que personne d'autre que nous ne connaît !
+182|Secret ?
+183|Oui ! En passant par là, l'étang Ryūjin et le mont Teppen, c'est tout de suite !
+184|Appuie sur le bouton, c'est tout.
+185|Tiens, mais c'est quoi, ici…
+186|« La veille de mon retour, il n'y avait personne dans la cachette secrète sous l'autoroute… || C'était bien sûr triste pour moi, || mais les enfants connaissent la cruauté des enfants, || alors je me suis convaincu : ça arrive… »
+187|« Pourtant, la brise fraîche qui traversait l'étang me faisait sentir || qu'il ne restait déjà plus beaucoup de temps de ce court été au village de montagne… || Ça arrive… me disais-je, || mais j'avais quand même le cœur serré… »
+188|Quel beau temps ! Boku, bonjour.
+189|Bonjour, Tonton, Tata.
+190|Ah là là, le ciel est bien haut aujourd'hui…
+191|Boku, merci d'être venu comme promis.
+192|Hihihi, alors Boku ! || Mets tout le maïs du champ dans ce panier, l'un après l'autre. || Allez, au travail !
+193|Allez Boku, courage !
+194|On s'occupe de ranger, nous. || Allez, les enfants, allez jouer !
+195|Ouf… Quel beau temps tout de même ! Ça me réjouit !
+196|Demain midi, je te les ferai bouillir dans la grande marmite, à volonté. || Attends-toi à te régaler.
+197|Boku, voilà, on a presque fini. || Allez, merci pour ton travail.
+198|Moi aussi, j'ai bien transpiré !
+199|Waaah, un serpent !
+200|Non, non, je veux pas !
+201|Qu'est-ce qui se passe ? Boku, ça va ?
+202|Ça y est, tu peux être tranquille.
+203|Tu as eu peur ?
+204|Mais non.
+205|Ha ha ha, un garçon ne doit pas avoir peur pour si peu.
+206|« Ce qui se trouvait là, c'était une mue de serpent desséchée, d'une façon presque triste. »
+207|Tu as obtenu une mue de serpent.
+208|Plein de fourmis toutes noires sur les offrandes !
+209|Cette statue de Jizō, tu sais,
+210|Hein ? || Avec toi, c'est le pire. || Ce Jizō sert à la divination. || Tu veux essayer ? Je te l'autorise exceptionnellement.
+211|Moi… || je ne peux pas frapper la statue de Jizō.
+212|Alors tu veux que moi je te cogne ?
+213|Oh non…
+214|Pardon, Jizō.
+215|Hihi, quel nul. || Bon, je pars devant.
+216|J'ai laissé tomber l'eau sucrée.
+217|Tu aimes le sucré ?
+218|Ouah !
+219|« Ce gros nid de guêpes oscillait dangereusement… || Encore quelques coups de canne, et il semblait pouvoir tomber par terre… »
+220|Ouais !
+221|C'est quoi ?
+222|Oh là là……
+223|Aïe !
+224|Tu t'es enfin réveillé. || Il faut faire attention aux nids de guêpes. || Si on te piquait à un endroit délicat, ce serait bien pire !
+225|Tiens, je croyais que tu étais mort, || mais vu ton état, ça va encore !
+226|Dommage… pendant que tu étais évanoui, || on pensait tous manger quelque chose de bon…
+227|La chrysalide… tu es allé la voir ?
+228|Alors, tu es allé voir ? || On dirait qu'elle a fini par émerger et s'est envolée… || Ah, dommage.
+229|Mais merci pour toute ton aide. || J'étais un peu content de devenir ton ami.
+230|Euh, alors…
+231|Se… se pourrait-il que l'émergence ait déjà commencé ?
+232|Oui !
+233|Merci beaucoup, je te remercie de ton aide.
+234|Ma famille fait de la poterie.
+235|Ah bon.
+236|Il y en a beaucoup par ici… || En ce moment, je devrais aider à la maison, c'est la période chargée.
+237|Oui, oui.
+238|Mais j'ai trouvé quelque chose qui m'intrigue vraiment.
+239|Tu veux voir ?

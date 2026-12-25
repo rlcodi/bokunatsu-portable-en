@@ -3,6 +3,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import bnnlib as B
 
 S, sheet_path, out_iso = sys.argv[1:4]
+LANG = os.environ.get('BNN_LANG', 'en')    # build language: story text + UI (en, fr, ...)
+FSUF = '' if LANG == 'en' else '_' + LANG
+FM = S + '/font_en_map%s.json' % FSUF
 table = open(S + '/bnn-table.txt', encoding='utf8').read()
 rev = {}
 for i, c in enumerate(table):
@@ -14,7 +17,7 @@ rev[' '] = 0
 rev['　'] = 0
 
 
-EN = json.load(open(S + '/font_en_map.json', encoding='utf8'))['outline'] if os.path.exists(S + '/font_en_map.json') else {}
+EN = json.load(open(FM, encoding='utf8'))['outline'] if os.path.exists(FM) else {}
 
 
 def enc(text):
@@ -32,7 +35,8 @@ def enc(text):
 
 
 import entext
-repl, problems = entext.load(S, EN, rev)
+print('story text language:', LANG)
+repl, problems = entext.load(S, EN, rev, lang=LANG)
 for p_ in problems[:40]: print('  !', p_)
 print('problems:', len(problems))
 print('translations loaded:', len(repl))
@@ -97,12 +101,12 @@ if missing and os.environ.get('BNN_STRICT', '1') != '0':
     raise SystemExit('stopping: some story text would stay Japanese (see above). BNN_STRICT=0 builds anyway.')
 
 import zlib, uibuild
-ENALL = json.load(open(S + '/font_en_map.json', encoding='utf8')) if os.path.exists(S + '/font_en_map.json') else {'plain': {}}
-ui, uiprob = uibuild.load(S, ENALL['plain'], rev)
+ENALL = json.load(open(FM, encoding='utf8')) if os.path.exists(FM) else {'plain': {}}
+ui, uiprob = uibuild.load(S, ENALL['plain'], rev, lang=LANG)
 for p_ in uiprob[:60]: print('  ui!', p_)
 print('ui problems:', len(uiprob), 'ui files changed:', len(ui))
 import imgbuild
-ui = imgbuild.apply(S, ui)
+ui = imgbuild.apply(S, ui, lang=LANG)
 print('files after image stage:', len(ui))
 
 
@@ -191,13 +195,14 @@ for si, e in enumerate(ents):
 if story:
     print('startup.bin story lines patched:', len(story))
 
-if os.path.exists(S + '/font_en.bin'):
-    fnt = open(S + '/font_en.bin', 'rb').read()
+FN = S + '/font_en%s.bin' % FSUF
+if os.path.exists(FN):
+    fnt = open(FN, 'rb').read()
     for e in ents:
         if e[0] == b'font.bin':
             e[1] = bytearray(fnt + b'\0' * (B.pad(len(fnt), 0x40) - len(fnt)))
 
-if story or os.path.exists(S + '/font_en.bin'):
+if story or os.path.exists(FN):
     hdr = bytearray(B.pad(4 + 12 * n, 0x40)); struct.pack_into('<I', hdr, 0, n)
     pos = len(hdr); body = b''; names = b''
     total = pos + sum(len(e[1]) for e in ents)
@@ -226,9 +231,9 @@ tab = dict(img_lba=22304, img_dirrec=0xc898, idx_lba=22288, idx_size=30328)
 # directory record offsets are absolute in the file: img_dirrec is the byte position of the record
 import eboot_patch
 kw = dict(a.split('=') for a in sys.argv[4:])
-elf = eboot_patch.patch(open(S + '/bnn-x/PSP_GAME/SYSDIR/BOOT.BIN', 'rb').read(), fontmap=ENALL, **{k: int(v) for k, v in kw.items()})
+elf = eboot_patch.patch(open(S + '/bnn-x/PSP_GAME/SYSDIR/BOOT.BIN', 'rb').read(), fontmap=ENALL, S=S, lang=LANG, **{k: int(v) for k, v in kw.items()})
 out = B.patch_iso(iso, bytes(img), bytes(dfi.idx), tab, eboot=elf)
 import xmb
-out = xmb.apply(out, xmb.render(S, out))   # XMB icon, background text and game title
+out = xmb.apply(out, xmb.render(S, out, lang=LANG))   # XMB icon, background text and game title
 open(out_iso, 'wb').write(out)
 print('wrote', out_iso, len(out))

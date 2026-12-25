@@ -1,0 +1,260 @@
+500|Hihi, bonjour, Boku !
+501|Tata, tu prenais des photos ?
+502|Oui, je te photographiais en train de faire voler ton cerf-volant.
+503|Ah, ce n'était que ça.
+504|Alors, photo souvenir.
+505|Ce que Tonton aime, c'est le…
+506|Hein ?
+507|Bon, je rentre en avance.
+508|Faire voler le cerf-volant ? || Oui || Non
+509|Waaah…
+510|« La vue depuis la colline ne donnait pas envie de respirer à pleins poumons, mais plutôt de bâiller largement, tant tout y était paisible. »
+511|« C'était un satellite artificiel qui filait, silencieux, comme en glissant. »
+512|« Je fixais son éclat métallique et froid sans même cligner des yeux… »
+513|Est-ce que ça le fera venir, ce drôle de monstre…
+514|C'est quoi, ça ?
+515|« Un poulet mort y était suspendu. »
+516|Yo, bon boulot.
+517|Présente-toi d'abord, garçon numéro un.
+518|Hein ? Alors à partir d'aujourd'hui, tu es Boku.
+519|Mais oui, c'est exact.
+520|Quel drôle de gamin.
+521|C'est pas à toi de dire ça.
+522|Cet appareil, tu vois, il a un capteur ici.
+523|Je n'ai pas encore posé de question.
+524|Tu vas bien en poser.
+525|Alors je n'en pose pas.
+526|Je te frappe.
+527|Arrête.
+528|Ce capteur détecte tout objet qui passe ici, || le flash éclate et l'obturateur se déclenche.
+529|Tu photographies quoi ?
+530|Le loup.
+531|Hein ?
+532|Le loup du Japon… Bon, tu ne connais sans doute pas.
+533|Toi, tu es la fille-loup ?
+534|Hein ?
+535|Et aussi, la grande sœur du bain…
+536|Ha ha ha… Mais toi, tu es qui, au juste ?
+537|Un humain.
+538|Ah là là, les blagues à hauteur de gamin, ça me déboussole.
+539|Moi, c'est Saori. Je suis étudiante à l'université de Sendai, || en sciences naturelles…
+540|Moi, c'est Boku ! Écolier dans une école de la ville, et mon maître, c'est M. Nakajima !
+541|C'est quoi, ce charabia ?
+542|Et ici, il y a un micro : quand il détecte un son, l'enregistrement démarre.
+543|Voilà, en gros.
+544|Demain, passe à ma tente. || J'ai plein de livres intéressants.
+545|« Soudain, un drôle d'appareil avait fait son apparition… »
+546|« L'eau sucrée avait disparu. »
+547|« L'automne est arrivé, rentre vite chez toi… || Les essaims de libellules semblaient me le dire… »
+548|Bien, alors…
+549|Hop, voilà, ça devrait aller…
+550|Merci beaucoup.
+551|Je vous en prie.
+552|Tiens, un nouveau visage… || Petit, how old are you ? || Ha ha ha ha… Quel âge as-tu ?
+553|…Neuf ans.
+554|Ah bon, un garçon qui a l'air plutôt futé. || Ça me rappelle quand j'avais ton âge.
+555|Où l'as-tu enlevé ?
+556|Personne ne serait triste si tu disparaissais ! || Absolument, absolument !
+557|…Tout le monde te cherche parce qu'on croit que tu as disparu.
+558|Quoi ! Qui a disparu ?
+559|C'est toi, la ga-mi-ne…
+560|C'est quoi, ça ?
+561|Tu devrais rentrer à la maison.
+562|Non ! J'ai quelque chose à faire ici. || D'ailleurs, tu n'as pas vu mon ruban près de la maison ? || Je l'ai perdu ce matin… je l'attache avec un élastique.
+563|…Tout le monde s'inquiète.
+564|Que tu es insistant… Fais quelque chose, tu es mon serviteur, non !
+565|Tu m'énerves, je te dis ! Grr !
+566|Toi-même, grr !
+567|Toi, tu sais…
+568|Quoi ?
+569|Laisse tomber, fais ce que tu veux !
+570|Mais c'est quoi, ça ?
+571|Ah, le voilà.
+572|Eh bien, bon travail, bon travail.
+573|Dis, par ici, on est au milieu de la montagne, c'est un peu effrayant, non ?
+574|Hein ? Pas du tout, je n'ai pas peur.
+575|Ah bon… zut, moi qui voulais…
+576|Alors je pars encore devant. || On se retrouve au champ de tournesols !
+577|Arrivée !
+578|À partir d'ici et jusque près de la mer, ce sont des champs de tournesols, tout bironcho !
+579|Tout bironcho ?
+580|C'est super, non ! || Mon grand frère…
+581|est mort quand j'étais à la maternelle,
+582|il adorait les tournesols.
+583|Hein ? Pourquoi ?
+584|Il avait gagné un T-shirt tournesol à la loterie de Tanabata.
+585|Mais, mais il a aussi gagné… une énorme boîte à musique…
+586|Ah, alors il les aimait parce qu'il avait gagné.
+587|Et alors ? Un problème ? Tu as quelque chose à dire ?
+588|Aucun ! || Mais…
+589|Quoi ?
+590|Mais moi aussi, j'adore les tournesols !
+591|Ah, vraiment… || Hé hé, je savais bien que oui.
+592|Un problème ? Tu as quelque chose à dire ?
+593|Aucun ! Alors, prochain rendez-vous sur la plage ! || Ah ! En chemin, la route se divise, || mais prends à droite, tout droit vers le grand kunugi, ça mène à la plage. || À plus, bayoyon !
+594|Je retombe sur Boku ! || Bon, je te prends une photo ici !
+595|Allez, je prends la photo : ce que Tonton adore manger, c'est ?
+596|Alors, je vais me promener un peu par ici avant de rentrer.
+597|« Quel âge peut avoir cet arbre… || Ce kunugi géant se dressait entre moi et le ciel bleu, || faisant doucement et agréablement bruire ses branches dans la lumière… »
+598|« À cet instant… || tout petit que j'étais, j'ai voulu savoir ce que ressent un si grand kunugi… »
+599|« Alors, juste un peu, je me suis mis sur la pointe des pieds… »
+600|Ah, ça fait vraiment longtemps que je n'ai pas vu la mer ! || Dis, tu sais nager, toi ?
+601|……
+602|Et la gamine ?
+603|C'est moi qui ai demandé en premier, réponds correctement.
+604|Hein ? C'est à toi de parler d'abord.
+605|C'est à toi !
+606|…Ne me dis pas qu'aucun de nous deux ne sait nager ?
+607|……
+608|Bon, on est presque au cap du Vent. || Courage, en avant !
+609|Un grand trou dans le toit en tôle, une vieille baraque de plage délabrée.
+610|On y lit un message à moitié effacé : « …ons… de… de… »
+611|Au fond de la barque, une étoile de mer desséchée, une peau de banane… et en prime, un cadavre de chat !
+612|Arrivée, arrivée… toi, deuxième, et moi, première !
+613|Pff… C'était aussi loin que ça.
+614|Autrefois, on venait souvent pique-niquer ici tous ensemble.
+615|Haaah… || Le soleil tape, c'est agréable, j'ai un peu sommeil…
+616|Haaah, moi aussi…
+617|Ah !
+618|Quoi… qu'est-ce qu'il y a ?
+619|Tiens ?
+620|Hm ? Qu'est-ce qu'il y a ?
+621|…Rien.
+622|Ah… je me suis assoupi.
+623|Ah… je me suis assoupie.
+624|Hein ? Ne m'imite pas !
+625|Ah, regarde, regarde, le soleil entre dans la mer…
+626|« Ce livre était écrit en caractères bizarres que je ne pouvais absolument pas lire. »
+627|Quelque chose de bizarre : anaana bobon…
+628|« Le livre était bel et bien écrit, désespérément illisible, en caractères tout biscornus. »
+629|C'est bien ça : anaana bobon…
+630|« Soit dit en passant, ces mots n'ont aucun sens. »
+631|« Ce livre est peut-être précieux pour quelqu'un… || Pensant cela, j'ai décidé de le rapporter. »
+632|Qu'est-ce que tu veux ?
+633|Grande sœur, tu m'as dit de venir à ta tente.
+634|Dans la tente, il y a plein de livres et de choses intéressantes, regarde à ta guise.
+635|Mais ne regarde pas dans le sac à dos, || c'est la propriété d'une dame.
+636|Une dame, c'est qui ?
+637|Les livres dans la tente, ils racontent quoi ?
+638|Euh… des livres de sciences naturelles élevés, difficiles et inquiétants… || des livres d'idéologie sur l'amour, la paix et la planète Mars… || et mes chers livres sur les loups, etc…
+639|Il y avait un joli dessin de fleurs, c'est qui qui l'a fait ?
+640|C'est moi.
+641|Boku ! Tu aimes cet endroit ?
+642|Alors reviens.
+643|Félicitations, drôle de grande sœur.
+644|……
+645|Tu n'es pas contente ?
+646|C'est que… voilà.
+647|Pourquoi donc ?
+648|Malgré tout.
+649|Mais grande sœur, te voilà soudain célèbre.
+650|Ha… Idiot, tu connais l'ibis nippon ? || J'ai enfin trouvé l'habitat des loups, mais je ne peux le dire à personne.
+651|…Hein ?
+652|Mais pourquoi s'approchent-ils de l'eau sucrée ? || Il y a des relevés disant qu'ils aiment le sel, mais…
+653|Tu as fait quelque chose près de l'appareil photo ?
+654|Je suis venu.
+655|Tu lis quoi ?
+656|…Un livre sur la forêt.
+657|C'est intéressant ?
+658|À partir d'aujourd'hui, c'est encore un peu plus l'automne.
+659|Hein ?
+660|Pourquoi tu penses ça ?
+661|Les libellules… il y a plein de libellules qui volent.
+662|Tiens, il y en a déjà un nombre incroyable…
+663|Quand j'étais petite, je vivais dans la ville au pied de cette montagne. || Ce jour-là aussi, il y avait plein de libellules, comme aujourd'hui…
+664|Quand j'étais encore plus petite que toi maintenant… || je suis venue en randonnée par ici avec ma famille… || Ce jour-là, je me suis retrouvée perdue sans m'en rendre compte… || Le soir est venu, j'avais peur… || Je pleurais, assise sur un gros rocher au bord de la rivière… || Et alors, cette voix…
+665|Quelle voix ?
+666|Prise de peur, j'ai couru à toutes jambes sur le sentier de montagne dans la lueur du soir… || et quand j'ai repris mes esprits, j'avais été recueillie par un membre de l'association des jeunes du village, venu me chercher.
+667|Alors cette voix t'a sauvée ?
+668|Oui, c'est ce que j'ai fini par penser.
+669|C'est le cri de quoi ?
+670|Le loup du Japon… || la voix du loup du Japon, qui était censé être éteint depuis longtemps…
+671|Dis, il n'y avait pas de photo bizarre ?
+672|Le ciel est vaste…
+673|Il y a plein de choses intéressantes dans la tente, va voir…
+674|Shirabe m'a dit que tu avais rencontré un serpent…
+675|Les nuages commencent à avoir la forme de l'automne…
+676|Tiens ? Et l'histoire du serpent…
+677|Un nuage solitaire, un peu triste…
+678|…La fille-loup, dis…
+679|Tu as eu peur ?
+680|Tu as rencontré un serpent et tu t'es enfui, non ?
+681|Je me suis enfui || Ça m'est égal
+682|Ha ha ha…
+683|Un problème ? Ça me blesse un peu…
+684|…Hé hé, pardon. || Mais tu sais, ceux qui sont un peu craintifs…
+685|Smack !
+686|…c'est justement ça qui est charmant.
+687|Alors ne rigole pas.
+688|Ceux qui n'éprouvent aucune crainte envers la nature, || ce sont eux qui construisent des villes nouvelles dénuées d'humanité, comme lavées au détergent neutre… || En somme, c'est une question d'équilibre…
+689|Cette fois, c'est une histoire d'un pays étranger ?
+690|Non.
+691|C'est une histoire d'ici… très saine, tu vas voir.
+692|…Les seins ?
+693|…Pas tout à fait. || Ah, c'est vrai… j'ai embrassé un écolier, alors il faudra que je l'épouse.
+694|C'est pourquoi je suis un nuage solitaire, un peu triste…
+695|Hou !
+696|Ah ! Tu m'as fait peur !
+697|Hé hé, et comme ça ?
+698|Tiens ? C'est vrai.
+699|Ah, c'est comme ça.
+700|…Oui.
+701|Ce devait être un serpent minuscule.
+702|Mais non.
+703|Environ cinq centimètres.
+704|Ça, c'est un ver de terre.
+705|Alors c'est un ver de terre.
+706|Franchement, fille-loup.
+707|Tiens, la photo de Boku est prête.
+708|« Alors j'ai réfléchi : || ce drôle de fantôme bizarre, || n'y aurait-il pas un moyen de l'attirer jusqu'à l'appareil de Saori ? »
+709|« Oui… je savais || ce que ce drôle de fantôme aimait manger… »
+710|Grande sœur, tu aimes dessiner.
+711|……Oui, j'aime.
+712|Hein ? Si tu me demandes pourquoi, c'est embêtant, || mais bon… dessiner, c'est exercer son regard sur les choses. || Ça aide à se connaître soi-même… || et puis regarder longuement les choses, ça fait plaisir au cerveau.
+713|Vraiment ?
+714|Pfff, les gosses, on les trompe facilement.
+715|Ah… j'ai oublié d'acheter la peinture qui manque.
+716|Tu vas t'abîmer les yeux à lire autant.
+717|Mieux vaut ça que d'être bête !
+718|Jusqu'à quand je vais rester ici cette année ?
+719|Aïe aïe… j'ai dormi de travers, je ne peux plus bouger le cou…
+720|Boku, tu connais combien de noms de couleurs ?
+721|Hmm, plein.
+722|Alors, aujourd'hui, de quelle couleur est le ciel ?
+723|Bleu !
+724|…Tiens, c'est vraiment juste du bleu.
+725|Grande sœur, si tu restes trop immobile…
+726|Quoi ?
+727|Les moustiques vont te piquer.
+728|Grande sœur, tu étudies quoi à l'école ?
+729|……Du gribouillage.
+730|Dis, tu as apporté plein de livres, comment tu les as portés ?
+731|……Avec du cran.
+732|Comment tes amis t'appellent ?
+733|Ils disent que je roule des mécaniques.
+734|…Non, je demande comment ils t'appellent.
+735|Alors, le rōnin évadé de l'île.
+736|Dis, dessine-moi quelque chose.
+737|Non…
+738|Mon pinceau… je l'ai oublié.
+739|Ce monde touche bientôt à sa fin…
+740|L'automne arrive bientôt, alors on a beau se débattre, ça ne sert à rien !
+741|Grande sœur, tu ne viens pas beaucoup prendre ton bain.
+742|Oui, il ne fait pas encore si froid, alors je me lave dans l'étang en journée.
+743|Porte-toi bien, sale gosse.
+744|Hein ?
+745|Demain, je descends de la montagne pour retourner à l'université.
+746|…Ah bon.
+747|Hé, tu es triste ?
+748|…Ben quoi.
+749|Pas du tout, pas le moins du monde, pas la moindre tristesse, du tout ! || Toi, tu es moins triste pour moi que la luette d'une fourmi !
+750|Ah, d'accord, d'accord…
+751|Mais… merci pour tout. || Cet été a été plutôt agréable…
+752|L'année prochaine…
+753|Hm ?
+754|Tu viens, l'année prochaine aussi… ?
+755|Oui, bien sûr. || Il y a sûrement des loups par ici…
+756|Tu viens pour voir les loups ?
+757|Évidemment.
+758|Ah là là, cette année j'ai apporté plus de bagages que d'habitude, c'est pénible à ranger…
+759|Moi, je ne t'aiderai pas.

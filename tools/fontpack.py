@@ -70,9 +70,10 @@ def pack(font_bytes,glyph_txt,page=1,words=None):
     for ch,i in cmap.items(): omap[ch]=i+1024
     return bytes(f.data),cmap,used,omap,wmap
 if __name__=='__main__':
-    S=sys.argv[1]
+    S=sys.argv[1]; lang=sys.argv[2] if len(sys.argv)>2 else 'en'
     import eboot_patch
-    data,cmap,used,omap,wmap=pack(open(S+'/font.bin','rb').read(),S+'/glyphs.txt',words=eboot_patch.WORDS)
-    open(S+'/font_en.bin','wb').write(data); json.dump({'plain':cmap,'outline':omap,'words':wmap},open(S+'/font_en_map.json','w'),ensure_ascii=False)
+    data,cmap,used,omap,wmap=pack(open(S+'/font.bin','rb').read(),S+'/glyphs.txt',words=eboot_patch.words_for(lang))
+    suf='' if lang=='en' else '_'+lang
+    open(S+'/font_en%s.bin'%suf,'wb').write(data); json.dump({'plain':cmap,'outline':omap,'words':wmap},open(S+'/font_en_map%s.json'%suf,'w'),ensure_ascii=False)
     print('glyphs',len(cmap),'row usage',{k:v for k,v in used.items() if v})
-    fontlib.Font(data).render(1,S+'/font1_en.png')
+    fontlib.Font(data).render(1,S+'/font1_en%s.png'%suf)

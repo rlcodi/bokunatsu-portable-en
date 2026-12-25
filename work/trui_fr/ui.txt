@@ -1,0 +1,230 @@
+# k|text   (\n = line break; lines starting with ~ are auto-wrapped to the block's original pixel width)
+## bnn-files/sub/jumbo.bin t2
+0|Trier par date (plus anciens d'abord)\nTrier par date (plus récents d'abord)\nTrier par type (scarabées d'abord)\nTrier par type (papillons d'abord)
+1|Les spécimens ont été re-triés.
+2|Parmi les scarabés attrapés (rhinocéros, lucanes...),\n　　　choisis trois préférés.\n　Tu pourras les emmener la prochaine partie.
+3|Créer un fichier Favoris\navec cette équipe ?\n　　　　　　Oui　　　Non
+4|Choisir d'autres préférés ?\n　　　　　Oui　　　Non
+5|　Favoris／BokuＰ０１　en cours de création.\nNe pas retirer la Memory Stick™.
+6|Un nouveau fichier Favoris a été créé.
+7|Aucune Memory Stick™ insérée.
+8|Impossible d'accéder à la Memory Stick™.
+9|Espace libre insuffisant sur la Memory Stick™.
+10|Aucune sauvegarde de ce jeu trouvée.
+11|Aucun fichier de partie terminée trouvé.
+12|Échec de la lecture des données.
+13|Échec de l'écriture des données.
+14|La Memory Stick™ a été retirée.
+15|Les données sont corrompues.
+16|La Memory Stick™ est protégée en écriture.
+17|Aucune donnée.
+18|Une erreur interne s'est produite.
+19|Le système est passé en veille,\nl'opération a été annulée.
+## bnn-files/sub/specimen2.bin t4
+128|\n\nVide
+129|Supprimer ?\n　　Oui\n　　Non
+130|   Le relâcher ?\n\n\nNon　　　 Oui
+131|Trier par date (plus anciens d'abord)\nTrier par date (plus récents d'abord)\nTrier par type (scarabées d'abord)\nTrier par type (papillons d'abord)
+132|Les spécimens ont été re-triés.
+133|Plus de place dans la cage à insectes.
+134|Plus de place dans la boîte Jumbo.
+## bnn-files/sub/sumo.dat p5
+0|Relâcher cet insecte ?\nOui\nNon
+## bnn-files/sub/sumo.dat p6
+0|Faible
+1|Fort
+2|Roi
+## bnn-files/sub/sumo.dat p10
+0|Pris
+1|V-D
+2|△ : Encourage ta bestiole
+3|Choix de la bestiole à envoyer.\n　-Patienter-
+4|　　　Chargement.　　　　\n-Patienter-
+## bnn-files/text/cage.bms
+0|Garder\nRelâcher
+1|La cage à insectes est pleine.　\nRenoncer à cet insecte\nLe mettre dans la boîte Jumbo
+2|La cage et la boîte Jumbo\nsont toutes deux pleines.　\n\nRelâche des insectes, ou fais-en\ndes spécimens,\npour libérer de la place.
+3|Le relâcher ?\nOui\nNon
+## bnn-files/title/memory.bin p5
+0|~Choisis trois scarabés préférés et crée un fichier pour les emmener la prochaine fois.
+1|~Voir le contenu d'un fichier Favoris sauvegardé.
+2|~Supprimer un fichier Favoris sauvegardé.
+3|~Envoyer ou recevoir un fichier Favoris par LAN sans fil.
+## bnn-gzx/01startup/startup.bin t7
+0|« ０００ fourmis\n　exterminées. »
+## bnn-gzx/sub/fishing_tackle.bin p4
+0|Matériel de pêche
+1|Prises de l'été
+2|~Utilise de l'appât le matin et le soir.
+3|~Si les touches sont dures à sentir, ajoute un flotteur.
+4|~Utilise une mouche à midi.
+5|~Mouche spéciale en pelage de Kenbo. Vise le gros !
+6|Omble
+7|Truite arc-en-ciel
+8|Yamame
+## bnn-gzx/sub/item.bin p6
+0|Carte de gym radio
+1|Crackers souvenirs
+2|Hache
+3|Pétards
+4|Eau sucrée
+5|Objet mystère
+6|Ana-ana-bobon
+7|Ruban de Shirabe
+8|Bouquet tournesols
+9|Fourrure de Kenbo
+10|Peau de serpent
+11|Fleur jaune
+12|Maïs
+13|Photo
+14|Oreille de baleine
+## bnn-gzx/sub/item.bin p7
+0|~Merci d'avoir gardé la maison le jour des ancêtres.
+1|~Dangereux. Les enfants ne touchent pas.
+2|~Ça va tuer les fourmis ! C'est méchant, non ?
+3|~Ma mixture spéciale. Ça attire les insectes !
+4|~Une forme étrange, trouvée près de la mer. Qui l'a perdue ?
+5|~Le trésor de qui ? Il était caché au fond d'une grotte.
+6|~Shirabe l'a perdu. Un joli petit ruban rouge.
+7|~Un cadeau de Shirabe. De beaux tournesols !
+8|~Désolé, Kenbo. Cet endroit aura froid cet hiver.
+9|~Le premier que je vois. Toujours en forme de serpent.
+10|~De jolies fleurs à presser. Ce sont des potentilles.
+11|~Bien rempli de grains brillants.
+12|~Des décennies à la dérive. Perdu par une baleine.
+## bnn-gzx/sub/item.bin p8
+0|~Un éclair soudain dans les bois... Quelle surprise !
+1|~Elle ne me fera plus peur. Stupide machine. Nyaaah !
+2|~Je croyais avoir pris une pose plus classe que ça...
+3|Nez de cochon !
+4|~Le timing était parfait. Souriez !
+5|~Shirabe et moi ensemble. Photo de Tante.
+6|~Je faisais voler mon cerf-volant quand Tante l'a pris.
+7|~Souriez, devant les tournesols.
+8|~Trouvé enfin : Monsieur Loup ! Mais y a un hic ?
+9|~Au revoir, tout le monde. Je rentre en ville.
+10|~Ipomée, jour 1. Une fleur rose a éclos.
+11|~Ipomée, jour 2. Elle boit le soleil, toute heureuse.
+12|~Ipomée, jour 3. Violet, le grand et le petit frère.
+13|~Ipomée, jour 4. Toujours en pleine floraison.
+14|~Ipomée, jour 5. Laquelle est la plus jolie ?
+15|~Ipomée, jour 6. Elles chantent toutes une chanson.
+16|~Ipomée, jour 7. Grands parapluies ouverts vers le ciel.
+17|~Ipomée, jour 8. Elles se murmurent des secrets !
+18|~Ipomée, jour 9. Refleurissez l'an prochain !
+## bnn-gzx/sub/kite_select.bin p4
+0|Volant carré
+1|Volant Nina
+2|Volant cigale
+3|Volant oiseau
+4|Volant carpe
+5|Volant avion
+6|Train volants
+7|Portrait volant
+## bnn-gzx/system/saveload_favorite.bin t3
+0|Aucune Memory Stick™ insérée.
+1|Impossible d'accéder à la Memory Stick™.
+2|Espace libre insuffisant sur la Memory Stick™.\nLa sauvegarde nécessite au moins\n352 Ko d'espace libre.
+3|Aucune sauvegarde de ce jeu trouvée.
+4|Aucun fichier Favoris trouvé.
+5|Échec de la lecture des données.
+6|Échec de l'écriture des données.
+7|La Memory Stick™ a été retirée.
+8|Les données sont corrompues.
+9|La Memory Stick™ est protégée en écriture.
+10|Aucune donnée.
+11|Une erreur interne s'est produite.
+12|Le système est passé en veille,\nl'opération a été annulée.
+13|Échec de la sauvegarde.
+14|Échec du chargement.
+15|Échec de la suppression.
+16|Échec de la vérification.
+17|Oui
+18|Non
+19|Ranger les données de jeu ?
+20|[Ne pas retirer la Memory Stick™]
+21|Vérification de la Memory Stick™...\n
+22|Choisir le fichier Favoris\nà consulter.
+23|Lecture du fichier Favoris...\n
+24|Fichier Favoris chargé.
+25|Choisir le fichier Favoris\nà supprimer.
+26|Favoris／　　　　　　　\nSupprimer ce fichier ?
+27|Favoris／　　　　　　　\nSuppression...\n
+28|Favoris／　　　　　　　\nSupprimé.
+29|Emmener des Favoris\npour ces vacances d'été ?
+30|Choisir le fichier Favoris\nà emmener.
+31|Les emmener ?
+32|Choisir le fichier Favoris à envoyer.\nL'envoi ne supprime pas\nle fichier Favoris.
+33|Enregistrer le fichier Favoris reçu\nsur la Memory Stick™ ?\nCela utilise au moins 352 Ko.
+34|Enregistrement du fichier Favoris...\n
+35|Fichier Favoris enregistré.
+36|Sauvegarder dans quel fichier ?\nCela utilise au moins 352 Ko.
+37|Ce fichier convient ?
+38|Écraser ce fichier ?
+39|Favoris／　　　　　　　　en création.\n
+40|Un nouveau fichier Favoris a été créé.
+41|０１)Favoris／
+43|Nouveau fichier
+44|Fichier corrompu
+45|Commencer le jeu\nainsi ?
+46|Recherche d'un destinataire\ndu fichier Favoris.\nPatienter.\nAppuyer sur × pour annuler.
+47|Envoi du fichier Favoris...
+48|Fichier Favoris envoyé.
+49|Recherche d'un expéditeur\nd'un fichier Favoris.\nPatienter.
+50|Attente de la réponse de l'expéditeur.\nPatienter.\nAppuyer sur × pour annuler.
+51|Réception du fichier Favoris...
+52|Fichier Favoris reçu.
+53|Continuer la sauvegarde des Favoris ?
+54|Continuer le chargement des Favoris ?
+55|Continuer la suppression des Favoris ?
+## bnn-gzx/system/saveload_normal.bin t3
+0|Aucune Memory Stick™ insérée.
+1|Impossible d'accéder à la Memory Stick™.
+2|Espace libre insuffisant sur la Memory Stick™.\nLa sauvegarde nécessite au moins\n352 Ko d'espace libre.
+3|Aucune sauvegarde de ce jeu trouvée.
+4|Aucun fichier de partie terminée trouvé.
+5|Échec de la lecture des données.
+6|Échec de l'écriture des données.
+7|La Memory Stick™ a été retirée.
+8|Les données sont corrompues.
+9|La Memory Stick™ est protégée en écriture.
+10|Aucune donnée.
+11|Une erreur interne s'est produite.
+12|Le système est passé en veille,\nl'opération a été annulée.
+13|Échec de la sauvegarde.
+14|Échec du chargement.
+15|Échec de la suppression.
+16|Échec de la vérification.
+17|Oui
+18|Non
+19|Ranger les données de jeu ?
+20|[Ne pas retirer la Memory Stick™]
+21|Enregistrer tout jusqu'à aujourd'hui\nsur la Memory Stick™ ?\nCela utilise au moins 352 Ko.
+22|Vérification de la Memory Stick™...\n
+23|Sauvegarder dans quel fichier ?
+24|Ce fichier convient ?
+25|Écraser ce fichier ?
+26|Écriture des données...\n
+27|Sauvegarde terminée.
+28|Continuer à jouer ?
+29|Charger quel fichier ?
+30|Lecture des données...\n
+31|Chargement terminé.
+32|Nouveau fichier
+33|Journal : ８/０
+34|Journal : ８/００
+37|　？)Fichier corrompu
+38|Continuer le chargement des fichiers ?
+39|Choisir [Souvenirs d'été] sur l'écran-titre\net enregistrer les bestioles sumo aimées\ncette fois dans un fichier Favoris, et tu pourras\nles emmener la prochaine fois.
+## bnn-gzx/01startup/startup.bin t9/p3!
+0|Croix directionnelle\nHaut : inutilisé\nGauche/Droite : tourner\nBas : se retourner\nR : sortir l'épuisette\nL : regarder dans la cage\n○ : parler / coup de filet\n　  examiner / utiliser\n　  passer la voix\n× : courir / réécouter la voix\n□ : ouvrir le menu du bureau\n↓\n‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥\nDans le menu du bureau, choisir : épuisette / kit\ninsectes / réglages / objets / pêche / volant\n　　　　　　　　　　　　　　　　　　　　　　
+## bnn-gzx/title/config.bin p2!
+0|Affichage des messages\nMarque de nouvel insecte\n
+## bnn-files/title/memory.bin p2!
+0|Journal illustré\nSpécimens + cage à insectes\nCerfs-volants\nObjets\nFin\nFavoris\n
+## bnn-files/title/memory.bin p3!
+0|Choisir les Favoris\nVoir les Favoris\nSupprimer les Favoris\nLAN sans fil\n
+## bnn-files/title/memory.bin p6!
+0|Envoyer les Favoris\nRecevoir les Favoris\n
+## bnn-files/text/DIARY.BMS !
+0|Écris ton journal et va te coucher ?\nOui\nNon\n

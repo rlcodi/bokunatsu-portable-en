@@ -93,9 +93,23 @@ Videos and other image assets are still untranslated.
 file and the Japanese next to the English. To fix a line, edit its id in `work/tr/<file>.txt` and send a PR or
 an issue.
 
+Check a change without the game files: `python3 tools/textcheck.py` lays out every line with the build's own wrapping and
+reports missing glyphs, overflowing pages and wrong choice counts.
+
+## French version (in progress)
+
+[docs/translation-table-fr.tsv](docs/translation-table-fr.tsv) is a French translation of the story, contributed by
+Pierrot117 and made from the Japanese (AI-assisted, like the English). It covers the 2,288 story messages; menus, item
+text and pictures stay English for now. It gets a second review before it ships as `bnn-portable-fr.xdelta`.
+
+- French corrections: edit `docs/translation-table-fr.tsv`, then run `python3 tools/tsv2tr.py docs/translation-table-fr.tsv work/tr_fr`
+  and `python3 tools/textcheck.py fr`.
+- Build: `BNN_LANG=fr python3 tools/build_patch.py ...` (same arguments as the English build) uses `work/tr_fr/` for the story.
+
 ## Credits
 
 - Translation, review and tooling: AI-assisted (see *AI assistance and approach*).
+- French story translation: Pierrot117 (AI-assisted, from the Japanese).
 - Fonts: M PLUS Rounded 1c, © 2016 The Rounded M+ Project Authors, SIL OFL 1.1. Patrick Hand,
   © 2010-2012 Patrick Wagesreiter, SIL OFL 1.1. Both under [licenses/](licenses/).
 - Code and translation text: MIT ([LICENSE](LICENSE)). That covers the tools, scripts and translation text in this repo; the game itself, its art, music and original text belong to their owners and are not included.

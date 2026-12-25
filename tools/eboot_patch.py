@@ -1,6 +1,8 @@
 """Patch BOOT.BIN (plain ELF, base 0x08804000) for horizontal dialogue."""
 import struct,os, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trstr
+from trstr import tr
 BASE=0x08804000
 def off(a): return a-BASE+0x80
 R={'zero':0,'v0':2,'a0':4,'s2':18,'s4':20,'s5':21}
@@ -13,9 +15,16 @@ def b(pc,target): return 0x10000000|(((target-pc-4)>>2)&0xffff)
 def j_link(target): return 0x08000000|(((target-BASE)>>2)&0x3ffffff)   # relocated by loader
 # words drawn as 16-px glyph slices (word, cells) -- packed into font row 31 by fontpack.py
 WORDS=[('Caught',3),('Crash!',3),('Unlucky!',3),('Lucky!',3),('Luckier!',3),('Jackpot!',3),('Char',2),('Rainbow Trout',5),('Yamame',3),('No specimens yet',8,30,'center')]
-def strings(e,fm):
+# word slices for other languages: same slot shapes, canonical keys stay the EN words
+WORDS_FR=[('Pris',3),('Crash!',3),('Poisse !',3),('Veine !',3),('Veinard !',3),('Jackpot!',3),('Omble',2),('Truite',5),('Yamame',3),('Aucun spécimen',8,30,'center')]
+def words_for(lang): return WORDS if lang=='en' else WORDS_FR
+def word_map(fm,lang):
+    """canonical EN word -> glyph cell codes of the build language's word"""
+    Wd=fm['words']; ws=words_for(lang)
+    return {WORDS[i][0]:Wd[ws[i][0]] for i in range(len(WORDS))}
+def strings(e,fm,lang='en'):
     """fixed-size glyph strings in the data segment (file offsets). fm = font_en_map.json"""
-    P=fm['plain']; Wd=fm['words']
+    P=fm['plain']; Wd=word_map(fm,lang)
     def put16(o,ws,expect):
         assert struct.unpack_from('<H',e,o)[0]==expect,(hex(o),hex(struct.unpack_from('<H',e,o)[0]))
         struct.pack_into('<%dH'%len(ws),e,o,*ws)
@@ -34,19 +43,19 @@ def strings(e,fm):
     put16(0x11ab68,[P[chr(0xE010)],P[chr(0xE004)]]+Wd['No specimens yet']+[0],0x00af)   # empty specimen view (zero-terminated, 12-word slot)
     put16(0x11abc6,[P['/']],0x01b8); put16(0x11abcc,[P['/']],0x01b8)   # month mark -> slash
     put16(0x11abd0,[P[chr(0xE003)]],0x0157)                      # day mark -> thin blank
-    put16(0x11abe4,[P['W']],0x026a); put16(0x11abf0,[P['L']],0x04b9)   # wins / losses
+    put16(0x11abe4,[P[tr('W')]],0x026a); put16(0x11abf0,[P[tr('L')]],0x04b9)   # wins / losses
     for o,wd,ex in ((0x115ef4,'Unlucky!',0x013a),(0x115efc,'Lucky!',0x018b),(0x115f04,'Luckier!',0x0167),(0x115f0c,'Jackpot!',0x013a)):
         put16(o,Wd[wd]+[0x8000],ex)                              # fortune results
     put16(0x108fa4,Wd['Crash!']+[0x8000],0x0598)                 # kite crash
     put16(0x11b110,Wd['Char']+[0x8001]+Wd['Rainbow Trout']+[0x8001]+Wd['Yamame']+[0x8000],0x00c6)   # fish names
-def bedtime(e,fm):
+def bedtime(e,fm,lang='en'):
     """diary 'write and go to bed?' prompt (0x08861060): three vertical labels in a tall box -> one horizontal box.
     Each answer stays on the side its key selects (left = No, right = Yes)."""
     P=fm['plain']
     def put32(a,v,expect):
         assert struct.unpack_from('<I',e,off(a))[0]==expect,(hex(a),hex(struct.unpack_from('<I',e,off(a))[0]))
         struct.pack_into('<I',e,off(a),v)
-    q='Write your diary and go to bed?'; wq=sum(((P[c]>>5)&31)-15 for c in q); xq=240-wq//2
+    q=tr('Write your diary and go to bed?'); wq=sum(((P[c]>>5)&31)-15 for c in q); xq=240-wq//2
     yq,ya,xno,xyes=50,100,176,268
     put32(0x08861084,0x24040078,0x240400A0); put32(0x08861088,0x24050026,0x2405002D)      # box 120,38 .. 360,128
     put32(0x0886108c,0x24060168,0x24060135); put32(0x08861090,0x24070080,0x240700F7)
@@ -113,8 +122,9 @@ def kite_menu(e,jal_new):
     put32(0x0881c538,jal_new('win_edge')&0x03ffffff|0x08000000,0x08000000|((0x0881c3c8-BASE)>>2))
     put32(0x08827808,jal_new('kite_h')&0x03ffffff|0x08000000,0x08000000|((0x088277e8-BASE)>>2))   # j 0x088277e8 -> j cave (relocation slot kept)
 
-def patch(elf,x0=16,y0=200,adv=None,lineh=None,fontmap=None):
+def patch(elf,x0=16,y0=200,adv=None,lineh=None,fontmap=None,S=None,lang='en'):
     e=bytearray(elf)
+    if S: trstr.load(S,lang)
     def put(a,v,expect=None):
         if expect is not None: assert struct.unpack_from('<I',e,off(a))[0]==expect,(hex(a),hex(struct.unpack_from('<I',e,off(a))[0]))
         struct.pack_into('<I',e,off(a),v)
@@ -152,7 +162,7 @@ def patch(elf,x0=16,y0=200,adv=None,lineh=None,fontmap=None):
     sdata=b''
     if pl:
         ws=[]
-        for s_ in ('Stop flying','Change kite'): ws+=[pl[c] for c in s_]+[0x8001]
+        for s_ in (tr('Stop flying'),tr('Change kite')): ws+=[pl[c] for c in s_]+[0x8001]
         sdata=struct.pack('<%dH'%len(ws),*ws)
     soff=(len(blob)+3)&~3
     L1=va+lab['kite_l1']; R=rel(0x08848e44)
@@ -176,7 +186,7 @@ def patch(elf,x0=16,y0=200,adv=None,lineh=None,fontmap=None):
     old_jal=0x0c000000|((0x0881cac0-BASE)>>2)
     for a in (0x088435e0,0x0884d3c4,0x0884382c): put(a,jal_new('pxlen'),old_jal)
     put(0x0881b53c,jal_new('wrap3'),0x0c000000|((0x088388c4-BASE)>>2))   # label routine 0x0881b350: last glyph blit
-    if fontmap: strings(e,fontmap); bedtime(e,fontmap)
+    if fontmap: strings(e,fontmap,lang); bedtime(e,fontmap,lang)
     if fontmap: kite_menu(e,jal_new)
     if os.environ.get('BNN_AUDIT'):
         for a in (0x881b0a8,0x881b218,0x881b25c,0x881b4f8,0x8838d10,0x8838e80,0x883901c,0x883b350,0x8842030,0x8854ad8,0x887d844):

@@ -1,0 +1,129 @@
+0|Machaon asiatique|On en voit partout au Japon. J'en vois même dans ma ville. On dit qu'ils n'aiment pas trop le froid.
+1|Machaon jaune|Sa chenille est bizarre. Elle adore les carottes et le persil, précisément ce que je déteste.
+2|Queue-d'aronde noire|Battant lentement des ailes noir jais, elle s'envole sous le soleil. Eh, t'as pas chaud ?
+3|Red Helen|Il s'appelle Red Helen, mais il est noir. Et c'est qui, Helen, au fait ? Pas rouge. Pas Helen.
+4|Grand porte-queue|Histoire d'anniversaire : les nés en été grandissent plus que les nés au printemps. Bizarre, non, Porte-queue ?
+5|Queue-d'aronde corbeau|De si jolies ailes bleu-vert, et on l'appelle corbeau ? Pauvre bête ! Regarde de près. Très coquet, lui.
+6|Corbeau montagnard|Il vit près des rivières, en montagne. Tu peux en croiser un pendant que tu pêches.
+7|Queue-d'aronde musquée|C'est un garçon, mais plus élégant que les filles, et il met du parfum. Moi aussi je vais faire des efforts !... Pour quoi ?
+8|Bluebottle|À sa naissance, ses rayures sont jaune-vert. Puis, sous tes yeux, elles deviennent bleues... Le grand relooking du soleil !
+9|Queue-d'aronde mikado|On dit qu'il vit aussi en Inde et à Sri Lanka. J'aimerais y aller... mais c'est où, ça ?
+10|Apollon glacé|Un papillon aux ailes blanches translucides et jolies. Un peu comme la robe d'une grande sœur à son mariage.
+11|Colias ♂|Regarde bien, le liseré rose est plutôt mignon. Il est tout comme une fille !
+12|Colias ♀|Un motif plus discret que celui du garçon ? On dirait qu'ils ont échangé leurs vêtements.
+13|Eurema des champs|On le voit souvent dans les champs. On dit que le clou qui dépasse se fait taper sur la tête. Peut-être que c'est lui.
+14|Piéride des bois|Des ailes plus fines que les autres papillons. Il dérive avec grâce, flottant dans les airs.
+15|Piéride du chou|Sa chenille adore le chou ! Elle mange et elle mange, et on la trouve presque partout.
+16|Piéride veinée de noir|Des ailes blanches aux nervures noires. Il mâchouille les pommiers et les cerisiers. Joli, mais peut-être un méchant.
+17|Eurema sans tache|Le bout de ses jolies ailes jaunes a une petite tache brune. Plutôt stylé.
+18|Petit citron|Ses ailes sont pointues comme des feuilles. Quand il se réveille de son sommeil d'hiver, elles sont en lambeaux.
+19|Piéride aux veines grises|Il adore l'ombre humide. En ville, on en voit parfois plus que des piérides du chou, dit-on.
+20|Colias des landes|Il vit en secret, très très haut dans les montagnes. Son liseré rose est très stylé.
+21|Aurore|Un papillon aux ailes dentelées et au goût discret. Le voilà parti sous le ciel clair et lumineux.
+22|Brun des bambous|Comme les pandas de Chine, on le voit surtout dans les bambouseraies. Mais ce papillon ne vit qu'au Japon.
+23|Brun aux yeux|Des rangées et des rangées d'ocelles sur ses ailes. Ça embrouille. On dit qu'il adore la sève du chêne denté.
+24|Labyrinthe japonais|Un papillon qui ne boit presque pas de nectar. Étrange ! Un original qui se réveille le soir.
+25|Argus japonais|Un papillon alpin, là-haut, très haut. Si tu en repères un en grimpant, tu as un peu de chance.
+26|Moiré d'Arran|Il vit sur les montagnes froides où il neige en hiver. Il adore voler au-dessus des prés sans arbres.
+27|Dryade|En japonais, c'est le papillon œil-de-serpent. Ça n'a pas l'air effrayant. Mais regarde de près... si, des yeux effrayants.
+28|Brun des buissons|Il préfère les jours nuageux aux jours ensoleillés. Moi non plus, je supporte pas trop la chaleur.
+29|Grand nacré|Il grandit au printemps et dort tout l'été. Exactement comme mon oncle.
+30|Nacré indien|Il adore le nectar doux et savoureux des violettes ! Moi aussi je veux lécher un peu. Allez, partage.
+31|Nacré dame noire ♂|C'est un garçon, mais c'est un Nacré dame noire. Pour beau qu'il devienne, il peut pas changer son nom.
+32|Nacré dame noire ♀|Un nacré sans taches de léopard, et en plus une dame Noire. Mon mal de tête a un mal de tête.
+33|Robert-le-diable|Il reste immobile toute la journée, puis s'active le soir. Il aime veiller tard.
+34|Morio|Il vit dans les bois et passe tranquillement en flottant. Il préfère la sève des arbres au nectar des fleurs.
+35|Belle-dame|On l'appelle une Dame, pourtant il y a des garçons aussi. En automne, ils voyagent tous vers le sud. Ils supportent pas le froid.
+36|Gamma asiatique|Les garçons et les filles ont les mêmes ailes. Ils se trompent jamais, eux ?... De quoi, au fait ?
+37|Tortue rare|Il adore la sève des arbres. Je me demande s'il connaît les scarabées rhinocéros et les lucanes. Veinard.
+38|Faux gamma|Il aime les endroits pleins de cailloux. Il se fait remarquer comme ça. C'est bon comme ça ? Je me demande.
+39|Gamma|Des ailes aux bords bosselés et déchiquetés. Aucun autre papillon les a, point. Enfin... gamma.
+40|Amiral bleu|Ses magnifiques ailes azur ont la couleur du ciel nocturne au-dessus de la vallée de mon oncle.
+41|Paon-du-jour|Quatre yeux sur ses ailes plus ses deux vrais yeux, ça fait six. Je suis tout mêlé, moi.
+42|Grand pourpre|Grand, coloré et beau de partout. Le roi des papillons du Japon.
+43|Petit mars changeant|Ses ailes mystérieuses changent de couleur selon l'angle. Il adore les saules.
+44|Constable|En japonais, son nom vient d'ailes comme de l'encre qui tourbillonne sur l'eau. Parfois sur les chênes dentés.
+45|Grand planeur|Il adore les pêchers et les pruniers. Pareil que moi. Un gros mangeur, hein ?
+46|Planeur commun|Il voltige légèrement dans les rais de soleil des bois. On dirait qu'il danse dans la lumière.
+47|Sylvain azuré|Petit, son dos ressemble à des piquants de cactus. Adulte, il a une ligne droite sur les ailes.
+48|Grand sylvain|Il vit en haut des montagnes où c'est frais, et il aime se dorer au soleil.
+49|Circé japonais|Il aime les micocouliers. Avec ses jolies ailes bicolores, il vient près du village.
+50|Carte géographique|Son nom japonais veut dire huit à l'envers. Mais mon papa dit que l'opposé de 8 c'est moins 8.
+51|Libythée|La bosse sur sa tête ressemble à un nez de gobelin, et son déguisement en feuille morte, c'est le manteau magique du gobelin !
+52|Tigre marbré|Quand vient la saison, il migre comme un oiseau. Un peu un original.
+53|Rayon coudé|Il tourne et tourne dans le ciel, puis se repose un moment par terre. Prochaine étape, où ?
+54|Ligne argentée|Bébé, il est élevé dans une fourmilière. Paresseux. Incroyable mais vrai, il mange de la viande.
+55|Thécla dos noir|Le soir, il est plein d'énergie ! Il continue à voler après la nuit. On va pas le gronder pour jouer si tard ?
+56|Thécla orientale|Des ailes scintillantes, comme de la poudre verte sur du noir. On dit qu'il se lève très tôt.
+57|Thécla émeraude ♂|Un drôle de nom pour un garçon. Pour un garçon... Émeraude, ça sonne fille.
+58|Thécla émeraude ♀|Avec un nom comme Émeraude, on attend des étincelles, mais elle est un peu banale. Émeraude-la-banale.
+59|Thécla de Kirishima|Il vole au-dessus des cimes par vagues. Ses ailes scintillent au soleil. Si joli.
+60|Azuré argenté|Il vole lentement et tranquille au-dessus des prés et des berges. Ultramarin au liseré blanc. Stylé.
+61|Pierrot des bois|Ses ailes ont un drôle de motif, comme les pierres de go que Grand-père adore. Meilleur ami des pucerons.
+62|Thécla du prunier|Comme son nom l'indique, il adore les prunes ! Le soir, il flotte là-haut dans les cimes.
+63|Azuré sombre|Les pucerons lui donnent du miellat et les fourmis noires le nourrissent. Ce papillon sait se débrouiller dans la vie.
+64|Azuré de Sylvia|Avant qu'on s'en rende compte, il n'en restait presque plus. Son nom est facile à retenir. Le trouver, non.
+65|Flash japonais|Il dîne de toutes sortes de fleurs. Un vrai gros mangeur. Faut pas faire les difficiles, vous non plus, tout le monde !
+66|Thécla bleu ciel|Matin et soir, il vole dans les bois. Comme un livreur de journaux. Un papillon très sérieux.
+67|Thécla orange|Un paresseux qui bouge pas avant le soir. Il veille tard, peut-être ?
+68|Cuivré commun|Les garçons ont chacun leur territoire. Si petit, et si bagarreur. Exactement comme quelqu'un que je connais.
+69|Azuré de Loomis|Il disparaît à cause des pesticides ? Bientôt parti, parti ? Je laisserai jamais faire !
+70|Thécla verte|Il a cent sortes de cousins dans le monde entier, dit-on. Lui, c'est l'un d'eux.
+71|Thécla ultramarine|Actif tôt le matin et le soir. Beaucoup vivent dans le nord du Japon. Il sirote le nectar sur les châtaigniers.
+72|Azuré d'Asama|Un joli papillon qu'on rencontre presque jamais. Il y en a pas beaucoup, alors attrapez-en pas trop.
+73|Azuré pâle|Connu pour les taches de léopard sur ses ailes. Beaucoup vivent sur les îles du sud. Il a grandi avec de l'oseille des bois.
+74|Azuré porte-queue|Des ailes couleur d'hirondelle avec des queues d'hirondelle. Mais lui, il migre pas.
+75|Hespérie poinçon|Jolies ailes, gros ventre et grands yeux. J'adore son reflet métallique !
+76|Hespérie jaune tachetée|Un papillon aux ailes jaune vif. Ses chenilles aiment les graminées.
+77|Hespérie princesse|Une cousine de l'Hespérie jaune tachetée. On l'appelle princesse, mais il y a des garçons aussi. Ça embrouille.
+78|Hespérie daimyo|Daimyo, un seigneur ? Ça sonne prétentieux. Mais on dit qu'on dirait quelqu'un qui salue un seigneur.
+79|Hespérie argentée|La bande argentée qui brille sous ses ailes, c'est trop cool. Un papillon au goût discret.
+80|Lucane miyama ♂|Il adore la sève du hêtre et du chêne denté ! Sa tête s'évase en une drôle de forme.
+81|Lucane miyama ♀|Les filles travaillent dur aussi, à pondre des œufs pour qu'on attrape plein de lucanes l'an prochain. Braves !
+82|Lucane géant ♂|Quand on dit lucane, c'est de lui qu'on parle ! Grand et juste super fort ! Le Lucane Kiing !
+83|Lucane géant ♀|Pas de grandes cornes, mais pour la taille elle bat tous les garçons !
+84|Lucane plat|Connu pour la grande dent dentelée tout à la base de ses cornes ! Noir jais et brillant. Trop cool.
+85|Petit lucane|Un petit gars, comme son nom le dit. Mais des fois, l'un dépasse les cinq centimètres !
+86|Lucane scie ♂|Comme son nom le dit : une scie ! Connu pour ses cornes dentelées !
+87|Lucane scie ♀|Si petite soit-elle, elle a passé deux ou trois ans dans du bois pourri, à grandir d'œuf à adulte.
+88|Lucane à pattes rouges|Il adore la sève du saule. Il est posé sur une branche, et quand tu secoues l'arbre, le voilà par terre.
+89|Lucane démon|Il est petit et plutôt mignon, mais je suppose que ses cornes courtes font penser à un démon.
+90|Scarabée rhinocéros ♂|Une seule corne pour se battre, mais une puissance incroyable. Les lucanes peuvent pas rivaliser.
+91|Scarabée rhinocéros ♀|Les filles sont plus petites, et sans corne elles sont pas fortes. Vu de loin, un scarabée tout banal.
+92|Lucane rayé|Il a des rayures, mais pas de brillant. Pour être gentil : discret. Pour être méchant : banal. C'est ce lucane.
+93|Petit lucane géant|Cornes courtes et pas de brillant, mais je parie qu'il cache une puissance incroyable. Je parie. Je parie.
+94|Luciole de Heike|Oeuf, larve, adulte : elle brille toute sa vie. Ça brûle pas au toucher. Une mystérieuse lumière d'été.
+95|Demoiselle relique|On dit qu'elle existe depuis si longtemps qu'elle est devenue un fossile. Quel gars.
+96|Gomphe des montagnes|Il naît là où les grands fleuves ralentissent près de la mer. En été, il monte jusqu'au sommet de la montagne.
+97|Corduliegastre annelé|Le plus grand libellule du Japon. Il mange même des frelons. Effrayant. Ça fait mal si ça mord !
+98|Petit empereur|La mare, c'est son territoire. Plutôt culotté pour une libellule.
+99|Libellule queue blanche ♂|Son corps couleur paille se couvre de poudre blanche en grandissant, comme s'il était salé.
+100|Libellule queue blanche ♀|On dit que certaines filles deviennent poudreuses blanches comme les garçons. Je le savais pas.
+101|Sympétrum estival|Une fois adulte, il devient rouge vif de la tête à la queue. Une libellule rouge couleur de coucher de soleil.
+102|Sympétrum d'automne|Une libellule rouge avec seulement la queue rouge. Il monte à la montagne après sa naissance et redescend en automne.
+103|Sympétrum à sourcils|Regarde bien, cette libellule a vraiment des sourcils. Ça m'a surpris.
+104|Libellule pie|Sa queue noire a un trou à mi-chemin. Ouverte à la taille, dit-on. Elle aime les arbres ombragés au-dessus des mares.
+105|Libellule écaille de tortue|Couleur écaille de tortue, comme son nom. Mais une fois adulte, elle devient brun cacao.
+106|Libellule-papillon|C'est une libellule, alors pourquoi papillon ? Un drôle de nom pour une drôle de libellule. Et elle est toute petite.
+107|Demoiselle des rivières|Elle vit près des rivières en montagne. Orange, transparente, brune... ses ailes ont toutes sortes de couleurs.
+108|Demoiselle noire|La ligne bleue au bout de sa queue, c'est comme ça qu'on la reconnaît. Qui l'a mise là, et pourquoi ?
+109|Demoiselle dorée|Une jolie, jolie libellule jaune. Pas un jaune banal. Doré.
+110|Demoiselle graduée|Les points sur son ventre sont comme une règle. Elle mesure quoi, je me demande ?
+111|Demoiselle écarlate|Son long corps rouge vif ressemble à une branche de corail. Ça irait bien dans les cheveux d'une grande sœur.
+112|Criquet migrateur|Il saute très haut pour sa taille. Épatant. En essaim, il ravage les champs. Méchant.
+113|Sauterelle à longue tête|Elle fait kichi-kichi-kichi en volant. La marque de Monsieur Sauterelle, c'est sa longue tête pointue.
+114|Sauterelle à cliquetis|Dans les clairières herbeuses des bois, seuls les garçons font ce raffut de gacha-gacha.
+115|Sauterelle à tête conique|Elle aime les prés humides. La nuit, elle chante un long jeeee.
+116|Sauterelle cocher|Son cri sui-tcho ressemble à un cocher qui encourage son cheval. C'est comme ça qu'elle a eu son nom.
+117|Grillon des buissons|Il adore les poireaux et les concombres. Aux heures les plus chaudes, il chante gee-chon.
+118|Grillon d'Enma|Nommé d'après Enma, le roi effrayant des enfers. Mais son cool koro-koro-ree des automnes.
+119|Grillon des herbes|Le jour en été et la nuit en automne, il chante un doux fi-ri-ri-ri-ri.
+120|Grillon clochette|Autrefois on l'appelait le grillon du pin. Maintenant c'est le grillon clochette. Tu préfères quel nom ?
+121|Grillon des pins|Autrefois on l'appelait le grillon clochette. Maintenant c'est le grillon des pins. Tu préfères quel nom ?
+122|Cigale nii-nii|Elle aime les troncs de cerisier. Elle chante une sorte de cheee-eee rigolo.
+123|Grande cigale brune|Elle chante à tue-tête dans un raffut comme de l'huile qui bout. Deux fois plus chaud. C'est vraiment l'été, maintenant.
+124|Cigale d'Ezo|Elle aime les pins et les cèdres. Perchée tête en bas sur le tronc, elle grogne un geee grave.
+125|Cigale du soir|Elle aime les bois sombres et ombragés. Le soir, elle chante kana-kana-kana. Un son si solitaire.
+126|Cigale min-min|Meen-meen-meen-meen. Qu'elle chante ou pas, elle ne vit que deux semaines. Meen-meen-meen-meen. Si triste.
+127|Cigale tsuku-tsuku|Plein sortent à la fin août, alors on l'appelle la cigale qui annonce l'automne.
+128|Mante religieuse|

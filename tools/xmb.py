@@ -4,6 +4,8 @@ import os, sys, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pnglite as P
 from imgtext import R, BOLD, MED
+import trstr
+from trstr import tr
 
 TITLE = 'Boku no Natsuyasumi Portable'
 SUB = 'Dr. Bug and the Secret of Mt. Teppen!!'
@@ -42,7 +44,7 @@ def pic0(S, rr):
             lim = int(ref * fx) if (r or g or b or a > ref) else a
             if (r or g or b) or a > max(ref, 128) or a > int(ref * fx):
                 px[y][x] = (0, 0, 0, min(a, int(ref * fx)) if a else 0)
-    lines = rr.wrap(BLURB, BOLD, 9.5, 258)
+    lines = rr.wrap(tr(BLURB), BOLD, 9.5, 258)
     text(px, rr, '\n'.join(lines), BOLD, 9.5, 14, 12, 262, 80, (255, 255, 255), (20, 20, 20), 1.0, lg=1.5, valign='center', align='center')
     # subtitle pill: clear the yellow text with a per-column vertical gradient, then draw the English subtitle
     x0, x1, y0, y1 = 38, 263, 158, 172
@@ -51,7 +53,7 @@ def pic0(S, rr):
         for y in range(y0, y1 + 1):
             t = (y - (y0 - 1)) / (y1 + 1 - (y0 - 1))
             px[y][x] = tuple(int(round(a * (1 - t) + b * t)) for a, b in zip(top, bot))
-    text(px, rr, SUB, BOLD, 10.5, x0, y0 - 2, x1 - x0, y1 - y0 + 4, (237, 179, 7), (20, 10, 0), 0.8)
+    text(px, rr, tr(SUB), BOLD, 10.5, x0, y0 - 2, x1 - x0, y1 - y0 + 4, (237, 179, 7), (20, 10, 0), 0.8)
     for row in px:
         for x, q in enumerate(row):
             if q[3] == 0: row[x] = (0, 0, 0, 0)
@@ -87,7 +89,8 @@ def locate(iso):
             else: found[path + '/' + nm] = (elba, esz, rec)
     walk(root, rsz, ''); return found
 
-def render(S, iso):
+def render(S, iso, lang='en'):
+    trstr.load(S, lang)
     f = locate(iso); rr = R(S); os.makedirs(S + '/xmb', exist_ok=True)
     for n in ('ICON0.PNG', 'PIC0.PNG'):
         l, s, _ = f['/PSP_GAME/' + n]; open(S + '/xmb/' + n, 'wb').write(iso[l * 2048:l * 2048 + s])
