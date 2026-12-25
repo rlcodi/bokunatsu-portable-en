@@ -108,14 +108,17 @@ class Scene:
                                 idhdr=sec[base + ip:base + ip + 12] if ip else b''))
         return out
 
-    def retext(self, repl):
-        """repl: raw text bytes -> new raw text bytes. Appends new records to section 1 and repoints table slots."""
+    def retext(self, repl, hit=None):
+        """repl: raw text bytes -> new raw text bytes. Appends new records to section 1 and repoints table slots.
+        hit: optional collections.Counter; counts how often each raw key was replaced (build coverage check)."""
         sec = self.secs[1]
         n = 0
         for m in self.messages():
             new = repl.get(m['text'])
             if new is None:
                 continue
+            if hit is not None:
+                hit[m['text']] += 1
             while len(sec) % 4:
                 sec.append(0)
             pos = len(sec)
@@ -138,10 +141,12 @@ class Container:
         self.ent = []
         trailer = struct.unpack_from('<3I', data, 4)[2]
         self.trailer = data[trailer:]
+        self.name_rel = []      # name offsets relative to the trailer start (0x10 apart in most containers, not all)
         for i in range(n):
             o, s, t = struct.unpack_from('<3I', data, 4 + 12 * i)
             name = data[t:t + 64].split(b'\0')[0].decode('latin1')
             self.ent.append([name, bytes(data[o:o + s])])
+            self.name_rel.append(t - trailer)
 
     def get_scene(self, i):
         gz = self.ent[i][1]
@@ -175,7 +180,7 @@ class Container:
             pos += len(gz)
         tpos = pos
         for i, (o, gz) in enumerate(zip(offs, datas)):
-            struct.pack_into('<3I', out, 4 + 12 * i, o, len(gz), tpos + 0x10 * i)
+            struct.pack_into('<3I', out, 4 + 12 * i, o, len(gz), tpos + self.name_rel[i])
         return bytes(out) + b''.join(datas) + self.trailer
 
 
