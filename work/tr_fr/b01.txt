@@ -1,7 +1,7 @@
 240|Regarde, tout en haut du panneau…
 241|C'est quoi, ça !
 242|Une chrysalide… sans doute de papillon || mais pour une raison quelconque, elle est bien plus grosse que la normale.
-243|Elle va sûrement éclore demain ou après-demain, quelque chose comme ça.
+243|Elle va sûrement émerger demain ou après-demain, quelque chose comme ça.
 244|Ah bon.
 245|Alors, à partir de demain, || tu viendrais la voir de temps en temps, toi aussi ?
 246|Oui, d'accord ! || Pas question !
@@ -11,13 +11,13 @@
 250|Écoute, viens voir de temps en temps à partir de demain.
 251|Aujourd'hui, je fais le guet pour que le voleur de pastèques ne vienne pas.
 252|Ah, c'est justement par une chaleur pareille qu'on a envie de pastèque fraîche.
-253|« Le voleur de pastèques était un gamin du coin, visiblement costaud. || Et mon vieux défaut s'est mis à agir. »
+253|« Le voleur de pastèques était un gamin du coin, visiblement costaud. || Et ma vieille manie s'est réveillée. »
 254|Hic !
 255|Il y a quelqu'un ?
 256|« C'est fini ! Au moment où je l'ai pensé… »
 257|Tss ! Un chien sauvage est descendu de la montagne ou quoi…
 258|« Ce hurlement, venu de quelque part au fond des montagnes lointaines, || sonnait, solitaire et triste, en complet décalage avec le vacarme de l'été au village de montagne… »
-259|Tu es lent ! || Faire attendre une dame, tu es vraiment nul.
+259|T'es en retard ! || Faire attendre une dame, tu es vraiment nul.
 260|Pardon…
 261|Bon, comme Shirabe est une gentille fille, exceptionnellement je te pardonne.
 262|Cette fleur, tu sais…
@@ -41,7 +41,7 @@
 280|Hisse ! Waah !
 281|À demain.
 282|« Là devait être l'endroit où traînent d'habitude les garnements du coin… || ce qu'on appelle une cachette secrète. »
-283|Bref, c'est un yamame énorme comme un fantôme, paraît-il…
+283|Bref, c'est un yamame gigantissime, paraît-il…
 284|Pfff, c'est forcément un mensonge.
 285|Tu as rêvé, c'est sûrement ça !
 286|Il y a deux pains de cantine moisis.
@@ -56,7 +56,7 @@
 295|Oui, ici on peut en manger à volonté.
 296|C'est bon ?
 297|Moins que celles de papi d'Okuzawa, mais || bof, ça va. Tu en veux ? Si tu veux, je t'en apporte.
-298|Alors, je veux bien un de ces jours.
+298|Alors, j'en prendrai un.
 299|Ton nom ?
 300|…On m'appelle Boku. || Je ne suis ici que pour les vacances d'été, chez mon oncle, juste en dessous.
 301|Quoi ! Mince, c'est pas bon… || La maison de ton oncle, c'est celle qui fait de la poterie, non ?
@@ -93,11 +93,11 @@
 332|Lui, c'est Binoclard, il est super intelligent.
 333|Salut, Boku. Tu as de beaux yeux.
 334|…Hein ?
-335|Ce type est un peu bizarre, mais || si vous l'embêtez, vous aurez affaire à moi.
+335|Ce type est un peu bizarre, mais || si tu l'embêtes, tu auras affaire à moi.
 336|Je ne ferais jamais ça !
 337|Dis, les vacances d'été sont bientôt finies. || Boku, tu rentres chez toi quand ?
 338|Sans doute le 31.
-339|Hé hé, rentre vite boire le sein de ta maman.
+339|Hé hé, rentre vite boire le lait de ta maman.
 340|Ah oui, c'est vrai… || Il faudra bien rentrer un jour.
 341|Une fois rentré, ne te laisse pas marcher dessus par tes copains de là-bas.
 342|Ha ha, à la base, j'allais à l'école là-bas.
@@ -134,7 +134,7 @@
 373|Moi… non, rien.
 374|Quoi ? Qu'est-ce que c'est ?
 375|Rien, je te dis.
-376|Dis, petit Boku, avant de rentrer en ville, tu me ferais rencontrer Moe ?
+376|Dis, petit Boku, avant de rentrer en ville, tu me la ferais rencontrer ?
 377|Non.
 378|Le bébé chez toi, il est déjà né ?
 379|Alors demain, ce serait bien : || demain, d'après mon livre de divination, la position des étoiles est parfaite.
@@ -162,7 +162,7 @@
 401|Ça… || ce ne serait pas le commandant Armstrong d'Apollo ?
 402|Tu as combien d'albums de cartes Rider ?
 403|7 !
-404|Quoi ?! Pourquoi ?
+404|Quoi ? ! Pourquoi ?
 405|Chez moi… c'est papa qui les collectionnait.
 406|Hier, j'ai touché un serpent pour la première fois de ma vie.
 407|Hein ? Un se-serpent…
@@ -181,7 +181,7 @@
 420|Le vrai problème, c'est la tortue d'Afrique du Docteur Dolittle… || Elle a combien de dizaines de milliers d'années ?
 421|Petit Boku, qu'est-ce que tu aimes à la télé ?
 422|J'aime ceux qui ne deviennent pas grands quand ils se transforment.
-423|Hmm, ça te ressemble bien, petit Boku.
+423|Hmm, c'est tout toi, petit Boku.
 424|Les longues glaces dans un sachet en plastique, tu les appelles comment ? || Hein, ça n'a pas de nom…
 425|Dans le livre d'images de la petite lapine Miffy, || pourquoi la bouche est-elle en forme de croix ?
 426|Le fameux secret, tu ne l'as pas dit à ton oncle, hein ?
@@ -194,7 +194,7 @@
 433|Moi, en quatrième.
 434|Vous êtes tous plus grands que moi. Moi, je suis encore en deuxième année.
 435|Comme Shirabe ?
-436|Exactement, quel sale type ! Sale type ! || Parce que, pour elle, m'embêter, c'est une routine quotidienne ! || Une vraie peste ! Quelle peste !
+436|Exactement, quelle sale gamine ! Sale gamine ! || Parce que, pour elle, m'embêter, c'est une routine quotidienne ! || Une vraie peste ! Quelle peste !
 437|Tu habites où en ce moment ?
 438|Chez mon oncle… la maison juste en dessous d'ici.
 439|Hein ? C'est la maison des Sorano !
@@ -213,7 +213,7 @@
 452|Mais tu ne peux demander un Roi qu'un seul combat par jour. || Parce que, même l'insecte le plus gros et le plus fort, || si on enchaîne les combats à tout va, il finira forcément par perdre.
 453|Avant le combat, tape sur le dos de l'insecte sur le ring. || Il se met en colère et devient plus fort. || Mais si tu tapes trop, son endurance baisse trop, et c'est contre-productif.
 454|Si les insectes de la classe forte se mettent à perdre contre le tien, || on cherchera nous aussi plus sérieusement des insectes encore plus forts !
-455|Ha ha, les insectes, c'est incroyable ! || Dès que le combat est fini, l'endurance est comme pleine.
+455|Ha ha, les insectes, c'est incroyable ! || Dès que le combat est fini, ils retrievent toute leur endurance.
 456|Regarde-moi, tu comprends : chez les insectes aussi, naturellement, les gros sont plus forts.
 457|Mais c'est quand même le scarabée rhinocéros, le plus fort.
 458|Le sumo d'insectes, c'est comme le sumo des humains : plus tu gagnes, plus tu deviens fort !
@@ -221,7 +221,7 @@
 460|Chaque espèce a ses particularités : solidité, endurance qui baisse lentement… || Chez les humains, c'est comme la différence entre moi et Fat.
 461|En les faisant combattre contre toutes sortes d'adversaires, || on découvre la compatibilité de leurs techniques, et c'est intéressant.
 462|Même au sein d'une même espèce, mâles et femelles combattent différemment. || Hé hé, c'est un peu comme la différence entre garçons et filles chez les humains, et ça m'amuse.
-463|As-tu tapé sur le dos de l'insecte avant le combat ? || Si tu tapes plusieurs fois, sa façon de s'énerver change, et énervé, il sort plus facilement ses prises.
+463|Tu as tapé sur le dos de l'insecte avant le combat ? || Si tu tapes plusieurs fois, sa façon de s'énerver change, et énervé, il sort plus facilement ses prises.
 464|Tu connais le grand lucane ? || On n'en trouve presque jamais, mais il a une force à la hauteur.
 465|Allez ! Fin des jeux pour aujourd'hui. || Le dîner est prêt !
 466|Tiens… ?
@@ -233,16 +233,16 @@
 472|C'est secret ! || …Enfin, je te le dirai un jour. || Bon, avant de rentrer, je vais aller faire un tour…
 473|…Faire quoi ?
 474|Moi, vois-tu… par un ciel bleu comme celui-ci, || j'aime la fraîcheur du vent qui souffle parfois de l'ombre des arbres… || Dans le vent, il y a le parfum luxuriant de la forêt… || Si possible, j'aimerais vivre tranquillement, toujours dans le vert profond de cette forêt, || sans penser à rien. || Et, le temps de m'en rendre compte… me voilà devenue grand-mère, || …voilà qui serait bien.
-475|Dis, Boku, aide-moi à chercher des fleurs à presser. || Je suis nulle pour choisir, quoi que ce soit.
-476|Cette fleur jaune de trolle… || si tu en trouves une jolie, apporte-la-moi.
+475|Dis, Boku, aide-moi à chercher des fleurs pour faire des fleurs pressées. || Je suis nulle pour choisir, quoi que ce soit.
+476|Cette fleur de potentille jaune… || si tu en trouves une jolie, apporte-la-moi.
 477|Oui, d'accord, grande sœur.
 478|Tiens, grande sœur… qu'est-ce que tu fais ici ?
 479|Ah, c'est que… || je veux remercier la personne qui m'apprend la clarinette… || alors je cueillais des fleurs pour faire des fleurs pressées.
-480|Hmm, grande sœur, tu fais vraiment femme adulte.
-481|Hein ? Hihihi… Merci, Boku. || Mais cette fleur pressée-là est un peu spéciale.
+480|Hmm, grande sœur, tu es vraiment une grande personne.
+481|Hein ? Hihihi… Merci, Boku. || Mais faire des fleurs pressées, c'est un peu spécial.
 482|Quoi ! Pourquoi ?
 483|Ha ha ha, ça, c'est un se-cret. || …Mais il fait beau tout le temps, ces jours-ci.
-484|Une fleur de trolle jaune.
+484|Une fleur de potentille jaune.
 485|Oui, merci !
 486|Bien, Boku… voilà, le compte y est. || Merci de ton aide. || Et on a pu bavarder de plein de choses, aujourd'hui, c'était vraiment un plaisir.
 487|Oui, moi aussi j'ai bien aimé. || …Grande sœur ?

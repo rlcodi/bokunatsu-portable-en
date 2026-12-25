@@ -26,7 +26,7 @@
 525|Alors je n'en pose pas.
 526|Je te frappe.
 527|Arrête.
-528|Ce capteur détecte tout objet qui passe ici, || le flash éclate et le déclencheur se déclenche.
+528|Ce capteur détecte tout objet qui passe ici, || le flash éclate et l'obturateur se déclenche.
 529|Tu photographies quoi ?
 530|Le loup.
 531|Hein ?
@@ -62,7 +62,7 @@
 561|Tu devrais rentrer à la maison.
 562|Non ! J'ai quelque chose à faire ici. || D'ailleurs, tu n'as pas vu mon ruban près de la maison ? || Je l'ai perdu ce matin… je l'attache avec un élastique.
 563|…Tout le monde s'inquiète.
-564|Que tu es têtu… Débrouille-toi, tu es mon serviteur, non !
+564|Que tu es insistant… Fais quelque chose, tu es mon serviteur, non !
 565|Tu m'énerves, je te dis ! Grr !
 566|Toi-même, grr !
 567|Toi, tu sais…
@@ -91,7 +91,7 @@
 590|Mais moi aussi, j'adore les tournesols !
 591|Ah, vraiment… || Hé hé, je savais bien que oui.
 592|Un problème ? Tu as quelque chose à dire ?
-593|Aucun ! Alors, prochain rendez-vous sur la plage ! || Ah ! En chemin, la route se divise, || mais prends à droite tout droit vers le grand kunugi, ça mène à la plage. || À plus, bayoyon !
+593|Aucun ! Alors, prochain rendez-vous sur la plage ! || Ah ! En chemin, la route se divise, || mais prends à droite, tout droit vers le grand kunugi, ça mène à la plage. || À plus, bayoyon !
 594|Je retombe sur Boku ! || Bon, je te prends une photo ici !
 595|Allez, je prends la photo : ce que Tonton adore manger, c'est ?
 596|Alors, Tata va se promener un peu par ici avant de rentrer.
@@ -132,7 +132,7 @@
 631|« Ce livre est peut-être précieux pour quelqu'un… || Pensant cela, j'ai décidé de le rapporter. »
 632|Qu'est-ce que tu veux ?
 633|Grande sœur, tu m'as dit de venir à ta tente.
-634|Dans la tente, il y a plein de livres et de choses intéressantes, regarde librement.
+634|Dans la tente, il y a plein de livres et de choses intéressantes, regarde à ta guise.
 635|Mais ne regarde pas dans le sac à dos, || c'est la propriété d'une dame.
 636|Une dame, c'est qui ?
 637|Les livres dans la tente, ils racontent quoi ?
@@ -168,7 +168,7 @@
 667|Alors cette voix t'a sauvée ?
 668|Oui, c'est ce que j'ai fini par penser.
 669|C'est le cri de quoi ?
-670|Le loup du Japon… || la voix du loup du Japon, qui aurait dû disparaître depuis longtemps…
+670|Le loup du Japon… || la voix du loup du Japon, qui était censé être éteint depuis longtemps…
 671|Dis, il n'y avait pas de photo bizarre ?
 672|Le ciel est vaste…
 673|Il y a plein de choses intéressantes dans la tente, va voir…

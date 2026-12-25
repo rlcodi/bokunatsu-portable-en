@@ -18,9 +18,9 @@
 17|Hein ? Un voleur de pastèques ! || Franchement, il y en a qui n'ont aucune honte. || …Au fait, de quel oncle parles-tu ?
 18|Hmm, les jeunes filles sont très pointilleuses sur la propreté, || ce n'est pas toujours facile à comprendre. || …Au fait, ce Moe, c'est bien Moe Sorano, de notre collège ?
 19|Les endroits où les enfants se retrouvent… tu veux dire leur cachette secrète ?
-20|Quoi, quoi ? Voilà un sacré problème ! || Et si tu essayais de la piquer avec quelque chose de long ? || Hmm, une canne à pêche, par exemple…
+20|Quoi, quoi ? Voilà un sacré problème ! || Et si tu essayais de le piquer avec quelque chose de long ? || Hmm, une canne à pêche, par exemple…
 21|Alors il ne reste qu'à abattre un arbre des environs pour faire un pont. || Si seulement on avait une hache… || As-tu fouillé la remise, par exemple ?
-22|Tiens, toi aussi tu fais du sumo d'insectes ? || Pour gagner, juste avant le début du combat, pique ton insecte dans le dos sur le ring. || Insiste, pique-le plusieurs fois sans lâcher. || L'insecte s'excite et sort plus facilement ses prises. || C'est ma méthode infaillible, le « Ultra Pique-Pique » ! Un secret, hein !
+22|Tiens, toi aussi tu fais du sumo d'insectes ? || Pour gagner, juste avant le début du combat, pique ton insecte dans le dos sur le ring. || Insiste, pique-le plusieurs fois sans lâcher. || L'insecte s'excite et sort plus facilement ses prises. || C'est ma méthode infaillible, le « Ultra Pique-Pique » !
 23|Si tu étais élève de notre collège, || je te dirais : « Étudie jusque tard chaque soir ! N'oublie pas de réviser le premier trimestre ! » || Voilà ce que j'aimerais dire, mais… || tu es encore à l'école primaire, après tout…
 24|Le filet à insectes ne s'utilise pas dans la maison, || mais une fois dehors, tu peux l'équiper et t'en servir à tout moment. || Essaie donc !
 25|Voyons voir… || Oui, oui, il y en a justement beaucoup par ici, derrière. || Il y a un passage secret qui s'enfonce profondément dans la montagne.
@@ -32,17 +32,17 @@
 31|Au fait, ce n'est pas moi, le voleur de pastèques, hein !
 32|Elle travaille aussi dur que moi. || Même si ça ne se voit pas, on s'entend bien, elle et moi.
 33|À propos, sous l'autoroute, || des enfants apportent des affaires et y jouent comme ils veulent, || des parents s'en sont plaints. || Écoute bien : n'y va surtout pas !
-34|Mais c'est dangereux, || ne la pique avec la canne à pêche qu'une fois par jour. || Compris ?
+34|Mais c'est dangereux, || ne le pique avec la canne à pêche qu'une fois par jour. || Compris ?
 35|Mais la hache est dangereuse, et trop grande pour toi. || Ne l'utilise qu'une fois par jour. || Voilà, c'est la mise en garde de ton professeur.
 36|Le sumo d'insectes, ça me rappelle des souvenirs ! || J'adorais ça aussi.
-37|Si, la nuit venue, tu n'as plus rien à faire, || je te conseille d'écrire ton journal illustré et de te coucher tôt.
+37|Le soir venu, si tu n'as plus rien à faire, || je te conseille d'écrire ton journal illustré et de te coucher tôt.
 38|Écoute bien : || le filet à insectes, on l'équipe toujours dehors.
-39|Je te conseille de devenir très ami avec les enfants du quartier || et de leur demander de te montrer ce passage secret.
-40|Les jours où il ne s'est rien passé de grand, || ce sont ceux qui donnent les journaux illustrés les plus savoureux.
+39|Je te conseille de devenir l'ami des enfants du quartier || et de leur demander de te montrer ce passage secret.
+40|Les jours où il ne s'est rien passé de grand, || ce sont ceux qui donnent les journaux illustrés les plus pleins de saveur.
 41|Hmm, si seulement il y avait quelque part || un raccourci jusqu'au mont Teppen…
 42|C'est vraiment très amusant, tu sais.
 43|Mais si tu pries Jizō, || quand il t'arrive vraiment quelque chose de bien, tu remercieras Jizō. || Avoir ce sentiment dans la vie de tous les jours, || ce n'est pas rien, il me semble.
-44|Mais ma femme ne se réveille pas facilement. || J'en suis toujours embêté.
+44|Mais ma femme ne se lève jamais quand il faut. || J'en suis toujours embêté.
 45|Bonjour, ça fait longtemps !
 46|C'est vrai……
 47|À peine revenu ici, || on sent déjà l'automne. || Au fait, pendant mon absence, || as-tu rencontré le chercheur universitaire qui est venu ?
@@ -71,7 +71,7 @@
 70|Quoi ! C'est vrai ?
 71|Tu doutes ? || Alors pose-moi n'importe quelle question !
 72|Tiens ? Tata !
-73|Hihi… || Je vous attendais ici pour vous prendre en photo || tous les deux, en train de bien vous entendre.
+73|Hihi… || Je vous attendais ici pour vous prendre en photo || tous les deux, en train de rigoler ensemble.
 74|Ma maman était photographe à Tokyo autrefois… Impressionnant, non ?
 75|Photographe ?
 76|Mais j'étais assistante : je me suis mariée et suis venue ici avant de devenir professionnelle… || Allez, allez, mettez-vous côte à côte, vous deux.
@@ -117,7 +117,7 @@
 116|Poster une lettre à Sagi-no-Sato || Acheter du mirin chez Yamashita
 117|Ah, elle est allée poster une lettre…
 118|Ne me dis pas que…
-119|Ah, une course pour la maison, || ça lui ressemble bien.
+119|Ah, une course pour la maison, || c'est tout elle.
 120|Dis, tu ne me caches rien, au moins ?
 121|Dis, raconte-moi la ville où tu habites.
 122|Pourquoi ? || Eh bien, la vie en ville m'intéresse. || Par exemple, ton quartier est-il animé ? || Hmm, ta maison est à quel étage ?
@@ -137,7 +137,7 @@
 136|C'est quoi, ça ? || Dis, le pensionnaire, tu mangerais par hasard en te retenant par timidité ?
 137|Quelle chance, un enfant de la ville… || Quand je serai grande, j'habiterai à coup sûr dans une grande ville.
 138|Tes cheveux sont beaux. Tu utilises quel shampooing ? || Je peux toucher ?
-139|Vous êtes qui ?
+139|T'es qui ?
 140|Une amie de Moe, sa meilleure amie ! Aujourd'hui, c'est reconnaissance.
 141|Comme je suis sa meilleure amie, je suis venue en reconnaissance.
 142|Bon, alors quand Moe s'entraînera avec lui, || laisse-moi regarder aussi. || Bye-bye !
@@ -166,13 +166,13 @@
 165|Dis, Tata…
 166|Hm… Quoi ?
 167|Peut-être que Shirabe a disparu || parce que je rentre chez moi demain ?
-168|Oui, peut-être. Cette enfant a l'air d'avoir du caractère au premier abord… || mais au fond, elle est très gentille et sensible…
+168|Oui, peut-être. Cette enfant a l'air d'avoir du caractère au premier abord… || mais au fond, elle est très gentille et un peu naïve…
 169|Je vais essayer de la chercher de toutes mes forces.
 170|Bien, alors Boku, cherche du côté de la mer… || Mais ne va pas dans des endroits dangereux.
 171|Oui, je sais.
 172|Des houes, des bêches, de l'engrais… À quelle maison appartient cette remise ?
 173|Plein de petites tombes… on dirait des pièces d'échecs.
-174|Pas possible ! Pourquoi j'ai perdu ?!
+174|Pas possible ! Pourquoi j'ai perdu ? !
 175|C'est vrai qu'il ne faut pas tricher…
 176|Mais Gatchan, Boku est vraiment devenu fort !
 177|Ouais, c'est vrai…
@@ -194,7 +194,7 @@
 193|Allez Boku, courage !
 194|On s'occupe de ranger, nous. || Allez, les enfants, allez jouer !
 195|Ouf… Quel beau temps tout de même ! Ça me réjouit !
-196|Demain midi, je te les ferai bouillir dans la grande marmite, à volonté. || Réjouis-toi d'avance.
+196|Demain midi, je te les ferai bouillir dans la grande marmite, à volonté. || Attends-toi à te régaler.
 197|Boku, voilà, on a presque fini. || Allez, merci pour ton travail.
 198|Moi aussi, j'ai bien transpiré !
 199|Waaah, un serpent !
@@ -226,10 +226,10 @@
 225|Tiens, je croyais que tu étais mort, || mais vu ton état, ça va encore !
 226|Dommage… pendant que tu étais évanoui, || on pensait tous manger quelque chose de bon…
 227|La chrysalide… tu es allé la voir ?
-228|Alors, tu es allé voir ? || On dirait qu'elle a fini par éclore et s'est envolée… || Ah, dommage.
-229|Mais merci pour toute ton aide. || J'étais un peu content de devenir ami avec toi.
+228|Alors, tu es allé voir ? || On dirait qu'elle a fini par émerger et s'est envolée… || Ah, dommage.
+229|Mais merci pour toute ton aide. || J'étais un peu content de devenir ton ami.
 230|Euh, alors…
-231|Se… se pourrait-il que l'éclosion ait déjà commencé ?
+231|Se… se pourrait-il que l'émergence ait déjà commencé ?
 232|Oui !
 233|Merci beaucoup, je te remercie de ton aide.
 234|Ma famille fait de la poterie.

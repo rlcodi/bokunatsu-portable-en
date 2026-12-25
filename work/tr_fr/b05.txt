@@ -27,7 +27,7 @@
 1276|Tiens… vous vous entendez bien, dites donc.
 1277|Bon appétit !
 1278|Bon appétit !
-1279|Boku ! || Tout au fond du jardin, à côté de l'étable, || il y a un chemin qui mène en amont de la rivière Yukino, au ruisseau aux lucioles, non… || dans ce ruisseau, plein de lucioles éclosent…
+1279|Boku ! || Tout au fond du jardin, à côté de l'étable, || il y a un chemin qui mène en amont de la rivière Yukino, au ruisseau aux lucioles, non… || dans ce ruisseau, plein de lucioles émergent…
 1280|Quoi, des lucioles ! Je n'en ai jamais vu, c'est génial… || Elles doivent être magnifiques, je veux les voir, je veux les voir !
 1281|Tiens ? Toi, tu es étonnamment romantique.
 1282|Mais le chemin de nuit est dangereux, alors n'y va jamais après le coucher du soleil. || C'est la règle de la maison.
@@ -70,7 +70,7 @@
 1319|Moi, je ne supporte pas le hamachi.
 1320|Ah ! Moi j'adore.
 1321|Interdit, je te dis.
-1322|Grande sœur, y a-t-il d'autres choses que tu n'aimes pas ?
+1322|Grande sœur, il y a d'autres choses que tu n'aimes pas ?
 1323|Toi, c'est kappa !
 1324|…Je vais mal tourner.
 1325|Dis, quand est-ce qu'on donne les cadeaux ?
@@ -135,7 +135,7 @@
 1384|Les filles sont plus fortes pour les longs bains.
 1385|ZzZzzz……
 1386|Boku… tu as hâte de rentrer voir ton petit frère, non ?
-1387|Je ne sais pas ? Pas vraiment…
+1387|Je ne sais pas… Pas vraiment…
 1388|Quoi ! Pourquoi ? Les bébés sont mignons, non…
 1389|Dans le monde des enfants, il y a des choses que seuls les enfants comprennent…
 1390|Tiens ? Tu en as de bonnes.

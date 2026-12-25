@@ -1,7 +1,7 @@
 760|Sale gosse…
 761|« Dans la tente, il y avait une quantité de livres et de photos, || ainsi que des dessins de fleurs délicates et de plantes… »
 762|Il y a une pile de livres imprégnés d'odeur de feu de camp.
-763|Au fond de la casserole, il reste un fond de café.
+763|Au fond de la casserole, il reste un peu de café.
 764|« Sur le panneau était écrit : || Pour votre sécurité, commencez l'ascension avant onze heures du matin. »
 765|« Ils avaient été empilés avec soin, un à un, par les randonneurs. »
 766|Waaah…
@@ -26,7 +26,7 @@
 785|Mais mes soucis à moi, dans le monde des adultes, || vous, papa et les autres, vous avez déjà conclu depuis longtemps, non ?
 786|Oui, et puis… || les diplômes ne sont pas indispensables pour entrer dans la société, || et une enfant comme Moe acquerra naturellement de la culture même sans études supérieures. || Seulement, si Moe ne prend pas le temps de mettre un peu d'ordre dans ce qu'elle pense maintenant, || ça risque de donner un résultat qu'elle regrettera.
 787|Mais papa et maman, vous êtes malins, vous.
-788|Il y a un réchaud à gaz blanc, briqué jusqu'à briller.
+788|Il y a une cuisinière à gaz blanche, briquée jusqu'à briller.
 789|Un poêle en plein été, froid au toucher.
 790|Y sont affichés un calendrier, des avis de l'école, le menu de la cantine…
 791|Une machine à laver… et de la lessive en poudre au parfum de fleurs.
@@ -35,13 +35,13 @@
 794|Dis, Boku, tu aimes les fleurs ?
 795|Oui || Non
 796|Ah bon, alors…
-797|Boku est désigné de corvée d'arrosage des ipomées !
-798|En sortant dans le jardin d'ici et en allant vers la gauche, juste à côté de la maison, || il y a un treillis d'ipomées, arrose-les tous les jours. || Bientôt, elles vont fleurir en masse, c'est joli.
+797|Boku est nommé responsable de l'arrosage des ipomées !
+798|En sortant dans le jardin d'ici et en allant vers la gauche, juste à côté de la maison, || il y a un treillis d'ipomées, arrose-les tous les jours. || Bientôt, avec un peu plus d'eau, elles vont fleurir en masse, c'est joli.
 799|« C'est ainsi que je fus nommé responsable des ipomées. »
 800|Dis, Boku, tu aimes le maïs ?
 801|Oui, j'adore, c'est délicieux !
 802|Alors,
-803|Boku est désigné aide pour les champs !
+803|Boku est nommé assistant pour les champs !
 804|Juste pour aujourd'hui… || sur le chemin de la forêt, il y a notre champ de maïs. || Viens le matin nous aider à la récolte ! Je compte sur toi.
 805|Dis ?
 806|Bon, on y va ?
@@ -79,7 +79,7 @@
 838|Riz sauté et porc à l'aigre-douce || Riz au curry || Croquettes
 839|Alors, avant de partir, le quiz du dîner !
 840|Boku ! Que penses-tu qu'on mange ce soir ?
-841|Alors, réjouis-toi pour le dîner de ce soir.
+841|Alors, attends-toi à te régaler ce soir.
 842|Bon, on va tous au cimetière. || Ce n'est pas un endroit où entrent les cambrioleurs, alors fais comme d'habitude.
 843|Tout à l'heure, avant la gym, j'ai accroché une balançoire à l'arbre.
 844|Ah ? C'est bien, ça… ça faisait trois ans qu'on ne l'avait pas utilisée…
@@ -105,7 +105,7 @@
 864|Boku, lui, il aime les tournesols.
 865|Ah, vraiment…
 866|Boku, ceci…
-867|Ce sont les photos des ipomées que tu as élevées… || Je les ai prises tous les jours pendant leur floraison, || et j'ai choisi les plus belles. || Il y en avait justement une belle par jour, || alors voici un cadeau : autant de photos que de jours de floraison !
+867|Ce sont les photos des ipomées que tu as fait pousser… || Je les ai prises tous les jours pendant leur floraison, || et j'ai choisi les plus belles. || Il y en avait justement une belle par jour, || alors voici un cadeau : autant de photos que de jours de floraison !
 868|Tata ! Merci beaucoup.
 869|Mais non, c'est moi qui te remercie pour ton travail.
 870|Je les garderai précieusement.
@@ -125,7 +125,7 @@
 884|Bon, je vais préparer le four.
 885|Grande sœur n'est pas là.
 886|Non, elle n'est pas là.
-887|Bon, un humain ne meurt pas pour avoir sauté un repas deux ou trois jours… || mais si ça dure trop… || papa et maman devront bien faire leur rôle de parents.
+887|Bon, un humain ne meurt pas parce qu'il n'a pas mangé depuis deux ou trois jours… || mais si ça dure trop… || papa et maman devront bien faire leur rôle de parents.
 888|Bon, bon appétit !
 889|Bon appétit !
 890|Hier, j'ai fait une sieste au salon, || j'ai mal un peu partout aux articulations.
@@ -154,7 +154,7 @@
 913|…Rien.
 914|Pour aller au lycée, il faudrait quitter la maison… || et vivre seule, c'est ça ?
 915|Oui…… c'est un peu triste, non.
-916|Shirabe va devenir chanteuse d'idole !
+916|Shirabe va devenir une vraie star !
 917|Ah bon ? C'est génial.
 918|Et là, j'en mettrai plein la vue.
 919|Une Mercedes !
@@ -210,7 +210,7 @@
 969|Voyons, Shirabe.
 970|Shirabe, malgré tout, elle a des côtés mignons. || Boku, occupe-toi d'elle.
 971|Ouf… J'ai trop mangé de maïs, j'ai le ventre serré.
-972|Tata fait la lessive dès le matin, || donc si tu as du linge sale, donne-le le soir.
+972|Tata fait la lessive dès le matin, || donc si tu as du linge sale, laisse-le traîner le soir.
 973|Je n'ai emporté qu'une seule chemise.
 974|Ça alors.
 975|C'est papa qui a fait mon sac…
@@ -219,7 +219,7 @@
 978|Hein, grand frère ?
 979|…Hihi, on essaiera un de ces jours.
 980|Pourvu que la photo de tout à l'heure soit réussie.
-981|Tu es allé dans la chambre de Moe aujourd'hui ? || Moe a dit qu'à partir d'aujourd'hui, Boku y a de nouveau accès…
+981|Tu es allé dans la chambre de Moe aujourd'hui ? || Moe a dit : « À partir d'aujourd'hui, Boku, accès autorisé ! »…
 982|Ah… il n'y a bientôt plus de mirin, || bon, ce sera pour demain.
 983|Oh ! Ce que Moe a rapporté, ce n'est pas du mirin, c'est de l'huile de salade ! || Franchement ! || Mon plat mijoté devient une meunière !
 984|Pourvu qu'on ait de bons résultats…
@@ -235,6 +235,6 @@
 994|…C'est ça.
 995|Aujourd'hui, laisse Moe tranquille.
 996|Bon, pour son régime, c'est peut-être bien ainsi…
-997|Tonton m'a dit que c'était un secret absolu pour Tata, || donc je ne dirai rien.
+997|Tonton m'a dit de ne surtout pas le répéter à Tata, || donc je ne dirai rien.
 998|Ah bon ? Merci pour cette précieuse information, Boku.
 999|Riz au curry || Escalope de poulet panée || Saumon meunière

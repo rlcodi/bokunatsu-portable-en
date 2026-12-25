@@ -50,7 +50,7 @@
 1049|Bon, suis-moi vite sur mes talons. || En attendant, je vais jusqu'au pont.
 1050|« Pour moi, c'était la toute première rencontre de ma vie avec un être terriblement difficile à gérer. »
 1051|On vient de finir le petit-déjeuner.
-1052|J'ai quelque chose à vous montrer… || Hé, Boku, viens un peu dehors !
+1052|J'ai quelque chose à te montrer… || Hé, Boku, viens un peu dehors !
 1053|Hm, quoi donc ?
 1054|Tu y es enfin arrivée.
 1055|Oui, merci.
@@ -134,7 +134,7 @@
 1133|Je vois…
 1134|Grande sœur, j'ai trouvé quelque chose de mystérieux dans une grotte.
 1135|Ah, quelque chose de mystérieux ? Tant mieux ! || Alors ce sera peut-être le trésor de toute ta vie, || garde-le précieusement.
-1136|Moi aussi, je vais me battre pour trouver mon trésor de toute une vie… absolument.
+1136|Moi aussi, je vais faire de mon mieux pour trouver mon trésor de toute une vie… absolument.
 1137|Au fait, aujourd'hui, c'est le terme prévu de la maman de Boku.
 1138|Hein ? Le terme prévu, c'est quoi ?
 1139|Hmm, le jour où le bébé doit naître !
@@ -172,17 +172,17 @@
 1171|Grande sœur, tu adores dormir, peut-être…
 1172|Oui, si j'avais le temps, je voudrais dormir quinze heures par jour…
 1173|Maman ! Shirabe est rentrée !
-1174|…!
+1174|… !
 1175|Boku, quand tu pêches dans les étangs et rivières d'ici, || fais attention à ne pas tomber à l'eau. || Presque aucun pêcheur ne vient par ici, donc il y a un nombre incroyable de poissons. || Quand l'eau est claire et qu'on voit bien les poissons, || observe leurs mouvements pour choisir le moment de ferrer. || Là où l'on voit mal, il vaut mieux mettre un léger flotteur comme repère. || Mais ne te fais pas remarquer des poissons, toi-même.
 1176|Écoute : || ou bien tu regardes directement les poissons pour choisir le moment de ferrer, || ou bien, quand on voit mal, tu mets un léger flotteur comme repère.
-1177|Tonton et Tata, il y a combien d'années qu'ils se sont mariés aujourd'hui ?
+1177|Tonton et Tata, ça fait combien d'années qu'ils se sont mariés, aujourd'hui ?
 1178|Il y a dix-sept ans. || En fait, c'était prévu hier, || mais c'était dimanche et la mairie de l'arrondissement de Suginami était fermée.
 1179|Eh oui, déjà dix-sept ans…
 1180|Boku, c'est la première fois que tu habites dans une maison avec véranda ?
 1181|Dans cette maison, où qu'on soit, on a une brise fraîche et agréable… || donc, il y a bien un ventilateur, mais on ne s'en sert presque jamais.
 1182|Oui, les maisons d'autrefois étaient toutes comme ça. || Si le sol alentour est tout bétonné, || ça ne marcherait sans doute pas comme ça…
 1183|Le plafond est haut, c'est bien, non ?
-1184|À cette heure-là, je suis toujours déjà rentré à la maison, j'ai cessé de travailler. || Mais la clé de l'atelier reste ouverte jusque juste avant le dîner, || alors n'entre pas là-bas quand je n'y suis pas.
+1184|À cette heure-là, je suis toujours déjà rentré à la maison, j'ai cessé de travailler. || Mais l'atelier reste déverrouillé jusque juste avant le dîner, || alors n'entre pas là-bas quand je n'y suis pas.
 1185|Aujourd'hui, tu as bien arrosé les ipomées, merci pour ton travail. || N'oublie pas de continuer à partir de demain.
 1186|Notre potager, on ne l'a fait que juste assez grand pour manger nous-mêmes. || Tout ce qui est facile, c'est le mieux.
 1187|Merci pour ton aide au potager aujourd'hui. || Notre potager est petit, || il est peut-être parfait pour que tu nous aides.
@@ -219,7 +219,7 @@
 1218|Mais dans les rivières d'ici, presque aucun pêcheur ne vient, || donc les poissons ne sont pas habitués aux humains, c'est très facile.
 1219|Il fait lourd ce soir…
 1220|Je devrais bientôt sortir le ventilateur.
-1221|Tiens, Nora de chez nous meugle à cette heure… || Que se passe-t-il ?
+1221|Tiens, Nora de chez nous fait du bruit à cette heure… || Que se passe-t-il ?
 1222|Nora, c'est le nom de la vache ?
 1223|C'est ça.
 1224|Pourquoi Nora ?

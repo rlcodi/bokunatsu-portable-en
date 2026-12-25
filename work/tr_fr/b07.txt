@@ -11,7 +11,7 @@
 1770|Papa m'a grondée, alors paraît-il que je suis au désespoir.
 1771|…Grande sœur, tu ne vas vraiment pas au lycée ?
 1772|Dis, un garçon de ton âge, Boku, ça l'intéresse de voir une fille nue ?
-1773|Hmm, évidemment que non… || Ah… moi aussi, j'avais un adorable petit frère…
+1773|Hmm, évidemment que non… || Ah… moi aussi, j'aurais voulu un adorable petit frère…
 1774|Hm, non, rien.
 1775|« C'était une boîte de maquette ornée de deux biplans sur un fond de coucher de soleil sombre et triste. »
 1776|« Et à l'intérieur se trouvait, comme promis par mon oncle, le kit de collecte d'insectes. »
@@ -60,7 +60,7 @@
 1819|Mais pour tout ce qui est étude, jeunesse… || les choses compliquées, je n'ai toujours aucune envie.
 1820|Ah… vraiment, aucune envie de rien.
 1821|Dis, est-ce que je pourrai trouver, moi aussi, un trésor de toute une vie ?
-1822|……?
+1822|…… ?
 1823|Dis, grande sœur, dans ta vie jusqu'ici, qu'est-ce qui est le plus important ?
 1824|Hmm, qu'est-ce que ce serait ? || Évidemment, mes parents, ma sœur, mes meilleures amies et tous mes proches || me sont très chers, mais à part ça… || à part les souvenirs heureux de mon enfance, || je ne vois pas grand-chose d'autre de précieux…
 1825|Ah, les souvenirs, c'est un trésor précieux.
@@ -76,7 +76,7 @@
 1835|Je ne sais pas…
 1836|Aujourd'hui, c'est toi, Boku, qui as retrouvé Shirabe, paraît-il. || Ma petite sœur t'a causé du souci, merci…
 1837|Ah, c'est vrai ! En remerciement, je te donne une récompense.
-1838|Un tampon de plus sur ta carte de gymnastique radiophonique !
+1838|Un tampon de plus sur ta carte de gym radiophonique !
 1839|Hé hé, c'est un secret…
 1840|Ah… après-demain, déjà l'école de nouveau…
 1841|Je n'ai envie de rien… || je vais peut-être mourir comme ça, sans manger…
@@ -97,7 +97,7 @@
 1879|Alors laisse-moi tranquille.
 1880|Pourquoi n'y a-t-il pas de riz à la cantine ?
 1881|Hein ? Il y en a une ou deux fois par mois. || Le jour du curry, c'est du riz !
-1882|Du riz à la cantine ? Ça n'est jamais arrivé.
+1882|Du riz à la cantine ? Jamais vu ça.
 1883|Après la mode d'Uri Geller, || n'y avait-il pas plein de cuillères-fourchettes tordues de force ?
 1884|À notre école, même les profs s'entraînaient à la télékinésie.
 1885|Mais pourquoi, chez soi, on se fait gronder si on mange le riz à la cuillère, || et à l'école c'est permis ?
@@ -110,7 +110,7 @@
 1892|Quels bonbons ?
 1893|Hé hé, je ne te le dis pas ! || Puisque tu n'as pas besoin de savoir.
 1894|La gamine adore les fourmis.
-1895|Parce que, quand on naît dans un endroit aussi dépourvu de distractions, || n'importe qui devient ami avec les fourmis !
+1895|Parce que, quand on naît dans un endroit aussi dépourvu de distractions, || n'importe qui devient l'ami des fourmis !
 1897|Le tuyau bleu ciel branché au robinet scintille.
 1898|Ah ! Tata ! Elle a fleuri ! Elle a fleuri !
 1899|Oh, bravo, Boku !
@@ -125,7 +125,7 @@
 1908|Pardon…
 1909|Hop !
 1910|Ciel dégagé ! || La lessive en plein été, c'est vraiment agréable !
-1911|Hmm.
+1911|Hum.
 1912|Surtout par un beau temps comme aujourd'hui… || en étendant plein de linge, || on dirait aligner les drapeaux de la famille Sorano pour afficher la force ménagère de notre maison, || et ça donne à une femme un étrange sentiment de fierté…
 1913|C'est quoi, ça…
 1914|Hihi, mais toi aussi, Boku, quand tu te marieras… || et que tu auras l'occasion d'étendre plein de linge, || tu comprendras peut-être un peu.
@@ -135,7 +135,7 @@
 1918|Au fait, il y a quelqu'un ici || qui n'a pas encore tenu sa promesse de ce matin…
 1919|Au fait, Boku… si tu continues sans oublier ta corvée d'ipomées, || avant de rentrer chez toi à la fin des vacances, Tata te fera un cadeau !
 1920|Boku ! Si on jouait à deviner le dîner ? || Si tu veux jouer, viens parler à Tata dans la cuisine en fin d'après-midi.
-1921|Tata, tous les jours, je me réjouis de préparer le repas de tout le monde…
+1921|Tata, tous les jours, j'adore préparer le repas de tout le monde…
 1922|Boku, ta maman te manque sûrement… || tu n'as pas le mal du pays ?
 1923|Le mal du pays, c'est quoi ?
 1924|Eh bien, par exemple, les personnes que tu aimes et qui étaient toujours près de toi || ne sont plus autour de toi maintenant, || ni ton papa ni ta maman. || Alors on se sent un peu triste ou seul, non ?
@@ -144,7 +144,7 @@
 1927|Oui, mais maintenant que je sais ce que veut dire le mal du pays, || j'ai envie de l'essayer.
 1928|…Ah bon, alors courage.
 1929|Tata, || quand j'étais jeune, juste après être venue à Tokyo, j'ai eu le mal du pays.
-1930|Boku, hier soir, Tonton n'était pas là, mais tu n'as pas fait l'évasion.
+1930|Boku, hier soir, Tonton n'était pas là, mais tu n'as pas décampé.
 1931|Ce matin, tu t'es bien levé tard.
 1932|Boku, tu ne cacherais pas quelque chose à Tata ?
 1933|Hein ? Je ne cache rien, je crois…
@@ -200,7 +200,7 @@
 1983|…Ce n'est pas ça.
 1984|La rougeole, c'est la maladie qui donne plein de boutons rouges.
 1985|Boku, tu n'as peur d'aucun insecte ?
-1986|Non ! || À part les araignées et les cafards, ça va à peu près.
+1986|Oui ! || À part les araignées et les cafards, ça va à peu près.
 1987|Ah bon, comme Tata.
 1988|Oui ! Et pour tous les autres, || arracher les pattes ou les disséquer ne m'a jamais écœuré.
 1989|…C'est ce genre de « pas peur ».
