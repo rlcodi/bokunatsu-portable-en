@@ -94,7 +94,7 @@
 1343|Tiens ? Elle est sage, pour une fois.
 1344|Ça… je te le donne.
 1345|Je te le donne, je te dis !
-1346|Alors d'ici au dîner… || encore une heure environ ? || Promenez-vous dans la maison ou dans le jardin. || Mais aujourd'hui, il est déjà tard, n'entrez pas dans la montagne. || C'est la règle chez Tata.
+1346|Alors d'ici au dîner… || encore une heure environ ? || Promenez-vous dans la maison ou dans le jardin. || Mais aujourd'hui, il est déjà tard, n'entrez pas dans la montagne. || C'est la règle chez moi.
 1347|Utilise librement cette pièce.
 1348|Aujourd'hui, j'ai laissé les futons prendre tellement le soleil qu'ils s'avouent vaincus. || Moelleux, tout gonflés, parfaits pour dormir. || Tu dormiras profondément dans l'odeur du soleil.
 1349|Oui, merci, Tata.
@@ -105,7 +105,7 @@
 1354|Vite, va dans ta chambre à l'étage, || et regarde le cadeau sur le bureau.
 1355|Tu as aimé le kit de collecte d'insectes ? || Je crois que c'est tout ce qu'il y avait dans le kit, || on a l'air d'avoir perdu la boîte… || Au fait, cette maquette en plastique, c'est Kaoru qui l'avait montée autrefois.
 1356|Tata, pour une femme, tu fais des maquettes.
-1357|Tiens, c'est étrange ? || Tata aime fabriquer toutes sortes de choses.
+1357|Tiens, c'est étrange ? || Moi, j'aime fabriquer toutes sortes de choses.
 1358|Et celle qui est terminée ?
 1359|Elle est exposée sur le rebord de la fenêtre de mon atelier. || Boku, viens la voir demain, si tu veux.
 1360|Kaoru, tu peux m'apporter une bière… ?
@@ -147,17 +147,17 @@
 1396|Quand ?
 1397|Ha ha… c'est un secret.
 1398|Ah… et si j'en avais un autre…
-1399|En fait, Tata voulait devenir une vraie photographe professionnelle à Tokyo || et laisser des œuvres même après sa mort… || Mais comme j'ai laissé à la postérité deux enfants aussi adorables, || finalement, j'ai peut-être réalisé mon ambition, hihi… || Tiens ? Pourtant, cette histoire, je ne l'avais jamais racontée à personne… || pourquoi te l'ai-je dite, Boku ? || Hmm, c'est étrange…
+1399|En fait, je voulais devenir une vraie photographe professionnelle à Tokyo || et laisser des œuvres même après ma mort… || Mais comme j'ai laissé à la postérité deux enfants aussi adorables, || finalement, j'ai peut-être réalisé mon ambition, hihi… || Tiens ? Pourtant, cette histoire, je ne l'avais jamais racontée à personne… || pourquoi te l'ai-je dite, Boku ? || Hmm, c'est étrange…
 1400|Boku, bonne réponse, bravo !
 1401|Excellente réponse, félicitations !
 1402|Dommage, raté.
 1403|Tadaa, raté. || Et comme il y a aussi les ingrédients du petit-déjeuner dans le frigo, fais attention.
 1404|Raté… || Les vacances d'été se terminent bientôt, Boku, courage, tâchons de deviner.
-1405|Ce soir, au dîner : || steak haché, légumes mijotés et crevettes de rivière frites à la façon de Tata.
+1405|Ce soir, au dîner : || steak haché, légumes mijotés et crevettes de rivière frites à ma façon.
 1406|Ce soir, au dîner : || tonkatsu, tofu aux œufs, palourdes à la vapeur de saké et fèves fraîchement cueillies.
 1407|Ce soir, au dîner : || rouleaux de printemps, soupe happōsai et salade de tofu, un repas tout chinois.
 1408|Ce soir, au dîner : || sashimi, hijiki mijoté et tempura, un repas bien japonais.
-1409|Ce soir, au dîner : || bar meunière, poulet bang-bang, bourses mijotées et tofu froid, que des plats que Tata adore.
+1409|Ce soir, au dîner : || bar meunière, poulet bang-bang, bourses mijotées et tofu froid, que des plats que j'adore.
 1410|Ce soir, au dîner : || omurice, papillote au fromage, tofu frit et légumes verts sautés mijotés, j'ai tout combiné.
 1411|Ce soir, au dîner : || riz sauté, soupe chinoise, porc à l'aigre-douce, shumai, etc., selon les goûts de Shirabe.
 1412|Ce soir, au dîner : || choux farcis, aubergines grillées et, en prime, omelette ouverte, selon les goûts de Moe.
@@ -194,8 +194,8 @@
 1443|Alors, je m'y mets tout de suite.
 1444|Dans la voiture, il y avait le survêtement trop grand de Moe, || papa disait qu'il le mettrait s'il faisait froid.
 1445|Mais non, c'est parce que papa l'a enfilé de force qu'il est devenu trop grand.
-1446|Papa pourrait mettre celui de Shirabe aussi ?
-1447|Maman, oui sans doute, || mais ça lui ferait un bermuda.
+1446|Papa pourrait mettre le mien aussi ?
+1447|Moi, je pourrais sans doute, || mais ça me ferait un bermuda.
 1448|Aujourd'hui, au magasin coopératif B-Coop de Sagi-no-Sato, j'ai entendu dire || que des enfants du coin jouent dans un vieux puits.
 1449|Oh, c'est dangereux.
 1450|Aucun avis de recherche pour un enfant, donc il n'y a sans doute pas eu d'accident.

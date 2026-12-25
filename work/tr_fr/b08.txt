@@ -11,7 +11,7 @@
 2049|Un grand, grand malheur va s'abattre sur quelqu'un !
 2050|Pourquoi les fourmis ouvrières travaillent-elles sans se plaindre || jour après jour pour la reine des fourmis ?
 2051|Je n'en sais rien.
-2052|Hé hé… Shirabe, elle sait.
+2052|Hé hé… moi, je sais.
 2053|C'est parce que la reine est la seule fille dans la fourmilière !
 2054|Pervers !
 2055|Bah, ta maman, elle a le nombril qui dépasse !
@@ -22,7 +22,7 @@
 2060|C'est qui, ça ?
 2061|Quoi ! Tu ne sais pas !
 2062|Franchement, tu es nul ! Tu n'as qu'à rentrer vite chez toi…
-2063|Euh, Jumbo est un poisson… || il vit un peu plus loin que le Suce-pourpre, c'est un bon copain de Shirabe.
+2063|Euh, Jumbo est un poisson… || il vit un peu plus loin que le Suce-pourpre, c'est mon bon copain.
 2064|Quelqu'un l'a peut-être mangé ? Mais pourquoi… || sans qu'on s'en rende compte, tout le monde disparaît…
 2065|Avant de rentrer chez toi, tu es bien allé saluer Jumbo ?
 2066|C'est qui ?
@@ -36,7 +36,7 @@
 2074|La gamine joue toujours toute seule ?
 2075|Interdit de m'appeler comme ça~
 2076|Tu n'as… pas d'amis ?
-2077|Bien sûr que si ! || Shirabe, avec cent amis, elle pourrait manger des onigiri au sommet du mont Fuji !
+2077|Bien sûr que si ! || Moi, avec cent amis, je pourrais manger des onigiri au sommet du mont Fuji !
 2078|Où est-ce, le mont Fuji, déjà ?
 2079|Tu as peu d'amis…
 2080|Oui, et alors, désolée.
@@ -58,7 +58,7 @@
 2096|Quand il y a de l'amour, la différence d'âge n'a pas d'importance.
 2097|Boku… « Boku no Natsuyasumi », il n'en reste plus qu'une semaine ! || Ce que tu veux faire, fais-le vite, tant qu'il est temps !
 2098|Moi aussi, j'aimerais une semaine de vacances d'été, rien qu'une.
-2099|Tata a 4,0.
+2099|4,0 pour moi !
 2100|À chaque œil…
 2101|Tiens ? Des oiseaux migrateurs ?
 2102|Où est-elle donc allée, cette petite ? || Dis, tu as vu Shirabe ? Elle a disparu quelque part. || Franchement, elle donne du souci à tout le monde !
@@ -81,7 +81,7 @@
 2119|Quand même, cet été, il pleut vraiment peu.
 2120|Pourvu que la grand-mère de Shikoku n'ait pas de problème de manque d'eau.
 2121|Quand on lance le four noborigama, le bois fendu pendant des jours || est consumé en un clin d'œil…
-2122|Heureusement que Shirabe n'est pas née garçon : || fendre du bois, on m'y forcerait sûrement !
+2122|Heureusement que je ne suis pas née garçon : || fendre du bois, on m'y forcerait sûrement !
 2123|Au sommet du mont Teppen, à l'endroit des antennes, quelqu'un habite ?
 2124|La fumée du four noborigama… se voit-elle du mont Teppen ?
 2125|Le four noborigama, même si on a éteint le feu hier, quand on s'approche, c'est encore chaud.

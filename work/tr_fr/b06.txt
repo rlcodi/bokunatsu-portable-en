@@ -8,7 +8,7 @@
 1507|Allô, ici les Sorano… Ah ! Monsieur Kubota.
 1508|…Non, non, c'est moi qui vous dois beaucoup. || Ah, vraiment ! Alors je vous passe Boku… Bokuuu…
 1509|Dis, Boku… || tu ne trouves pas que nos deux filles sont vraiment gentilles ?
-1510|Moi, Tata… || rien que de savoir qu'elles sont là, près de moi, || je me dis : ah, je suis contente d'être née, || et contente d'être devenue leur mère, || je suis heureuse à ce point… || et j'aime aussi Yūsaku, qui a fait de nous une famille si heureuse…
+1510|Moi… || rien que de savoir qu'elles sont là, près de moi, || je me dis : ah, je suis contente d'être née, || et contente d'être devenue leur mère, || je suis heureuse à ce point… || et j'aime aussi Yūsaku, qui a fait de nous une famille si heureuse…
 1511|Pendant ces vacances, ai-je pu partager un peu de mon bonheur avec toi aussi, Boku ?
 1512|Oui ! || Plus ou moins
 1513|Tant mieux, merci, Boku…
@@ -75,14 +75,14 @@
 1574|J'ai déjà faim… || alors qu'on vient de manger…
 1575|Qu'est-ce que tu aimes manger ?
 1576|Quoi ! Une dame savoure un élégant moment après le repas !
-1577|Alors laisse Shirabe tranquille.
+1577|Alors laisse-moi tranquille.
 1578|On vient de manger et j'ai déjà faim… || Ah, je voudrais de la salade de vermicelles de la cantine…
 1579|C'est quoi ?
 1580|…Tiens ? Tu ne connais pas ?
 1581|Une cantine sans salade de vermicelles, chez toi, vous avez cent ans de retard.
 1582|Toi, tu sais…
 1583|…Rien.
-1584|Toi, Shirabe t'attendait pour tout t'apprendre, || et en route, tu es parti ailleurs, quel ingrat !
+1584|Toi, je t'attendais pour tout t'apprendre, || et en route, tu es parti ailleurs, quel ingrat !
 1585|Franchement, à quoi pense-t-il…
 1586|Aujourd'hui, c'était vraiment très très amusant, non ? || La prochaine fois, je t'emmènerai encore plus loin…
 1587|Tiens, j'ai encore faim…
@@ -90,7 +90,7 @@
 1589|Ah ! C'est interdit !
 1590|Alors, quand vous vous rangez par taille à l'école, tu es la numéro combien en partant de devant ?
 1591|…Désolée, première.
-1592|Si tu m'appelles gamine, je ne te pardonne pas. || Shirabe deviendra grande plus tard…
+1592|Si tu m'appelles gamine, je ne te pardonne pas. || Je deviendrai grande plus tard…
 1593|Tu connais Guts ?
 1594|Oui, Gatchan, je le connais. || Il est ami avec le Binoclard trouillard de ma classe et avec le gras de la classe supérieure.
 1595|Toute la journée, j'ai regardé les fourmis, et j'ai compris…
@@ -121,11 +121,11 @@
 1620|Qu'est-ce que tu veux faire ?
 1621|Des choses qu'on ne peut faire qu'en été…
 1622|Par exemple, enlever les bouloches des grosses chaussettes d'hiver…
-1623|Shirabe t'avait bien attendu, où étais-tu donc passé ?
+1623|Je t'ai bien attendu, où étais-tu donc passé ?
 1624|Mais le soir était venu sans que je m'en rende compte.
 1625|Dis, tu as trouvé un nuage dernier cri ?
 1626|Non.
-1627|Parce que Shirabe… dormait en bavant.
+1627|Parce que moi… je dormais en bavant.
 1628|Aller au cimetière de la campagne, c'est vraiment mieux en été.
 1629|Notre tombe est tout au fond de la montagne.
 1630|J'y suis allée en hiver et j'ai failli me perdre.
@@ -145,7 +145,7 @@
 1644|Tu as eu un saignement de nez ?
 1645|Pfff… j'ai trop mangé. || J'ai l'impression qu'un thon bien frétillant va me sortir par la bouche.
 1646|Ma taille a encore disparu…
-1647|Demain soir, on mange des rouleaux de printemps… || Shirabe, la cuisine chinoise est trop grasse, ce n'est pas pour moi.
+1647|Demain soir, on mange des rouleaux de printemps… || Moi, la cuisine chinoise est trop grasse, ce n'est pas pour moi.
 1648|Alors, qu'est-ce que tu aimes dans la cuisine de Tata ?
 1649|Euh, le riz sauté, le porc à l'aigre-douce…
 1650|C'est chinois.
@@ -159,14 +159,14 @@
 1658|Oui, c'est bizarre, on avait prévu de la pluie aujourd'hui.
 1659|Peut-être que ça ne se réalise pas parce que ce sont des sandales et pas des geta ?
 1660|La pluie d'aujourd'hui… les fourmis ne vont-elles pas se noyer ?
-1661|Au crawl, Shirabe ne sait pas reprendre sa respiration…
+1661|Au crawl, je ne sais pas reprendre ma respiration…
 1662|Je te le dis entre nous… || un jour, j'ai fait tomber, étagère comprise, les poteries au fond de l'atelier de papa…
 1663|Quoi ? Quelle méchante !
 1664|Cette histoire… tu ne la dis à personne, hein.
 1665|Mais le four est terminé, alors j'ai un plaisir de plus : || casser à grands fracas les ratés de papa.
 1666|Toi, ne te vante pas sous prétexte que tu es devenu grand frère.
 1667|Beurk.
-1668|Shirabe voudrait un petit frère aussi… Quelqu'un voudrait m'en donner un ?
+1668|Je voudrais un petit frère aussi… Quelqu'un voudrait m'en donner un ?
 1669|Fais-en un toi-même ?
 1670|Pas question ! Je veux encore profiter de ma vie de célibataire !
 1671|Quand j'aurai un petit frère, j'en ferai mon larbin !

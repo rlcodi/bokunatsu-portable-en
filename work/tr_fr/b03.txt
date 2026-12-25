@@ -46,7 +46,7 @@
 805|Dis ?
 806|Bon, on y va ?
 807|Hiii…
-808|Tu ne veux pas ? Shirabe a dit qu'elle t'accompagnait… || Tu ne veux pas ? Tu ne veux pas ? Tu ne veux pa-as !
+808|Tu ne veux pas ? J'ai dit que je t'accompagnerais… || Tu ne veux pas ? Tu ne veux pas ? Tu ne veux pa-as !
 809|Gamine, ne force pas trop.
 810|Ah ! Tu as dit ce nom !
 811|C-c'est quoi ?
@@ -75,7 +75,7 @@
 834|Oui, on y va !
 835|C'est loin, alors ne vous attardez pas en route, d'accord ? || Si vous n'arrivez pas avant le soir et que vous pleurnichez, papa n'y peut rien.
 836|Oui, compris.
-837|Alors suis-moi bien. || En attendant, Shirabe va jusqu'au nouveau pont.
+837|Alors suis-moi bien. || En attendant, je vais jusqu'au nouveau pont.
 838|Riz sauté et porc à l'aigre-douce || Riz au curry || Croquettes
 839|Alors, avant de partir, le quiz du dîner !
 840|Boku ! Que penses-tu qu'on mange ce soir ?
@@ -148,13 +148,13 @@
 907|Que se passe-t-il ?
 908|Je me demande si je ne vais finalement pas aller au lycée…
 909|Ah, c'est très bien.
-910|Oui, bravo ! Courage, Moe ! Maman te soutient.
+910|Oui, bravo ! Courage, Moe ! Je te soutiens aussi !
 911|Mais…
 912|Quoi ? Moe ?
 913|…Rien.
 914|Pour aller au lycée, il faudrait quitter la maison… || et vivre seule, c'est ça ?
 915|Oui…… c'est un peu triste, non.
-916|Shirabe va devenir une vraie star !
+916|Je vais devenir une vraie star !
 917|Ah bon ? C'est génial.
 918|Et là, j'en mettrai plein la vue.
 919|Une Mercedes !
@@ -194,9 +194,9 @@
 953|Hein ? Pourquoi un moine vient ?
 954|Demain… || autrefois, nous avions un garçon, || et c'est l'anniversaire de sa mort.
 955|Chez toi aussi, || le moine vient parfois pour l'anniversaire de la mort de ton grand-père, non ?
-956|Dis… Shirabe va te montrer des endroits amusants.
+956|Dis… je vais te montrer des endroits amusants.
 957|Des endroits amusants, je t'en montrerai une montagne comme ça. || Alors remercie-moi énormément, tu m'entends.
-958|Shirabe est ici depuis plus longtemps que toi. || Hi hi hi !
+958|Je suis ici depuis plus longtemps que toi. || Hi hi hi !
 959|Boku, tu as l'air en forme !
 960|Oui, ça va maintenant.
 961|Vraiment ? Tant mieux !
@@ -210,7 +210,7 @@
 969|Voyons, Shirabe.
 970|Shirabe, malgré tout, elle a des côtés mignons. || Boku, occupe-toi d'elle.
 971|Ouf… J'ai trop mangé de maïs, j'ai le ventre serré.
-972|Tata fait la lessive dès le matin, || donc si tu as du linge sale, laisse-le traîner le soir.
+972|Je fais la lessive dès le matin, || donc si tu as du linge sale, laisse-le traîner le soir.
 973|Je n'ai emporté qu'une seule chemise.
 974|Ça alors.
 975|C'est papa qui a fait mon sac…
