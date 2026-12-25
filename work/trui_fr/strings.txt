@@ -1,0 +1,2 @@
+# Hardcoded tool strings per language: english|translated (\n = line break)
+# FR translations go here; untranslated strings fall back to English.

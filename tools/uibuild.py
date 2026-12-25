@@ -3,17 +3,18 @@ import os,sys,struct
 sys.path.insert(0,os.path.dirname(__file__)); import uitext as U, bnnlib as B
 import re
 PANEL_W,PANEL_L=96,13
-def load(S,EN,rev):
+def load(S,EN,rev,lang='en'):
+    TRUI='trui' if lang=='en' else 'trui_'+lang
     T=U.table(S); N=len(T); problems=[]
     sec={}; cur=None
-    for ln in open(S+'/trui/ui.txt',encoding='utf8'):
+    for ln in open(S+'/'+TRUI+'/ui.txt',encoding='utf8'):
         ln=ln.rstrip('\n')
         if ln.startswith('## '):
             parts=ln[3:].split(' '); cur=(parts[0],parts[1] if len(parts)>1 else ''); sec[cur]={}
         elif ln and not ln.startswith('#'):
             k,t=ln.split('|',1); sec[cur][int(k)]=t
     bugs={}
-    for ln in open(S+'/trui/bugs.txt',encoding='utf8'):
+    for ln in open(S+'/'+TRUI+'/bugs.txt',encoding='utf8'):
         if ln.strip():
             k,name,desc=ln.rstrip('\n').split('|',2); bugs[int(k)]=(name,desc)
     def code(ch):

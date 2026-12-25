@@ -37,3 +37,9 @@ GUIDE=[
  "It breeds in ponds and marshes thick with reeds and wild rice. It cannot live in the man-made watersides that have spread so quickly of late, and as the old ponds vanish it is one of the species whose numbers have crashed. Its wing pattern is distinctive, and as they mature the males and females come to differ a little in color."),
 ]
 BOOK=[0,1,4,5,11,6,14,14,15]      # species on the 9 pages of insect_book_day/night.bin
+
+def for_lang(lang):
+    """(GUIDE, BOOK) for the build language; other languages live in guide_data_<lang>.py."""
+    if lang=='en': return GUIDE,BOOK
+    mod=__import__('guide_data_'+lang)
+    return mod.GUIDE,mod.BOOK
