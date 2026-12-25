@@ -130,26 +130,92 @@ for rel, data in sorted(ui.items()):
     else:
         put(dirname, name, data)
 
-# startup.bin: UI text (insect names) + English font (rebuild container), recompress .gzx, repoint
+# startup.bin: UI text (insect names) + English font + story text in script segments.
+# oji.bin (the uncle's event script) holds the 17:00 pickup line (id 465) -- the one
+# story line that lives outside the gz scene containers, which is why it stayed Japanese.
 gzx = open(S + '/bnn-files/01startup/startup.bin.gzx', 'rb').read()
 raw = bytearray(ui.get('bnn-gzx/01startup/startup.bin') or zlib.decompressobj(31).decompress(gzx[4:]))
+n = struct.unpack_from('<I', raw, 0)[0]
+ents = []
+for i in range(n):
+    o, sz, t_ = struct.unpack_from('<3I', raw, 4 + 12 * i)
+    ents.append([bytes(raw[t_:raw.index(b'\0', t_)]), bytearray(raw[o:o + sz])])
+
+
+def script_slots(seg):
+    """oji.bin-style script segment: u32 n, n x (func_off, func_size), then functions.
+    Function header [nwords][table_end][?][code_off]; message slots (ip, tp) at func+0x10,
+    both relative to the function. Yields (func_off, slot_off_in_seg, ip, tp, text)."""
+    if len(seg) < 8:
+        return
+    nf = struct.unpack_from('<I', seg, 0)[0]
+    if not (0 < nf <= 64) or 4 + 8 * nf + 4 > len(seg):
+        return
+    for i in range(nf):
+        foff, fsz = struct.unpack_from('<2I', seg, 4 + 8 * i)
+        if foff < 4 + 8 * nf or foff + fsz > len(seg) or fsz < 0x14:
+            continue
+        f = seg[foff:foff + fsz]
+        tend = struct.unpack_from('<I', f, 4)[0]
+        coff = struct.unpack_from('<I', f, 12)[0]
+        if not (0x10 <= tend <= fsz) or (tend - 0x10) % 8 or not (0 < coff < fsz):
+            continue
+        for j in range((tend - 0x10) // 8):
+            so = 0x10 + 8 * j
+            ip, tp = struct.unpack_from('<2I', f, so)
+            if not tp or tp >= fsz:
+                continue
+            e = tp
+            while e + 1 < fsz and f[e:e + 2] not in (b'\x00\x80', b'\xff\xff'):
+                e += 2
+            yield foff, foff + so, ip, tp, bytes(f[tp:e])
+
+
+# Story records are appended at the FILE tail (after the name strings), never inside a
+# segment: growing a segment shifts later segments and hangs the game at boot, and every
+# original segment size is a 0x40 multiple. Only the slot pointers change.
+story = []   # (seg_index, func_off, slot_off_in_seg, ip, record_bytes)
+for si, e in enumerate(ents):
+    seg = e[1]
+    for foff, soff, ip, tp, text in list(script_slots(seg)):
+        new = repl.get(text)
+        if new is None:
+            continue
+        idhdr = bytes(seg[foff + ip:foff + ip + 12]) if ip else b''
+        rec = idhdr + new + b'\x00\x80'
+        while len(rec) % 4:
+            rec += b'\0'
+        story.append((si, foff, soff, ip, rec))
+        hit[text] += 1
+        print('  startup.bin/%s: story line patched (func+0x%x)' % (e[0].decode('latin1'), foff))
+if story:
+    print('startup.bin story lines patched:', len(story))
+
 if os.path.exists(S + '/font_en.bin'):
     fnt = open(S + '/font_en.bin', 'rb').read()
-    n = struct.unpack_from('<I', raw, 0)[0]
-    ents = []
-    for i in range(n):
-        o, sz, t_ = struct.unpack_from('<3I', raw, 4 + 12 * i)
-        ents.append([bytes(raw[t_:raw.index(b'\0', t_)]), bytes(raw[o:o + sz])])
     for e in ents:
         if e[0] == b'font.bin':
-            e[1] = fnt + b'\0' * (B.pad(len(fnt), 0x40) - len(fnt))
+            e[1] = bytearray(fnt + b'\0' * (B.pad(len(fnt), 0x40) - len(fnt)))
+
+if story or os.path.exists(S + '/font_en.bin'):
     hdr = bytearray(B.pad(4 + 12 * n, 0x40)); struct.pack_into('<I', hdr, 0, n)
     pos = len(hdr); body = b''; names = b''
     total = pos + sum(len(e[1]) for e in ents)
     for i, (nm, dat) in enumerate(ents):
         struct.pack_into('<3I', hdr, 4 + 12 * i, pos, len(dat), total + len(names))
-        body += dat; pos += len(dat); names += nm + b'\0'
+        body += bytes(dat); pos += len(dat); names += nm + b'\0'
     raw = bytearray(bytes(hdr) + body + names)
+    while len(raw) % 4:
+        raw.append(0)
+    for si, foff, soff, ip, rec in story:
+        rec_off = len(raw)
+        raw += rec
+        seg_off = struct.unpack_from('<I', raw, 4 + 12 * si)[0]
+        func_file = seg_off + foff
+        if ip:
+            struct.pack_into('<2I', raw, seg_off + soff, rec_off - func_file, rec_off + 12 - func_file)
+        else:
+            struct.pack_into('<I', raw, seg_off + soff + 4, rec_off - func_file)
     raw += b'\0' * (B.pad(len(raw), 0x40) - len(raw))
 new = gzx_pack(gzx, raw)
 put('01startup', 'startup.bin.gzx', new)
