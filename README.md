@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![AI-assisted](https://img.shields.io/badge/AI-assisted%20translation-blueviolet.svg)](#ai-assistance-and-approach)
-[![Release](https://img.shields.io/github/v/release/rlcodi/bokunatsu-portable-en)](../../releases/latest)
+[![Release](https://img.shields.io/github/v/release/rlcodi/bokunatsu-portable-en?v=41)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-PlayStation%20Portable-2E6DB4)](#requirements)
 [![Patch](https://img.shields.io/badge/Patch-xdelta3-informational)](#applying-the-patch)
 
@@ -13,7 +13,7 @@
  PLATFORM .... Sony PlayStation Portable (PSP)
  ID .......... UCJS10038
  REGION ...... Japan
- BUILD ....... 40
+ BUILD ....... 41
  FORMAT ...... xdelta3 patch, no game data included
 ```
 
