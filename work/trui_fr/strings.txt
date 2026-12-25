@@ -37,6 +37,7 @@ Edit|Modifier
 # --- sumo (imgbuild.sumo/sumo0/sumo2/sumo3) ---
 Stamina|Endurance
 Swap|Échanger
+Swap\nBug|Échanger\ninsecte
 Bug|Bêtes
 Notebook|Carnet
 Caught|Pris
@@ -76,15 +77,17 @@ Stamina Win|Tenir bon
 Push Out|Dehors
 Draw|Égalité
 
+Picture Diary|Journal illustré
+
 # --- misc bubbles ---
 Good\nNight|Bonne\nnuit
 Make\nThis Kite|Fabriquer\nce volant
 
 # --- fishing tackle names (imgbuild.fishing) ---
 Bait (worm)|Appât (ver)
-Bait (worm) + float|Appât (ver) + flotteur
-Tenkara (small fly)|Tenkara (petite mouche)
-Tenkara (large fly)|Tenkara (grosse mouche)
+Bait (worm) + float|Appât (ver)+flotteur
+Tenkara (small fly)|Tenkara (fine)
+Tenkara (large fly)|Tenkara (grosse)
 Size|Taille
 Avg|Moy
 Max|Max
