@@ -32,7 +32,9 @@ def enc(text):
 
 
 import entext
-repl, problems = entext.load(S, EN, rev)
+LANG = os.environ.get('BNN_LANG', 'en')    # story text language: en (tr/), fr (tr_fr/), ...
+print('story text language:', LANG)
+repl, problems = entext.load(S, EN, rev, lang=LANG)
 for p_ in problems[:40]: print('  !', p_)
 print('problems:', len(problems))
 print('translations loaded:', len(repl))
