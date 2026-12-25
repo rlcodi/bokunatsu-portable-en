@@ -16,7 +16,7 @@ def j_link(target): return 0x08000000|(((target-BASE)>>2)&0x3ffffff)   # relocat
 # words drawn as 16-px glyph slices (word, cells) -- packed into font row 31 by fontpack.py
 WORDS=[('Caught',3),('Crash!',3),('Unlucky!',3),('Lucky!',3),('Luckier!',3),('Jackpot!',3),('Char',2),('Rainbow Trout',5),('Yamame',3),('No specimens yet',8,30,'center')]
 # word slices for other languages: same slot shapes, canonical keys stay the EN words
-WORDS_FR=[('Caught',3),('Crash!',3),('Unlucky!',3),('Lucky!',3),('Luckier!',3),('Jackpot!',3),('Char',2),('Rainbow Trout',5),('Yamame',3),('No specimens yet',8,30,'center')]
+WORDS_FR=[('Pris',3),('Crash!',3),('Poisse !',3),('Veine !',3),('Veinard !',3),('Jackpot!',3),('Omble',2),('Truite',5),('Yamame',3),('Aucun spécimen',8,30,'center')]
 def words_for(lang): return WORDS if lang=='en' else WORDS_FR
 def word_map(fm,lang):
     """canonical EN word -> glyph cell codes of the build language's word"""

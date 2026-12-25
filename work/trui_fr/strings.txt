@@ -1,2 +1,161 @@
-# Hardcoded tool strings per language: english|translated (\n = line break)
-# FR translations go here; untranslated strings fall back to English.
+# Hardcoded tool strings, French. Format: english|français (\n = line break).
+# Keys must match the English literals in tools/*.py exactly.
+# imgbuild/xmb render via TTF (any Unicode); eboot strings use the game font
+# (plain map glyphs only: no È Ê Ë Â Î Ï Ô Ù Û Ü ë Œ).
+
+# --- title screen (imgbuild.title) + XMB subtitle (xmb.SUB, shared key) ---
+New Game|Nouvelle partie
+Continue|Continuer
+Summer Memories|Souvenirs d'été
+Settings|Réglages
+Sneak Peek|Aperçu
+Dr. Bug and the Secret of Mt. Teppen!!|Dr Bestiole et le secret de Teppen !
+
+# --- desk menu bubbles (imgbuild.desk) ---
+Items|Objets
+Fishing\nTackle|Matériel\nde pêche
+Fly\nKite|Faire\nvoler
+Nothing|Rien
+Bug\nNet|Épuisette
+Back|Retour
+Bug\nKit|Kit\ninsectes
+
+# --- specimen viewer bubbles (imgbuild.specimen) ---
+Bug\nCage|Cage\nà insectes
+Magnifier|Loupe
+Syringe|Seringue
+Delete\nSpecimen|Supprimer\nspécimen
+Prev\nPage|Page\npréc.
+Jumbo\nBox|Boîte\nJumbo
+Release\nBug|Relâcher\ninsecte
+Medicine|Médicament
+Specimen\nBox|Boîte\nspécimens
+Species\nList|Liste\nespèces
+Next\nPage|Page\nsuiv.
+Edit|Modifier
+
+# --- sumo (imgbuild.sumo/sumo0/sumo2/sumo3) ---
+Stamina|Endurance
+Swap|Échanger
+Bug|Bêtes
+Notebook|Carnet
+Caught|Pris
+Saw stag beetle value:|Valeur du lucane :
+beetles|scarabées
+Close|Fermer
+STRONG|FORT
+WEAK|FAIBLE
+Mine|À moi
+Bug\nRank|Rang\ninsecte
+Place\nBug|Placer\ninsecte
+Winning Move|Gagnante
+Head Charge|Bélier
+Thrust Barrage|Poussée
+Pivot Throw|Projection pivot
+Bulldoze|Bulldozer
+Guts|Courage
+Overarm Throw|Projection bras
+Brainbuster|Brainbuster
+Pull Down|Tirer bas
+Ankle Sweep|Cheville
+Scoop Throw|Cuillère
+Lift Out|Soulève
+Leg Pull|Jambe
+Flip Over|Renverser
+Body Crush|Broie-corps
+Thrust Out|Poussée ext.
+Bear Hug|Câlin ours
+Slap|Gifle
+Scythe Clamp|Faucille
+Scythe Buster|Faucheuse
+Horn Drill|Tarière
+Jumping Pivot Throw|Pivot sauté
+Horn Flick|Coup de corne
+Tornado Charge|Charge tornade
+Stamina Win|Tenir bon
+Push Out|Dehors
+Draw|Égalité
+
+# --- misc bubbles ---
+Good\nNight|Bonne\nnuit
+Make\nThis Kite|Fabriquer\nce volant
+
+# --- fishing tackle names (imgbuild.fishing) ---
+Bait (worm)|Appât (ver)
+Bait (worm) + float|Appât (ver) + flotteur
+Tenkara (small fly)|Tenkara (petite mouche)
+Tenkara (large fly)|Tenkara (grosse mouche)
+Size|Taille
+Avg|Moy
+Max|Max
+
+# --- HUD (imgbuild.hud) ---
+Take\nOut|Sortir
+VOICE|VOIX
+
+# --- config screen (imgbuild.config) ---
+Voice + Subtitles|Voix + sous-titres
+Voice Only|Voix seule
+Subtitles Only|Sous-titres seuls
+
+# --- memory viewer (imgbuild.memory/memthumbs) ---
+Favorites|Favoris
+Aug. 1: Mom is having a baby, so\nthings are crazy! I am going to\nUncle's place. Lots of fun things\nto do there, I bet!|1er août : Maman attend un bébé,\nalors c'est le bazar ! Je vais\nchez Oncle. Plein de surprises\nà y faire, je parie !
+Swallowtail\nButterfly.\nSeen all\nover Japan.|Queue\nd'aronde.\nVu partout\nau Japon.
+Giant Stag\nBeetle. Big\nand strong,\nand very\nrare.|Lucane\ngéant. Grand\net fort,\net très\nrare.
+Square Kite\nThe classic\nkite. Steady\nin a gentle\nwind, so it\nis easy to\nfly. Great\nfor first-\ntimers.|Volant carré\nLe classique.\nStable dans\nun vent doux,\ndonc facile\nà faire\nvoler. Parfait\npour débuter.
+
+# --- save/load thumbnails (imgbuild.saveload) ---
+Linking|Liaison
+
+# --- radio exercise card (imgbuild.radiocard) ---
+Radio Exercise\nAttendance|Gym\nradiophonique
+Have a healthy summer!|Passe un été en forme !
+
+# --- book covers (imgbuild.cover_insect/cover_kite) ---
+INSECT GUIDE|GUIDE INSECTES
+Unusual Bugs|Insectes rares
+The Fun|Le guide des
+KITE|VOLANTS
+ENCYCLOPEDIA|EN IMAGES
+
+# --- ending (imgbuild.ending) ---
+Produced and copyrighted by\nSony Computer Entertainment Inc.|Produit et édité par\nSony Computer Entertainment Inc.
+
+# --- kite HUD (imgbuild.kitehud) ---
+Wind|Vent
+
+# --- diary page month (imgbuild.diary_page) ---
+Aug.|Août
+
+# --- kite book pages (imgbuild.KITES, name|grade|body keys are the EN strings) ---
+Carp Kite|Volant carpe
+Bird Kite|Volant oiseau
+Square Kite|Volant carré
+Nina Kite|Volant Nina
+Cicada Kite|Volant cigale
+Airplane Kite|Volant avion
+Kite Train|Train volants
+Portrait Kite|Portrait volant
+Advanced|Avancé
+Beginner|Débutant
+Intermediate|Intermédiaire
+Expert|Expert
+A 3D kite shaped like a carp streamer swimming happily across the sky. Its frame is made of thin square rods. It's bigger and heavier than the other kites, so it takes real strength to get it up, but once it's flying it stays steady.|Un volant en 3D en forme de carpe qui nage joyeusement dans le ciel. Son armature est faite de fines baguettes carrées. Plus grand et plus lourd que les autres, il faut de la force pour le monter, mais une fois en l'air il reste stable.
+A 3D kite shaped like a bird with big wings. Its colorful orange body stands out against the blue, and it glides gracefully, as if swimming through the open sky.|Un volant en 3D en forme d'oiseau aux grandes ailes. Son corps orange vif ressort sur le bleu, et il plane avec grâce, comme s'il nageait dans le ciel ouvert.
+The second cross-spar from the top is strung extra tight, so this type is called a center-bowed square kite. It flies well even in a light breeze. If it wobbles on the way up, stick paper tails on the left and right corners.|La deuxième vergue en partant du haut est tendue très fort, d'où le nom de volant carré à arc central. Il vole bien même dans une brise légère. S'il oscille en montant, colle des queues en papier aux coins gauche et droit.
+A small children's kite made on the island of Iki. Its ribs are very thin, so fly it when the wind is light. Once it's up, you can clearly see its long red-and-white striped tail streaming in the wind. Very pretty.|Un petit volant d'enfant fabriqué sur l'île d'Iki. Ses nervures sont très fines, alors vole-le par vent léger. Une fois en l'air, on voit bien sa longue queue rayée rouge et blanc qui flotte au vent. Très joli.
+It's built with fairly thick ribs, so fly it on a windy day. Bow it a little harder to give it more shape. In summer it looks just like a real cicada flying through the sky. Tie on a thin string 2 to 3 m long as a tail.|Il est construit avec des nervures assez épaisses, alors vole-le par grand vent. Arque-le un peu plus pour lui donner de la forme. En été, on dirait une vraie cigale qui vole dans le ciel. Attache une ficelle fine de 2 à 3 m comme queue.
+A small 3D kite that flies very steadily. Be careful not to let it hit the ground hard when it lands. Reel the line in skillfully and you can bring it right back to your hand while it's still flying.|Un petit volant en 3D qui vole très stablement. Fais attention à ne pas le laisser heurter le sol fort en atterrissant. Ramène la ligne avec habileté et tu peux le ramener à ta main tout en volant.
+Kites made from light, colorful plastic bags, strung in a row. With anywhere from 5 to 100 of them, it can handle a light breeze or a fairly strong wind. Take care the line doesn't snap and let them get away.|Des volants faits de sacs plastique légers et colorés, enfilés en rang. De 5 à 100 pièces, il supporte une brise légère ou un vent assez fort. Fais attention à ce que la ligne ne casse pas et les laisse s'envoler.
+A life-size kite that looks just like a certain someone. It has no ribs below the knees, so once it's up it seems to walk across the sky. Float your double up there and try a little stroll through the air.|Un volant grandeur nature qui ressemble exactement à quelqu'un. Il n'a pas de nervures sous les genoux, alors une fois en l'air on dirait qu'il marche dans le ciel. Fais flotter ton double là-haut et tente une petite promenade dans les airs.
+
+# --- eboot strings (eboot_patch, game font glyphs only) ---
+Write your diary and go to bed?|Écris ton journal et va te coucher ?
+Stop flying|Arrêter de voler
+Change kite|Changer de volant
+W|V
+L|D
+
+# --- XMB blurb (xmb.BLURB, TTF rendered) ---
+Summer vacation, 1975. Transforming heroes, yo-yos, menko cards, stag beetles and long popsicles in a plastic bag - that was the world of kids!!\nBeyond the rainbow shimmer of a tiny UMD®, the voices of those dear old friends have come back. Three more characters have joined the cast, too. Hee-ssss!!|Été 1975. Héros transformables, yo-yos, menko, lucanes et sucettes en sachet - c'était le monde des enfants !!\nDerrière l'écran d'un petit UMD®, les voix de ces vieux amis reviennent. Trois nouveaux venus dans la troupe. Hee-ssss !!

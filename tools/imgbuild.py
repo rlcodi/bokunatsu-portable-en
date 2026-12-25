@@ -317,7 +317,8 @@ def apply(S,files,only=None,lang='en'):
         d=load(S,files,rel); print('img',rel); fn(S,r,d); out[rel]=bytes(d)
     return out
 if __name__=='__main__':
-    S=sys.argv[1]; want=sys.argv[2:]; _diary(S); out=apply(S,{},only=set(k for k in JOBS if any(os.path.basename(k)==w.split(':')[0] for w in want)) or None)
+    S=sys.argv[1]; want=sys.argv[2:]; lang=os.environ.get('BNN_LANG','en')
+    _diary(S,lang); out=apply(S,{},lang=lang,only=set(k for k in JOBS if any(os.path.basename(k)==w.split(':')[0] for w in want)) or None)
     for rel,d in out.items():
         for k,o in enumerate(pim2.find(d)):
             tag='%s:%d'%(os.path.basename(rel),k)
