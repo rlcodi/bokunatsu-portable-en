@@ -196,7 +196,7 @@
 1979|Dis, ton fils, il est mort quand ?
 1980|……Il y a trois ans.
 1981|Boku, tu avais la rougeole à ce moment-là, alors tu n'as pas pu venir aux funérailles.
-1982|La rouge-hôle ?
+1982|La rouge-machine ?
 1983|…Ce n'est pas ça.
 1984|La rougeole, c'est la maladie qui donne plein de boutons rouges.
 1985|Boku, tu n'as peur d'aucun insecte ?
@@ -213,7 +213,7 @@
 1996|Hihi, tout à l'heure, Tata aussi s'est balancée.
 1997|Je veux voir un monde plus vaste~ || Je suis un cosmos blanc~
 1998|C'est quelle chanson ?
-1999|Hein ? Ah, c'est juste un petit air que Tata fredonne comme ça.
+1999|Hein ? Ah, c'est juste un petit air que Tata chantonne du nez, comme ça.
 2000|Une chanson de nez ?
 2001|Une chanson de fleur !
 2002|Je veux voir un monde plus vaste~ || Je suis un cosmos blanc~

@@ -76,8 +76,8 @@
 575|Ah bon… zut, moi qui voulais…
 576|Alors je pars encore devant. || On se retrouve au champ de tournesols !
 577|Arrivée !
-578|À partir d'ici et jusque près de la mer, ce sont des champs de tournesols à perte de vue.
-579|À perte de vue ?
+578|À partir d'ici et jusque près de la mer, ce sont des champs de tournesols, tout bironcho !
+579|Tout bironcho ?
 580|C'est super, non ! || Mon grand frère…
 581|est mort quand Shirabe était à la maternelle,
 582|il adorait les tournesols.
@@ -189,7 +189,7 @@
 688|Ceux qui n'éprouvent aucune crainte envers la nature, || ce sont eux qui construisent des villes nouvelles dénuées d'humanité, comme lavées au détergent neutre… || En somme, c'est une question d'équilibre…
 689|Cette fois, c'est une histoire d'un pays étranger ?
 690|Non.
-691|C'est une histoire d'ici.
+691|C'est une histoire d'ici… très saine, tu vas voir.
 692|…Les seins ?
 693|…Pas tout à fait. || Ah, c'est vrai… j'ai embrassé un écolier, alors il faudra que je l'épouse.
 694|C'est pourquoi je suis un nuage solitaire, un peu triste…

@@ -28,7 +28,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 26	b00	line	教頭せんせ	Directeur adjoint	絵日記にはその日の出来事の中で || もっとも印象深かったことを書くんだ || でも、なーんにも大きな出来事が起こらなかったからといって || がっかりしちゃいけないよ	Dans ton journal illustré, tu écris ce qui t'a le plus marqué || parmi les événements de la journée. || Mais ne sois pas déçu || si rien de grand ne s'est passé !	M_A03000:9107_18
 27	b00	line	教頭せんせ	Directeur adjoint	この辺りで眺めの良いところっていうと || てっぺん山のてっぺんだな || でも、あそこの登山口は早い時間に閉まってしまうから || 普通に歩いて間に合うように行くのは || ちょっと難しいかもしれないね	Pour une belle vue dans le coin, || c'est le sommet du mont Teppen. || Mais le sentier d'accès ferme tôt, || et y arriver à temps en marchant normalement, || ce n'est peut-être pas si facile.	M_A03000:9107_20
 28	b00	line	教頭せんせ	Directeur adjoint	海で泳ぎたかったらぼくのなつやすみ２海の冒険篇あれをやりなさい！	Si tu veux nager dans la mer, joue donc à « Boku no Natsuyasumi 2 : Aventure en mer » !	M_A03000:9107_22
-29	b00	line	教頭せんせ	Directeur adjoint	運を良くする方法？ || それはお地蔵さまにお祈りすることだな || まさにカミダノミ！ || …こらこら、先生が言ったことだからって || なーんでも簡単に信じちゃいけないよ	Un moyen d'avoir de la chance ? || Prier la statue de Jizō ! || Se remettre aux dieux, c'est le mot ! || …Hé, hé, ce n'est pas parce que c'est ton professeur qui le dit || qu'il faut tout croire si facilement.	M_A03000:9107_24
+29	b00	line	教頭せんせ	Directeur adjoint	運を良くする方法？ || それはお地蔵さまにお祈りすることだな || まさにカミダノミ！ || …こらこら、先生が言ったことだからって || なーんでも簡単に信じちゃいけないよ	Un moyen d'avoir de la chance ? || Prier la statue de Jizō ! || Se remettre aux dieux, c'est avoir la foi… et le foie ! || …Hé, hé, ce n'est pas parce que c'est ton professeur qui le dit || qu'il faut tout croire si facilement.	M_A03000:9107_24
 30	b00	line	教頭せんせ	Directeur adjoint	それは先生も同じだ	C'est pareil pour moi.	M_A03000:9107_26
 31	b00	line	教頭せんせ	Directeur adjoint	ちなみに先生はスイカ泥棒じゃないぞ	Au fait, ce n'est pas moi, le voleur de pastèques, hein !	M_A03000:9107_01
 32	b00	line	教頭せんせ	Directeur adjoint	彼女は私に負けず劣らずがんばり屋さんなんだ || こう見えても先生とは仲がいいんだよ	Elle travaille aussi dur que moi. || Même si ça ne se voit pas, on s'entend bien, elle et moi.	M_A03000:9107_03
@@ -577,8 +577,8 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 575	b02	line	詩	Shirabe	そうなのぉもう、せっかくう…	Ah bon… zut, moi qui voulais…	M_C04000:1402_10
 576	b02	line	詩	Shirabe	じゃあ、また先に行っているよ || つぎはひまわり畑でね〜	Alors je pars encore devant. || On se retrouve au champ de tournesols !	M_C04000:1402_11
 577	b02	line	詩	Shirabe	ご到着〜	Arrivée !	M_C07000:1402_12
-578	b02	line	詩	Shirabe	この辺から海の近くまでずっとずっとびろんちょひまわり畑なんだ	À partir d'ici et jusque près de la mer, ce sont des champs de tournesols à perte de vue.	M_C07000:1402_13
-579	b02	line	ボク	Boku	びろんちょ？	À perte de vue ?	M_C07000:1402_14
+578	b02	line	詩	Shirabe	この辺から海の近くまでずっとずっとびろんちょひまわり畑なんだ	À partir d'ici et jusque près de la mer, ce sont des champs de tournesols, tout bironcho !	M_C07000:1402_13
+579	b02	line	ボク	Boku	びろんちょ？	Tout bironcho ?	M_C07000:1402_14
 580	b02	line	詩	Shirabe	すっごいでしょ！ || うちのお兄ちゃん…	C'est super, non ! || Mon grand frère…	M_C07000:1402_15
 581	b02	line	詩	Shirabe	詩が幼稚園の時に死んじゃったんだけど	est mort quand Shirabe était à la maternelle,	M_C07000:1402_16
 582	b02	line	詩	Shirabe	ひまわりだ〜い好きだったんだよ	il adorait les tournesols.	M_C07000:1402_17
@@ -690,7 +690,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 688	b02	line	沙織	Saori	自然に対して、何も恐れを抱かないやつに限って || まるで中性洗剤で洗ったように人間味の感じられないニュータウンを作ったり… || 要はバランスの問題だけど…	Ceux qui n'éprouvent aucune crainte envers la nature, || ce sont eux qui construisent des villes nouvelles dénuées d'humanité, comme lavées au détergent neutre… || En somme, c'est une question d'équilibre…	M_D07000:2660_16
 689	b02	line	ボク	Boku	今度は外国のお話？	Cette fois, c'est une histoire d'un pays étranger ?	M_D07000:2660_17
 690	b02	line	沙織	Saori	いや	Non.	M_D07000:2660_18
-691	b02	line	沙織	Saori	ここらへんのお話	C'est une histoire d'ici.	M_D07000:2660_19
+691	b02	line	沙織	Saori	ここらへんのお話	C'est une histoire d'ici… très saine, tu vas voir.	M_D07000:2660_19
 692	b02	line	ボク	Boku	…おっぱい？	…Les seins ?	M_D07000:2660_20
 693	b02	line	沙織	Saori	…ちょっと違うぞ || そうか… 小学生にチューしたから結婚しなきゃな	…Pas tout à fait. || Ah, c'est vrai… j'ai embrassé un écolier, alors il faudra que je l'épouse.	M_D07000:2660_21
 694	b02	line	沙織	Saori	だから私は、なんだか悲しいひとり雲…	C'est pourquoi je suis un nuage solitaire, un peu triste…	M_D07000:2660_23
@@ -1746,8 +1746,8 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1744	b06	line	萌	Moe	はぁ… || 楽しかったから終わっちゃうと悲しく感じるのかな	Haa… || on a peut-être de la tristesse quand c'est fini parce que c'était amusant.	M_G17200:2532_02
 1745	b06	line	ボク	Boku	来年はないの？	Il n'y a pas d'an prochain ?	M_G17200:2532_03
 1746	b06	line	萌	Moe	来年は来年、今年の夏は今年だけ… || あ、そうか！ だ〜から私はずっと中学生のままで… || 今年の夏のまんまでいたかったのか… || あ〜あ… 大人はこれをモラトリアムと呼ぶんだよ…	L'an prochain, c'est l'an prochain, et cet été, c'est cet été seulement… || Ah, c'est vrai ! Voilà pourquoi je voulais rester collégienne pour toujours… || telle que j'étais cet été… || Ah… les adultes appellent ça le moratoire…	M_G17200:2532_04
-1747	b06	line	ボク	Boku	チンプン、カンプン…	Je n'y comprends rien du tout…	M_G17200:2532_05
-1748	b06	line	萌	Moe	あはは… パンダの名前みたい	Ha ha… ça sonne comme un nom de panda.	M_G17200:2532_06
+1747	b06	line	ボク	Boku	チンプン、カンプン…	C'est le pandémonium total, j'y comprends rien…	M_G17200:2532_05
+1748	b06	line	萌	Moe	あはは… パンダの名前みたい	Ha ha… « pandémonium », ça sonne comme un nom de panda !	M_G17200:2532_06
 1749	b06	line	萌	Moe	うわぁ… モラトリアムかぁ…	Oh là là… le moratoire…	M_G17200:2532_07
 1750	b06	line	ボク	Boku	プラネタリウムみたい	Comme un planétarium.	M_G17200:2532_08
 1751	b06	line	萌	Moe	はぁ… 私、二十年後にはいったい何やってるんだろ？	Haa… dans vingt ans, je me demande ce que je ferai.	M_G17200:2632_00
@@ -1981,7 +1981,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1979	b07	line	ボク	Boku	ねぇ、ここの家のお兄ちゃんって、いつ死んじゃったの？	Dis, ton fils, il est mort quand ?	M_H08000:1220_00
 1980	b07	line	おば	Tante	……三年前よ	……Il y a trois ans.	M_H08000:1220_01
 1981	b07	line	おば	Tante	ボクくん、その時麻疹にかかってたから、お葬式来られなかったのよ	Boku, tu avais la rougeole à ce moment-là, alors tu n'as pas pu venir aux funérailles.	M_H08000:1220_03
-1982	b07	line	ボク	Boku	マシーン？	La rouge-hôle ?	M_H08000:1220_04
+1982	b07	line	ボク	Boku	マシーン？	La rouge-machine ?	M_H08000:1220_04
 1983	b07	line	おば	Tante	…ちょっと違うわ	…Ce n'est pas ça.	M_H08000:1220_05
 1984	b07	line	おば	Tante	麻疹って、はしかのことよ	La rougeole, c'est la maladie qui donne plein de boutons rouges.	M_H08000:1220_06
 1985	b07	line	おば	Tante	ボクくんて、どんな昆虫でもへっちゃらなのかな？	Boku, tu n'as peur d'aucun insecte ?	M_H08000:1320_00
@@ -1998,7 +1998,7 @@ id	file	kind	speaker_jp	speaker_fr	japanese	french	first_seen_in
 1996	b07	line	おば	Tante	フフ、さっきおばちゃんもブランコしてきたんだ	Hihi, tout à l'heure, Tata aussi s'est balancée.	M_H08002:1623_01
 1997	b07	line	おば	Tante	もっと〜広い世界を見てみたい〜 || わたしは〜 白いコスモス〜	Je veux voir un monde plus vaste~ || Je suis un cosmos blanc~	M_H08002:1920_00
 1998	b07	line	ボク	Boku	それ、なんの歌	C'est quelle chanson ?	M_H08002:1920_01
-1999	b07	line	おば	Tante	えっ？ あ〜 これはおばちゃんのてきとうな鼻歌だよ	Hein ? Ah, c'est juste un petit air que Tata fredonne comme ça.	M_H08002:1920_02
+1999	b07	line	おば	Tante	えっ？ あ〜 これはおばちゃんのてきとうな鼻歌だよ	Hein ? Ah, c'est juste un petit air que Tata chantonne du nez, comme ça.	M_H08002:1920_02
 2000	b07	line	ボク	Boku	鼻の歌？	Une chanson de nez ?	M_H08002:1920_03
 2001	b07	line	おば	Tante	お花の歌！	Une chanson de fleur !	M_H08002:1920_04
 2002	b07	line	おば	Tante	もっと〜広い世界を見てみたい〜 || わたしは〜 白いコスモス〜	Je veux voir un monde plus vaste~ || Je suis un cosmos blanc~	M_H08002:1920_05
