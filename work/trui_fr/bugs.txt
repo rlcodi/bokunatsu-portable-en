@@ -36,7 +36,7 @@
 35|Belle-dame|On l'appelle une Dame, pourtant il y a des garçons aussi. En automne, ils voyagent tous vers le sud. Ils supportent pas le froid.
 36|Gamma asiatique|Les garçons et les filles ont les mêmes ailes. Ils se trompent jamais, eux ?... De quoi, au fait ?
 37|Tortue rare|Il adore la sève des arbres. Je me demande s'il connaît les scarabées rhinocéros et les lucanes. Veinard.
-38|Faux gamma|Il aime les endroits pleins de cailloux. Il se fait remarquer comme ça. C'est okay ? Je me demande.
+38|Faux gamma|Il aime les endroits pleins de cailloux. Il se fait remarquer comme ça. C'est bon comme ça ? Je me demande.
 39|Gamma|Des ailes aux bords bosselés et déchiquetés. Aucun autre papillon les a, point. Enfin... gamma.
 40|Amiral bleu|Ses magnifiques ailes azur ont la couleur du ciel nocturne au-dessus de la vallée de mon oncle.
 41|Paon-du-jour|Quatre yeux sur ses ailes plus ses deux vrais yeux, ça fait six. Je suis tout mêlé, moi.

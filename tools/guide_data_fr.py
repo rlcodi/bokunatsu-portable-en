@@ -2,16 +2,16 @@
 # Same structure as guide_data.py: name, family, size lines, food, body.
 W = "Envergure "
 GUIDE = [
-("Queue-d'aronde musquée", "Queue-d'aronde", [W+"100–120 mm"], "Aime le nectar des fleurs de silverberry, de chardon et d'azalée.",
- "Il déteste le froid et ses plantes nourricières sont limitées, alors dans certaines régions c'est un papillon rare. Il vole bas et paresseusement au-dessus des bords de route et des prés. Les ailes du mâle ont un reflet soyeux, et il dégage une odeur quand on l'attrape, c'est comme ça qu'il a eu son nom de musquée. Les chenilles mangent de l'aristoloche et mangent volontiers aussi entre elles."),
-("Queue-d'aronde mikado", "Queue-d'aronde", [W+"70 mm"], "Aime le nectar des fleurs de pittosporum et de tue-loup.",
+("Queue-d'aronde musquée", "Papilionidés", [W+"100–120 mm"], "Aime le nectar des fleurs de chalef, de chardon et d'azalée.",
+ "Il déteste le froid et ses plantes nourricières sont limitées, alors dans certaines régions c'est un papillon rare. Il vole bas et paresseusement au-dessus des bords de route et des prés. Les ailes du mâle ont un reflet soyeux, et il dégage une odeur quand on l'attrape, c'est comme ça qu'il a eu son nom de musquée. Les chenilles mangent de l'aristoloche et n'hésitent pas à se dévorer entre elles."),
+("Queue-d'aronde mikado", "Papilionidés", [W+"70 mm"], "Aime le nectar des fleurs de pittospore et de cayratia du Japon.",
  "Un papillon commun en Asie du Sud-Est, mais le Japon est la limite nord de son aire, alors il y est rare et protégé comme monument naturel dans beaucoup d'endroits. Les environs du grand sanctuaire d'Ise sont une maison particulièrement célèbre pour lui. Les chenilles se nourrissent de l'ogatama, un arbre souvent planté dans les enceintes des sanctuaires."),
 ("Colias des landes", "Piérides", [W+"55 mm"], "Sirote le nectar des rhododendrons et de fleurs semblables.",
  "Un papillon très rare qui ne vit que dans les hautes montagnes, comme la zone des pins rampants. Il vole surtout le matin, avant que le soleil soit bien haut. On le trouve dans tout l'hémisphère nord, mais ses chenilles mangent la myrtille des marais, qui ne pousse elle-même qu'en zone alpine, alors tu le verras jamais dans les plaines."),
 ("Moiré d'Arran", "Satyridés", [W+"50 mm"], "Aime le nectar des chardons.",
  "Un moiré rare des zones subalpines de Honshu et Hokkaido. C'est en été qu'il émerge, même si le moment peut beaucoup varier selon la fonte des neiges de l'année. Les chenilles grandissent en se nourrissant de graminées et de laîches. Adultes, les femelles sont un peu plus grandes."),
 ("Paon-du-jour", "Nymphalidés", [W+"55–65 mm"], "Aime le nectar des scabieuses et chardons de montagne, les excréments et les fruits pourris.",
- "Ce papillon a une astuce inhabituelle : il frotte ses ailes l'une contre l'autre pour faire un sifflement, comme au décollage. Il doit son nom aux ocelles semblables à ceux du paon que portent ses ailes. Il préfère les montagnes et les endroits froids, et se trouve souvent dans des spots assez dégagés, comme sur les routes et les rochers."),
+ "Ce papillon a une astuce inhabituelle : il frotte ses ailes l'une contre l'autre pour faire un sifflement, comme au décollage. Il doit son nom aux ocelles semblables à ceux du paon que portent ses ailes. Il préfère les montagnes et les endroits froids, et se trouve souvent dans des endroits assez dégagés, comme sur les routes et les rochers."),
 ("Grand pourpre", "Nymphalidés", [W+"100–120 mm"], "Aime les cimes des bois mixtes et la sève des chênes dentés.",
  "Un papillon vraiment beau, et celui qui représente le Japon comme nation. Comme son nom le dit, le mâle porte des ailes qui brillent bleu-violet. Il vole haut au-dessus des arbres, alors l'attraper en vol est très dur. Il adore la sève, alors tes rares chances arrivent quand il se pose sur un arbre pour se nourrir."),
 ("Libythée", "Libythéidés", [W+"40–50 mm"], "Les chenilles mangent les feuilles de micocoullier.",
@@ -35,6 +35,6 @@ GUIDE = [
 ("Gomphe des montagnes", "Gomphidés", ["Corps 50–55 mm", "Aile postérieure 31–33 mm"], "Aime les lignes de crête et les sommets.",
  "Il a des rayures jaunes et noires beaucoup comme le corduliegastre annelé, mais ses longues pattes postérieures aux épines en aiguille le distinguent. Il éclos dans le cours inférieur des grands fleuves et dans les mares au bord des rivières, mais quitte l'eau bientôt après l'émergence pour vivre près des crêtes et des sommets. En automne, il redescend dans les plaines pour pondre ses œufs et finir ses jours."),
 ("Libellule écaille de tortue", "Libellulidés", ["Corps 45 mm", "Aile postérieure 30–35 mm"], "Se reproduit dans les mares et marais de plaine.",
- "Elle se reproduit dans les mares et marais épais de roseaux et de riz sauvage. Elle peut pas vivre dans les berges artificielles qui se sont répandues si vite ces derniers temps, et comme les vieilles mares disparaissent, c'est une des espèces dont les effectifs se sont effondrés. Le motif de ses ailes est distinctif, et en mûrissant, mâles et femelles viennent à différer un peu en couleur."),
+ "Elle se reproduit dans les mares et marais épais de roseaux et de riz sauvage. Elle ne peut pas vivre dans les berges artificielles qui se sont répandues si vite ces derniers temps, et comme les vieilles mares disparaissent, c'est une des espèces dont les effectifs se sont effondrés. Le motif de ses ailes est distinctif, et en mûrissant, mâles et femelles viennent à différer un peu en couleur."),
 ]
 BOOK = [0,1,4,5,11,6,14,14,15]      # species on the 9 pages of insect_book_day/night.bin

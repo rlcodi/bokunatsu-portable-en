@@ -240,7 +240,7 @@
 2278|Mon papa est classe, non ? || Il est potier, il fabrique des assiettes et des bols.
 2279|Je suis Kaoru, la petite sœur de ton papa, enchantée.
 2280|Elle a l'air en pleine forme… || enfin, que… qu'est-ce qui se passe ?
-2281|Waah ! Maman ! Pas juste !
+2281|Ah non ! Maman ! C'est pas juste !
 2282|Qu'est-ce qu'il y a ?
 2283|Pour l'instant, en tout cas… || la personne que j'aime le plus, c'est papa…
 2284|Pour l'instant… hmm… || le chagrin d'un père qui a une fille, jusqu'au bout…

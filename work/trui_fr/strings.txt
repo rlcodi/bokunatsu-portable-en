@@ -9,6 +9,7 @@ Continue|Continuer
 Summer Memories|Souvenirs d'été
 Settings|Réglages
 Sneak Peek|Aperçu
+PRESS START BUTTON|APPUYEZ SUR START
 Dr. Bug and the Secret of Mt. Teppen!!|Dr Bestiole et le secret de Teppen !
 
 # --- desk menu bubbles (imgbuild.desk) ---

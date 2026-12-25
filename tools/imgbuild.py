@@ -24,6 +24,9 @@ def title(S,r,d):
         while sh.get(b,yy)!=0: b-=1
         for xx in range(a,b+1): sh.put(xx,yy,0)
     print('  subtitle',sh.alpha(r,(2+12,218+3,305,26),8,tr('Dr. Bug and the Secret of Mt. Teppen!!'),size=17,margin=2))
+    ps=tr('PRESS START BUTTON')       # sprite 6: baked into the JP original art in English; redraw only when translated (EN stays byte-identical)
+    if ps!='PRESS START BUTTON':
+        print('  press-start',sh.outlined(r,(2,254,257,15),6,ps,size=16,stroke=1.2,track=5.5,margin=0))
     sh.save()
 LIB=[]   # clean bubbles: (transparency mask, rgba list)
 def bubble(sh,r,x,y,p,text,size=11,w=48,h=36):

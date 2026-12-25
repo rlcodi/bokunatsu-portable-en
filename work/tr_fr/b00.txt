@@ -216,7 +216,7 @@
 215|Hihi, quel nul. || Bon, je pars devant.
 216|J'ai laissé tomber l'eau sucrée.
 217|Tu aimes le sucré ?
-218|Waah !
+218|Ouah !
 219|« Ce gros nid de guêpes oscillait dangereusement… || Encore quelques coups de canne, et il semblait pouvoir tomber par terre… »
 220|Ouais !
 221|C'est quoi ?
